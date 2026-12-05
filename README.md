@@ -2,7 +2,7 @@
 
 Every [pi.dev](https://pi.dev/packages) package on npm, as Nix derivations.
 
-**14,284 packages** — no binary cache needed, no npm at build time.
+**14,310 packages** — no binary cache needed, no npm at build time.
 
 ## Usage
 
