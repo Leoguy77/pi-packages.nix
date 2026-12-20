@@ -797,16 +797,18 @@
     },
     "pi-hermes-memory": {
       "name": "pi-hermes-memory",
-      "version": "0.13.1",
-      "tarball": "https://registry.npmjs.org/pi-hermes-memory/-/pi-hermes-memory-0.13.1.tgz",
-      "hash": "sha512-zkWfBYtO0PB8dR+A6L1Z/xgfdpX+Oo2ZbZPlArUuRZgAvXuaJnpXg+e8dpJOc2raTwDhMTtkzO3npwJHQvNHPg==",
+      "version": "0.14.0",
+      "tarball": "https://registry.npmjs.org/pi-hermes-memory/-/pi-hermes-memory-0.14.0.tgz",
+      "hash": "sha512-2ifP5rZuTRF4LwugDseIToONJivYB3rsaRd+bC2/RqDjHeQeSxO3gXSeJpjSwsB/r/SlCc8LlCPBJBSZH6FhTg==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
         ]
       },
       "dependencies": {
-        "strip-ansi": "7.2.0"
+        "effect": "4.2.1",
+        "strip-ansi": "7.2.0",
+        "stream-json": "1.9.1"
       },
       "peerDependencies": {
         "@earendil-works/pi-ai": ">=0.80.6",
@@ -833,7 +835,7 @@
         "context-fencing",
         "two-tier-memory"
       ],
-      "description": "🧠 Persistent memory + 🔍 session search + 🛡️ secret scanning for Pi. Token-aware policy-only memory by default, SQLite FTS5 search, auto-consolidation, procedural skills. 732 tests. Ported from Hermes agent.",
+      "description": "🧠 Persistent memory + 🔍 session search + 🛡️ secret scanning for Pi. Token-aware policy-only memory by default, SQLite FTS5 search, auto-consolidation, procedural skills. Ported from Hermes agent.",
       "downloads": 0
     },
     "gentle-pi": {
@@ -1232,9 +1234,9 @@
     },
     "pi-readseek": {
       "name": "pi-readseek",
-      "version": "0.14.8",
-      "tarball": "https://registry.npmjs.org/pi-readseek/-/pi-readseek-0.14.8.tgz",
-      "hash": "sha512-csIV9aU/K7RZqzbg3H57+sVfFirVU7IN8FqRgm6CMZgCcNLiPeeEPrrJJxLHSqPu0VL7N/fOsaADtHokMWdAjA==",
+      "version": "0.14.9",
+      "tarball": "https://registry.npmjs.org/pi-readseek/-/pi-readseek-0.14.9.tgz",
+      "hash": "sha512-OBW09Y6Bb3/rQKywKFuIV2uitZsoUEVbLhp3fMFbrofUmaF6VphKvD5fM5rQWnScuSqSVa/hKMCcmJIIXWDP9Q==",
       "piManifest": {
         "extensions": [
           "./dist/index.ts"
@@ -1242,8 +1244,8 @@
       },
       "dependencies": {
         "diff": "^9.0.0",
-        "@jarkkojs/readseek": "^0.14.8",
-        "@jarkkojs/readseek-api": "^0.14.8"
+        "@jarkkojs/readseek": "^0.14.9",
+        "@jarkkojs/readseek-api": "^0.14.9"
       },
       "peerDependencies": {
         "@sinclair/typebox": "*",
@@ -1524,9 +1526,9 @@
     },
     "pi-landstrip": {
       "name": "pi-landstrip",
-      "version": "0.25.7",
-      "tarball": "https://registry.npmjs.org/pi-landstrip/-/pi-landstrip-0.25.7.tgz",
-      "hash": "sha512-hiZqVNJoLq4iIMjTcH9VwrigSsxnRZZ+EubL/IkGNRmUT/Z07lSNocAXyPA8i8VhlJIQ59kAnHtUq2V+koP1ew==",
+      "version": "0.25.8",
+      "tarball": "https://registry.npmjs.org/pi-landstrip/-/pi-landstrip-0.25.8.tgz",
+      "hash": "sha512-Z+/8wGz+qgIkemZ5/N1OixuxsH2uL1vlDZ/9ftbo04cgHo1ZPclZ/GKDmgm89WLNzwIHJy79v3CrVjiEUCHz8A==",
       "piManifest": {
         "extensions": [
           "./dist/index.ts"
@@ -1539,7 +1541,7 @@
         "minimatch": "^11.0.9",
         "shell-quote": "^1.12.0",
         "jsonc-parser": "^3.3.1",
-        "@landstrip/landstrip-api": "^0.25.7"
+        "@landstrip/landstrip-api": "^0.25.8"
       },
       "peerDependencies": {
         "typebox": "*",
@@ -2593,16 +2595,16 @@
     },
     "pi-goosedump": {
       "name": "pi-goosedump",
-      "version": "0.14.25",
-      "tarball": "https://registry.npmjs.org/pi-goosedump/-/pi-goosedump-0.14.25.tgz",
-      "hash": "sha512-J+ROfZvtHCfarwVN2QEp+qo/kwJCxdjEihEkRK4Ygy/p2aoB7MBmKLvtwHoV47bKw5pazZ1lcwzsx+9U0NxCWQ==",
+      "version": "0.14.26",
+      "tarball": "https://registry.npmjs.org/pi-goosedump/-/pi-goosedump-0.14.26.tgz",
+      "hash": "sha512-GBegqXXp1P4zYA+jFnFbRpni2tx0x33NrRbyX/ofG8X6lU9HMuChV4fnb55gRcykT8k4a5w8fqmQVY7jxZotrg==",
       "piManifest": {
         "extensions": [
           "./dist/index.ts"
         ]
       },
       "dependencies": {
-        "@jarkkojs/goosedump": "^0.14.25"
+        "@jarkkojs/goosedump": "^0.14.26"
       },
       "peerDependencies": {
         "typebox": "^1.3.7",
@@ -2767,9 +2769,9 @@
     },
     "projectops": {
       "name": "projectops",
-      "version": "4.157.7",
-      "tarball": "https://registry.npmjs.org/projectops/-/projectops-4.157.7.tgz",
-      "hash": "sha512-hdmm4yuRj1Nxdqg/UvqUH8niaiET/P+hFlLeBoTkuhQjDuo37IFUMvNlcNdOzLHqX+9sqFjlaDX/VqV5hG/vSA==",
+      "version": "4.157.12",
+      "tarball": "https://registry.npmjs.org/projectops/-/projectops-4.157.12.tgz",
+      "hash": "sha512-/CNBSKa5bjlVmc/3kXc39rZQwro/5/js7QhCSYidm6qvJhH+rNA6jzxcbk8BnpFbJUM1q306c2KUoUm1B/ZMow==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -24445,21 +24447,21 @@
     },
     "bacnh85-pi-fff": {
       "name": "@bacnh85/pi-fff",
-      "version": "0.7.6",
-      "tarball": "https://registry.npmjs.org/@bacnh85/pi-fff/-/pi-fff-0.7.6.tgz",
-      "hash": "sha512-lGTCm0mZnLAtppGhw0FSXu29GkJyfu1DWktX91LLp7ddhb8tgH8nHAxt9Jwc7YKp4/AqrA7Om8WICKxmdPmq8A==",
+      "version": "0.9.0",
+      "tarball": "https://registry.npmjs.org/@bacnh85/pi-fff/-/pi-fff-0.9.0.tgz",
+      "hash": "sha512-6nMOgfG9GXAT1eB9L8w6kLJ4MveY8XEuLb/avUbmo5AyUcmSLhj8KPfJXj543DC33gdWu4mdN//CV/mjTdYjtw==",
       "piManifest": {
         "extensions": [
           "./extensions/index.ts"
         ]
       },
       "dependencies": {
-        "@ff-labs/fff-node": "^0.9.6"
+        "@ff-labs/fff-node": "^0.10.6"
       },
       "peerDependencies": {
-        "@earendil-works/pi-coding-agent": "*",
+        "typebox": "*",
         "@earendil-works/pi-tui": "*",
-        "@sinclair/typebox": "*"
+        "@earendil-works/pi-coding-agent": "*"
       },
       "keywords": [
         "pi-package",
@@ -28994,9 +28996,9 @@
     },
     "bacnh85-pi-review": {
       "name": "@bacnh85/pi-review",
-      "version": "0.2.4",
-      "tarball": "https://registry.npmjs.org/@bacnh85/pi-review/-/pi-review-0.2.4.tgz",
-      "hash": "sha512-fsK/JejlT20QUr8o1gt+L6rqbX3RD6dymYoYUO5r0HBgIpIVCpjfOvl/nW9AzYO3U5XLfOrRbsjKl6Ww7G7siw==",
+      "version": "0.2.19",
+      "tarball": "https://registry.npmjs.org/@bacnh85/pi-review/-/pi-review-0.2.19.tgz",
+      "hash": "sha512-IqOBfYeJwkTIwEhld23RJr8kCOnt7M1nElcz8bJdTyfz8YmIZiP/2HKu/2pIFJg2dwQG/vYAO1FBBVdnHIEoTQ==",
       "piManifest": {
         "extensions": [
           "./extensions/index.ts"
@@ -29004,8 +29006,7 @@
       },
       "dependencies": {},
       "peerDependencies": {
-        "@earendil-works/pi-coding-agent": "*",
-        "typebox": "*"
+        "@earendil-works/pi-coding-agent": ">=0.84.3 <1.2.0"
       },
       "keywords": [
         "pi-package",
@@ -37227,9 +37228,9 @@
     },
     "pi-multimodal-proxy": {
       "name": "pi-multimodal-proxy",
-      "version": "1.26.2",
-      "tarball": "https://registry.npmjs.org/pi-multimodal-proxy/-/pi-multimodal-proxy-1.26.2.tgz",
-      "hash": "sha512-LM4J0IE1eKzDk86n6F+OOFDdlaNKkd0Rn9JyeVCjOAg3BTLYKgWq3KvAhPSR5qN1uT9l3FAvmq8kgiPfxCIEeQ==",
+      "version": "1.27.0",
+      "tarball": "https://registry.npmjs.org/pi-multimodal-proxy/-/pi-multimodal-proxy-1.27.0.tgz",
+      "hash": "sha512-xcR7XJ8Nd3EWPFYhYdU2BNnlqEEW2sfdjkHaLOcEpkzpR16q4c7g/XyMeFG0hiAqh5SezAXqrc88Zk1YBW2oyQ==",
       "piManifest": {
         "extensions": [
           "./extensions/vision-proxy.ts"
@@ -58069,9 +58070,9 @@
     },
     "nilskluewer-pi-gcp-agent-platform": {
       "name": "@nilskluewer/pi-gcp-agent-platform",
-      "version": "0.4.0",
-      "tarball": "https://registry.npmjs.org/@nilskluewer/pi-gcp-agent-platform/-/pi-gcp-agent-platform-0.4.0.tgz",
-      "hash": "sha512-L5/TfamtXp2WwMmoLy9U1fIVmppX0Fy4dJWdW1ZOfMOFvgquwNxYqXpavu//z+CkWopNLf0mX9Pygo5qBZAEDA==",
+      "version": "0.4.2",
+      "tarball": "https://registry.npmjs.org/@nilskluewer/pi-gcp-agent-platform/-/pi-gcp-agent-platform-0.4.2.tgz",
+      "hash": "sha512-KECyGRC7KBvpIGeFCz2l6d0zW+a+A/KHiDBIt37Ozvsm1CpwgkW/utiqi59gGSESzExVKznrTxFpqlXXC1tITA==",
       "piManifest": {
         "extensions": [
           "./extensions/gcp-agent-platform/index.ts"
@@ -58096,9 +58097,12 @@
         "gemini",
         "anthropic",
         "claude",
-        "oauth"
+        "oauth",
+        "gemini-platform",
+        "gemini-enterprise-agent-platform",
+        "model-provider"
       ],
-      "description": "Use Claude and Gemini models on Google Cloud Vertex AI / Gemini Enterprise Agent Platform from pi.",
+      "description": "Use Claude and Gemini in the Pi coding agent through Google Cloud's Gemini platform, previously Gemini Enterprise Agent Platform and Vertex AI.",
       "downloads": 0
     },
     "tmustier-pi-agent-teams": {
@@ -135793,33 +135797,6 @@
       "description": "Claude Code-style /loop command for pi-coding-agent.",
       "downloads": 0
     },
-    "rbright-pi-notify-koko": {
-      "name": "@rbright/pi-notify-koko",
-      "version": "0.1.2",
-      "tarball": "https://registry.npmjs.org/@rbright/pi-notify-koko/-/pi-notify-koko-0.1.2.tgz",
-      "hash": "sha512-jIZs/v9jd6zvsMOzKBrwGepmQ2TuQa8VffaHSGEDR+LrVb0BLTflL5MM/ftDlMDMi1lnRNt+FTeQrIcpR3TF3A==",
-      "piManifest": {
-        "extensions": [
-          "./src/index.ts"
-        ]
-      },
-      "dependencies": {
-        "@rbright/pi-notify-core": "^0.1.2"
-      },
-      "peerDependencies": {
-        "@mariozechner/pi-coding-agent": "*"
-      },
-      "keywords": [
-        "pi-package",
-        "pi",
-        "pi-coding-agent",
-        "notifications",
-        "koko",
-        "tts"
-      ],
-      "description": "Koko voice notifications for Pi agent turn completion.",
-      "downloads": 0
-    },
     "miclivs-pi-psst": {
       "name": "@miclivs/pi-psst",
       "version": "0.2.0",
@@ -140927,31 +140904,6 @@
         "content-extraction"
       ],
       "description": "A pi extension that provides web search and content fetch tools using search-headless",
-      "downloads": 0
-    },
-    "rbright-pi-notify-desktop": {
-      "name": "@rbright/pi-notify-desktop",
-      "version": "0.1.1",
-      "tarball": "https://registry.npmjs.org/@rbright/pi-notify-desktop/-/pi-notify-desktop-0.1.1.tgz",
-      "hash": "sha512-PBIyBeDzN0Oown7Zp6RZS54SptkyWEMvPYQkjU8IrdxCfKF4WL9IDcWzYG1Hbv/nmzDtwSb7GpWiIw7OPtDmUg==",
-      "piManifest": {
-        "extensions": [
-          "./src/index.ts"
-        ]
-      },
-      "dependencies": {},
-      "peerDependencies": {
-        "@mariozechner/pi-coding-agent": "*"
-      },
-      "keywords": [
-        "pi-package",
-        "pi",
-        "pi-coding-agent",
-        "notifications",
-        "osc",
-        "desktop"
-      ],
-      "description": "OSC desktop notifications for Pi agent turn completion.",
       "downloads": 0
     },
     "wissem_hajbi-pi-vaultify": {
@@ -151386,9 +151338,9 @@
     },
     "nilskluewer-pi-cost-transparency-statusline": {
       "name": "@nilskluewer/pi-cost-transparency-statusline",
-      "version": "0.7.1",
-      "tarball": "https://registry.npmjs.org/@nilskluewer/pi-cost-transparency-statusline/-/pi-cost-transparency-statusline-0.7.1.tgz",
-      "hash": "sha512-QR4AHBVe0I0IpRIp0QtjktKngookYowB4PaAGCFnQqoq0Uj1FH6COTKp063uCFhxxziJgkw0YE+i8vrBnXXQmA==",
+      "version": "0.7.3",
+      "tarball": "https://registry.npmjs.org/@nilskluewer/pi-cost-transparency-statusline/-/pi-cost-transparency-statusline-0.7.3.tgz",
+      "hash": "sha512-SnVvRb7y9DYKckoyJSHgIOJO+mjtBK5HACTwjHbJISqo+KxeyvX/7ecPXZmcjZrG/tC/sGw3rHvAEDf3cAizpQ==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/nilskluewer/pi-cost-transparency-statusline/main/assets/statusline-preview.png",
         "extensions": [
@@ -151414,9 +151366,13 @@
         "tui",
         "terminal",
         "tokens",
-        "cost"
+        "cost",
+        "token-usage",
+        "session-cost",
+        "context-window",
+        "cache-hit-rate"
       ],
-      "description": "Cost transparency status line for Pi: full-detail token and cost breakdown (input/output/cache), cache hit rate, context usage, model, and thinking level.",
+      "description": "Configurable status line for the Pi coding agent with token usage, session cost, prompt cache hit rate, context window usage, and Git worktree.",
       "downloads": 0
     },
     "mcwalrus-fresh-data": {
@@ -162925,9 +162881,9 @@
     },
     "pi-better-goal": {
       "name": "pi-better-goal",
-      "version": "0.19.8",
-      "tarball": "https://registry.npmjs.org/pi-better-goal/-/pi-better-goal-0.19.8.tgz",
-      "hash": "sha512-QM/Qcf7Q+klHHYTl2sqKs28a6A980hhk6vx+U+qVN0IHKydENDNp4ds0IzLU9YuJDAQj19QhPZGu8wOea8MAgg==",
+      "version": "0.20.0",
+      "tarball": "https://registry.npmjs.org/pi-better-goal/-/pi-better-goal-0.20.0.tgz",
+      "hash": "sha512-TXqKOXlFKha16LOo/G44ivYC4WgxWHp3m4fR8Q5H4WTF5uZpZ0P96kkbi/yjQ/mh7JyIrANN1uCi/58sKiOGfw==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/1aboveio/pi-better-harness/main/docs/images/package-gallery/pi-better-goal.png",
         "extensions": [
@@ -163015,9 +162971,9 @@
     },
     "pi-better-subagents": {
       "name": "pi-better-subagents",
-      "version": "0.47.3",
-      "tarball": "https://registry.npmjs.org/pi-better-subagents/-/pi-better-subagents-0.47.3.tgz",
-      "hash": "sha512-AYWn0Wg7seLm7VyQ/G9wCuOxbT7gTb3vgyVXWrEKrZbAP1QyHN9I7PZNwbfgkmDq1EjTXSSDB7/whZFwViI0/Q==",
+      "version": "0.48.0",
+      "tarball": "https://registry.npmjs.org/pi-better-subagents/-/pi-better-subagents-0.48.0.tgz",
+      "hash": "sha512-ecXAoOqAwuNzMTrcfFnG0csU5bin/MNNDrYDiaHzYz5ZecR+gl8CZxJYhHNGI7qdaaN/U24hxTAeZk99lu39Vw==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/1aboveio/pi-better-harness/main/docs/images/package-gallery/pi-better-subagents.png",
         "extensions": [
@@ -163030,7 +162986,7 @@
         "smol-toml": "1.9.0",
         "shell-quote": "1.12.0",
         "proper-lockfile": "^4.1.2",
-        "pi-better-server": "0.18.6"
+        "pi-better-server": "0.19.0"
       },
       "peerDependencies": {
         "@earendil-works/pi-ai": ">=1.0.0",
@@ -163049,9 +163005,9 @@
     },
     "pi-better-background-tasks": {
       "name": "pi-better-background-tasks",
-      "version": "0.25.2",
-      "tarball": "https://registry.npmjs.org/pi-better-background-tasks/-/pi-better-background-tasks-0.25.2.tgz",
-      "hash": "sha512-YCxNd7N7QiTgWIWDzHeVJQS8sv4ALm4W5gwCD0Qt2j5pxdAv0vt10K7iWDDPTeiHpJvfkYVniSo/mBxpI7uwjw==",
+      "version": "0.26.0",
+      "tarball": "https://registry.npmjs.org/pi-better-background-tasks/-/pi-better-background-tasks-0.26.0.tgz",
+      "hash": "sha512-rMXtnmEAPTB7k/g5JjhnIL979QC86xl/Xg+kv2+eppe9Yx1eGKk5CybAyCrahth7NNlHe7xrYXzZg5EG0twIFg==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/1aboveio/pi-better-harness/main/docs/images/package-gallery/pi-better-background-tasks.png",
         "extensions": [
@@ -163060,7 +163016,7 @@
       },
       "dependencies": {
         "proper-lockfile": "^4.1.2",
-        "pi-better-server": "0.18.6"
+        "pi-better-server": "0.19.0"
       },
       "peerDependencies": {
         "typebox": "*",
@@ -163164,9 +163120,9 @@
     },
     "pi-better-harness": {
       "name": "pi-better-harness",
-      "version": "0.81.4",
-      "tarball": "https://registry.npmjs.org/pi-better-harness/-/pi-better-harness-0.81.4.tgz",
-      "hash": "sha512-rO098akP47M//QNbYciU0quDluhlr7lswGtCdy4d2VdLP7Ne0F1XI+NC1FKYB/uREvf3sgL/eatYvNWRQtiINA==",
+      "version": "0.82.0",
+      "tarball": "https://registry.npmjs.org/pi-better-harness/-/pi-better-harness-0.82.0.tgz",
+      "hash": "sha512-f76cwaiDPn2HLv2ksPnz4wOAN5f9Pf81P9UQb9kRevzPJSs2imj7vceqYCOv01drvBX6AFWnxZnqp5ax1SqHZw==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/1aboveio/pi-better-harness/main/docs/images/package-gallery/pi-better-harness.png",
         "video": "https://raw.githubusercontent.com/1aboveio/pi-better-harness/main/docs/images/package-gallery/compare/background-task.mp4",
@@ -163199,13 +163155,13 @@
         "smol-toml": "1.9.0",
         "shell-quote": "1.12.0",
         "@xterm/xterm": "6.0.0",
-        "pi-better-ssh": "0.6.0",
-        "pi-better-goal": "0.19.8",
+        "pi-better-ssh": "0.7.0",
+        "pi-better-goal": "0.20.0",
         "proper-lockfile": "^4.1.2",
-        "pi-better-server": "0.18.6",
-        "pi-better-sandbox": "0.16.2",
-        "pi-better-subagents": "0.47.3",
-        "pi-better-background-tasks": "0.25.2"
+        "pi-better-server": "0.19.0",
+        "pi-better-sandbox": "0.17.0",
+        "pi-better-subagents": "0.48.0",
+        "pi-better-background-tasks": "0.26.0"
       },
       "peerDependencies": {
         "@earendil-works/pi-ai": ">=1.0.0",
@@ -165046,9 +165002,9 @@
     },
     "estebanforge-pi-antigravity-bridge": {
       "name": "@estebanforge/pi-antigravity-bridge",
-      "version": "1.23.8",
-      "tarball": "https://registry.npmjs.org/@estebanforge/pi-antigravity-bridge/-/pi-antigravity-bridge-1.23.8.tgz",
-      "hash": "sha512-8iKERjJ2XvgtMRM9aKeIbM6fOeznX2yIwQAi+bHrOKSSf7W5+73bQ3j+Ant0rUtIJQ22ledlLjw2S1kMFIcwLg==",
+      "version": "1.23.9",
+      "tarball": "https://registry.npmjs.org/@estebanforge/pi-antigravity-bridge/-/pi-antigravity-bridge-1.23.9.tgz",
+      "hash": "sha512-5CZ683VCnIXc45xum9HlAQnRPNVuoQe2bvrVZIgrGKvN2lAp573CuT6GoIoFPhG6XhihiSzveNijcqp3d99kkw==",
       "piManifest": {
         "extensions": [
           "./extensions"
@@ -172485,9 +172441,9 @@
     },
     "nilskluewer-pi-auto-permission-gate": {
       "name": "@nilskluewer/pi-auto-permission-gate",
-      "version": "0.10.3",
-      "tarball": "https://registry.npmjs.org/@nilskluewer/pi-auto-permission-gate/-/pi-auto-permission-gate-0.10.3.tgz",
-      "hash": "sha512-swuWEFtpf2xRf3hCiOwJmUe1+6G4aWjIYQESiWkUSD3Y/wrPB/qKHQsPfT2Pv+9gfx41mPCVQcJkC8uMTeEogA==",
+      "version": "0.10.6",
+      "tarball": "https://registry.npmjs.org/@nilskluewer/pi-auto-permission-gate/-/pi-auto-permission-gate-0.10.6.tgz",
+      "hash": "sha512-3lsKV1hh0uvbFtdRe4UI+JB5z9AGoeyGcsJod4DJ3SyGh2586RsGngzqcw98p4hrGtNL9noXnkmb76oS304Wmg==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
@@ -172509,9 +172465,11 @@
         "bash",
         "security",
         "auto-mode",
-        "command-approval"
+        "command-approval",
+        "shell",
+        "bash-approval"
       ],
-      "description": "Confirm or block dangerous bash commands before the Pi coding agent executes them.",
+      "description": "Bash command approval for the Pi coding agent: confirm or block potentially destructive shell commands before they run.",
       "downloads": 0
     },
     "narumitw-pi-codex-compact": {
@@ -182201,9 +182159,9 @@
     },
     "pi-tsgw": {
       "name": "pi-tsgw",
-      "version": "4.3.0",
-      "tarball": "https://registry.npmjs.org/pi-tsgw/-/pi-tsgw-4.3.0.tgz",
-      "hash": "sha512-Uoug/YL6p9PoKA5A8Ten1/dXRKFuXeHsv/dMnmqw6JrgHBuX8FN6+NMIwXmLGIDtf43mxhjUNRh5EVG65HdgKg==",
+      "version": "4.3.2",
+      "tarball": "https://registry.npmjs.org/pi-tsgw/-/pi-tsgw-4.3.2.tgz",
+      "hash": "sha512-68IKkfFdXrBmsCmx1BQoBVbHENPv+9nwB18uWa6NDnyGkqkm2eETY+uWf45K6W5MVtBSORgAYMBirw/CSMax/Q==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -199391,9 +199349,9 @@
     },
     "llblab-pi-kit": {
       "name": "@llblab/pi-kit",
-      "version": "5.2.1",
-      "tarball": "https://registry.npmjs.org/@llblab/pi-kit/-/pi-kit-5.2.1.tgz",
-      "hash": "sha512-4CuqhgLFFLYRTIXc3Dvii5Cn6k3nermXxoJrH6JvhvXlg9zEz7CbrrbG4ssOXYMsDwOk2xZFlQ8BHbUaFcrIow==",
+      "version": "5.3.0",
+      "tarball": "https://registry.npmjs.org/@llblab/pi-kit/-/pi-kit-5.3.0.tgz",
+      "hash": "sha512-uQXmJPa3K+yKcWkh1Cf8j2asvFRZMy1eiYHl9S5/U9FKlh2WKYfKSPGTXROItdKDMbM1xzluXGfVp432N59cEg==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/llblab/pi-kit/main/banner.jpg",
         "skills": [
@@ -199418,7 +199376,7 @@
       "dependencies": {
         "@llblab/skills": "3.3.0",
         "@llblab/pi-actors": "3.3.3",
-        "@llblab/pi-telegram": "0.70.0",
+        "@llblab/pi-telegram": "0.71.0",
         "@llblab/pi-grow-loop": "1.3.1",
         "@llblab/pi-clean-room": "0.3.1",
         "@llblab/pi-state-flow": "4.2.0",
@@ -202953,9 +202911,9 @@
     },
     "saccolabs-pi-claude-cli": {
       "name": "@saccolabs/pi-claude-cli",
-      "version": "0.12.0",
-      "tarball": "https://registry.npmjs.org/@saccolabs/pi-claude-cli/-/pi-claude-cli-0.12.0.tgz",
-      "hash": "sha512-Da8icpEF0UPnpQQ8bFG/XFMG/B600DRbpNpMskSCaFoo6YkwYwop9jGmVNicC8Yba8IKX4C3X1SZLPAnRZ5WOg==",
+      "version": "0.12.1",
+      "tarball": "https://registry.npmjs.org/@saccolabs/pi-claude-cli/-/pi-claude-cli-0.12.1.tgz",
+      "hash": "sha512-H6dqkhGg9aCcX63eny1sq/pebT4X0JGsyk9gGr8jkffZpw3ZDW2MPbaG1xG7juZjUyEGCDFNng+bmyqnfiYmIw==",
       "piManifest": {
         "extensions": [
           "index.ts"
@@ -220588,20 +220546,22 @@
     },
     "bacnh85-pi-advisor": {
       "name": "@bacnh85/pi-advisor",
-      "version": "0.1.5",
-      "tarball": "https://registry.npmjs.org/@bacnh85/pi-advisor/-/pi-advisor-0.1.5.tgz",
-      "hash": "sha512-KECnatOK+PRi5kzLEXurmHWBhi/1PDI5bW4U6dZgAJLWXFx4yetH9G+GJPSrMP8H1rsZE7c+TVHPFm4+Hvv3BA==",
+      "version": "0.3.9",
+      "tarball": "https://registry.npmjs.org/@bacnh85/pi-advisor/-/pi-advisor-0.3.9.tgz",
+      "hash": "sha512-RxUueCV3tRK5kdzVRthfQUdk1aIxZh2miqKmmjVMCyfkYifsSXZcP63trpIQoBlLS6RAobgg/nGnO+KO5ExS+Q==",
       "piManifest": {
         "extensions": [
           "./extensions/index.ts"
         ]
       },
-      "dependencies": {},
+      "dependencies": {
+        "@bacnh85/pi-config-panel": "^0.1.4"
+      },
       "peerDependencies": {
-        "@earendil-works/pi-ai": ">=0.80.8 <0.85.0",
-        "@earendil-works/pi-coding-agent": ">=0.84.3 <0.85.0",
-        "@earendil-works/pi-tui": ">=0.80.8 <0.85.0",
-        "typebox": "*"
+        "typebox": "*",
+        "@earendil-works/pi-ai": ">=0.80.8 <1.2.0",
+        "@earendil-works/pi-tui": ">=0.80.8 <1.2.0",
+        "@earendil-works/pi-coding-agent": ">=0.84.3 <1.2.0"
       },
       "keywords": [
         "pi-package",
@@ -222034,9 +221994,9 @@
     },
     "pi-better-sandbox": {
       "name": "pi-better-sandbox",
-      "version": "0.16.2",
-      "tarball": "https://registry.npmjs.org/pi-better-sandbox/-/pi-better-sandbox-0.16.2.tgz",
-      "hash": "sha512-nz+ywwkMw16RVPS8AKYUPkKzi2dPkXQ0FiaVyFJl7aauq9rD+dtnB9f5Ko9Q6pfunuM1hPPBzSuWnMrd1/fYfw==",
+      "version": "0.17.0",
+      "tarball": "https://registry.npmjs.org/pi-better-sandbox/-/pi-better-sandbox-0.17.0.tgz",
+      "hash": "sha512-JWxhGPtQtG0/Y5bTOJm45uqKFjx4WwDBHksb7lLziGDv7Ih50IlBIxp+L8EJQBGbSxYQyidJrqjFnyheWGoQ2A==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/1aboveio/pi-better-harness/main/docs/images/package-gallery/pi-better-sandbox.png",
         "extensions": [
@@ -222142,9 +222102,9 @@
     },
     "pi-better-ssh": {
       "name": "pi-better-ssh",
-      "version": "0.6.0",
-      "tarball": "https://registry.npmjs.org/pi-better-ssh/-/pi-better-ssh-0.6.0.tgz",
-      "hash": "sha512-tppcyd23pvbGSQBCAALDds1WgMgjIyptp8WCk7wTgcGhCZadKkjvwr9/JkMqFCaCufkH9ZSThrOsg4Dw1z1Nfw==",
+      "version": "0.7.0",
+      "tarball": "https://registry.npmjs.org/pi-better-ssh/-/pi-better-ssh-0.7.0.tgz",
+      "hash": "sha512-RuQvsqXS3TtrRS/jRzJcQONNn/pflJWGBn3GZEM0iOlB0JIE/oUYNMXRSpF+MD55v8RrYU9tRL20983WrF63Ww==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/1aboveio/pi-better-harness/main/docs/images/package-gallery/pi-better-ssh.png",
         "extensions": [
@@ -243941,13 +243901,13 @@
     },
     "genee-omp-whip": {
       "name": "@genee/omp-whip",
-      "version": "0.9.2",
-      "tarball": "https://registry.npmjs.org/@genee/omp-whip/-/omp-whip-0.9.2.tgz",
-      "hash": "sha512-kIOgExLj+5lIbMnnHJXtqOgEa2RcM6J8pNLKse0GxnOlI/5p2Ln3HRYzVAZsl34fPtb2lRSSXq+JM1PyXSawzQ==",
+      "version": "0.9.3",
+      "tarball": "https://registry.npmjs.org/@genee/omp-whip/-/omp-whip-0.9.3.tgz",
+      "hash": "sha512-/MTr+BeuQxv+0TaWUFnME2sXHOhads3KDExLtx800W7fAZoejWOkHxfRxR0JXbL9lVpYa0dXP5T81aGgh9bAGw==",
       "piManifest": {},
       "dependencies": {},
       "peerDependencies": {
-        "@oh-my-pi/pi-coding-agent": "^18.13.0"
+        "@oh-my-pi/pi-coding-agent": "^18.13.0 || ^19.0.0"
       },
       "keywords": [
         "pi-package",
@@ -253131,9 +253091,9 @@
     },
     "pi-warden": {
       "name": "pi-warden",
-      "version": "2.21.4",
-      "tarball": "https://registry.npmjs.org/pi-warden/-/pi-warden-2.21.4.tgz",
-      "hash": "sha512-ndphSEFLo4XjGNNeBG0sYr2iWQpBGoRni5PyWgPAXjS5r78us5QtqZ6rYJifXYB9f0GXNa7Npf6djQgo/Q9GaA==",
+      "version": "2.21.7",
+      "tarball": "https://registry.npmjs.org/pi-warden/-/pi-warden-2.21.7.tgz",
+      "hash": "sha512-pwvjJupgrsbQ4+JeEKszy5MsOdzYiGRsb9wbT/02EQGXJ0r1g8JPz+6saao8h1aQ87llBAbVYvVoXIHjA45cRQ==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/DevMortimer/pi-warden/main/docs/preview.png",
         "extensions": [
@@ -253142,7 +253102,7 @@
       },
       "dependencies": {
         "diff": "8.0.4",
-        "pi-typesafe": "^0.19.0"
+        "pi-typesafe": "^0.19.1"
       },
       "peerDependencies": {
         "@earendil-works/pi-tui": ">=0.85.1 <2",
@@ -258586,9 +258546,9 @@
     },
     "pi-kaush-pi-simple-subagents": {
       "name": "@pi-kaush/pi-simple-subagents",
-      "version": "0.3.7",
-      "tarball": "https://registry.npmjs.org/@pi-kaush/pi-simple-subagents/-/pi-simple-subagents-0.3.7.tgz",
-      "hash": "sha512-yqLjudWrkI7F0oL8x01SI97fwDNvzaOQgC04P5RaOY3wQYDceYGNeRIKuNiCvtsC/k9blu18TAQ3EhVUrn99Uw==",
+      "version": "0.3.8",
+      "tarball": "https://registry.npmjs.org/@pi-kaush/pi-simple-subagents/-/pi-simple-subagents-0.3.8.tgz",
+      "hash": "sha512-BJjwjRqrTBfxEX4zo3VXy/FykVTUYfKLFjod5bhzmsrfOOVaPb4nX2JtJgVOqCa9bOjLAEb50g3UE52y+vKXhA==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
@@ -259029,9 +258989,9 @@
     },
     "pi-transcript-ui": {
       "name": "pi-transcript-ui",
-      "version": "0.8.2",
-      "tarball": "https://registry.npmjs.org/pi-transcript-ui/-/pi-transcript-ui-0.8.2.tgz",
-      "hash": "sha512-hG7VeV4CwD8E5akwYncsU5M5lmD5MkhdSp9AZo9POwiN2hkMkO45dPxX7gNcrqELHn/lxNNDqeXDwsIvJDJEYQ==",
+      "version": "0.8.3",
+      "tarball": "https://registry.npmjs.org/pi-transcript-ui/-/pi-transcript-ui-0.8.3.tgz",
+      "hash": "sha512-TNp5nxoruzHEP5rcYtibVmRS3KOim53WgEPVT8qIdF/FtJBiQWI9BanojT7TuCBF/wD8oaXoh4K800TkU4aRiQ==",
       "piManifest": {
         "extensions": [
           "./src"
@@ -273920,9 +273880,9 @@
     },
     "jl-org-pi-exts": {
       "name": "@jl-org/pi-exts",
-      "version": "1.0.0",
-      "tarball": "https://registry.npmjs.org/@jl-org/pi-exts/-/pi-exts-1.0.0.tgz",
-      "hash": "sha512-eNwrB2RJKqaSDEUZXjbkvbHDg0I6uuW+NQaJuQAWH8/XKMct8gPMPKrSgvCfPylCAIsPdHhIZnHq6kObs6KsDQ==",
+      "version": "1.1.0",
+      "tarball": "https://registry.npmjs.org/@jl-org/pi-exts/-/pi-exts-1.1.0.tgz",
+      "hash": "sha512-bJLowDHLq8JREscU4BFx2mys1McCP4yqCWeK1CiOgZRwQbJSy1hXjbV0eebRlxvyzGVjea/vxbhlyONr8DxjRw==",
       "piManifest": {
         "image": "https://github.com/beixiyo/pi-exts/releases/download/media/after.png",
         "themes": [
@@ -273933,6 +273893,9 @@
         ]
       },
       "dependencies": {
+        "diff": "^8.0.4",
+        "croner": "^11.1.0",
+        "proper-lockfile": "^4.1.2",
         "@agentclientprotocol/sdk": "2.12.0"
       },
       "peerDependencies": {
@@ -274681,9 +274644,9 @@
     },
     "erathaowl-pi-chatgpt-limit": {
       "name": "@erathaowl/pi-chatgpt-limit",
-      "version": "0.3.8",
-      "tarball": "https://registry.npmjs.org/@erathaowl/pi-chatgpt-limit/-/pi-chatgpt-limit-0.3.8.tgz",
-      "hash": "sha512-5CiAdgXCJQUj7XUcRNLWSI3pdnHEiE+6i6JfJFS1zN86tBPJqtz1LFa8r2QwRptx/YhErWIRJj7E29TsNirVwg==",
+      "version": "0.3.11",
+      "tarball": "https://registry.npmjs.org/@erathaowl/pi-chatgpt-limit/-/pi-chatgpt-limit-0.3.11.tgz",
+      "hash": "sha512-gseS0pVDrf0fpCCQO5ke0HEgY8/H2Yk9Sd3r3j0bNQBrHl3nVwek7B6lbcNNSLrtNWTSaAgdEWYyOf3Xt8cpxw==",
       "piManifest": {
         "extensions": [
           "./index.js"
@@ -282693,9 +282656,9 @@
     },
     "pi-web-search-research-llm-gcp": {
       "name": "pi-web-search-research-llm-gcp",
-      "version": "0.4.1",
-      "tarball": "https://registry.npmjs.org/pi-web-search-research-llm-gcp/-/pi-web-search-research-llm-gcp-0.4.1.tgz",
-      "hash": "sha512-h3nn7cHKFvtoGLXN00eUbjRUHpN+ACLV1SS9eo2gL2iwkD3VWRw5shNw0gf5twY+INb2z8Nk8f2TkgfFn7CaSw==",
+      "version": "0.4.3",
+      "tarball": "https://registry.npmjs.org/pi-web-search-research-llm-gcp/-/pi-web-search-research-llm-gcp-0.4.3.tgz",
+      "hash": "sha512-OUng5xiTHDcIloolLcWCsYb2qMSV/NHIXq5UDDWyH41tU6/n2lE2DSpLPVREtGl5jAn3ci9kX9xmtp3BciBiGg==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/nilskluewer/pi-web-search-research-llm-gcp/main/assets/screenshots/web-search-tools.png",
         "extensions": [
@@ -282725,9 +282688,13 @@
         "url-context",
         "documentation",
         "grounding",
-        "google-search"
+        "google-search",
+        "gemini-platform",
+        "gemini-enterprise-agent-platform",
+        "grounded-search",
+        "url-fetch"
       ],
-      "description": "Vertex AI Gemini grounded web search, research, and direct URL extraction tools for Pi, using Google Cloud Agent Platform credentials.",
+      "description": "Web search, research, and URL fetching for the Pi coding agent. Uses Gemini with Google Search grounding on Google Cloud's Gemini platform (formerly Gemini Enterprise Agent Platform and Vertex AI).",
       "downloads": 0
     },
     "pi-cloudmanager": {
@@ -288586,9 +288553,9 @@
     },
     "freibergergarcia-phone-a-friend": {
       "name": "@freibergergarcia/phone-a-friend",
-      "version": "4.17.6",
-      "tarball": "https://registry.npmjs.org/@freibergergarcia/phone-a-friend/-/phone-a-friend-4.17.6.tgz",
-      "hash": "sha512-q/9zy1jd9dCMu/ckNb5GTerd8Y8LWKR6DDobMPvFy8KEUWkaT+V1WnAsKRQ5DT4bIoNFRWCm3xnzvjD17Oop1g==",
+      "version": "4.17.10",
+      "tarball": "https://registry.npmjs.org/@freibergergarcia/phone-a-friend/-/phone-a-friend-4.17.10.tgz",
+      "hash": "sha512-qNV90fQAOyrbSVPikO9VHycgsAdMsbXfrQmY1HJZ89HlluR7AFWuORB7uRUTV3FiVauaXg7WE8//gut9rbKeZQ==",
       "piManifest": {
         "skills": [
           "./skills/phone-a-friend",
@@ -288606,7 +288573,7 @@
         "commander": "^15.0.0",
         "smol-toml": "^1.8.0",
         "better-sqlite3": "^13.0.2",
-        "@inquirer/prompts": "^8.7.2",
+        "@inquirer/prompts": "^9.0.0",
         "react-devtools-core": "^8.0.0"
       },
       "peerDependencies": {},
@@ -289344,37 +289311,6 @@
         "shared"
       ],
       "description": "Shared pi-extension adapter factory for the @zhushanwen/subagent-core notify ledger host port — binds pi appendEntry / sessionManager.getEntries / isIdle / agent_settled / sendMessage into a NotifyLedgerHost with stale-ctx guarded delivery (shared library",
-      "downloads": 0
-    },
-    "llblab-pi-claude-usage": {
-      "name": "@llblab/pi-claude-usage",
-      "version": "0.2.5",
-      "tarball": "https://registry.npmjs.org/@llblab/pi-claude-usage/-/pi-claude-usage-0.2.5.tgz",
-      "hash": "sha512-m7d6ejzjOsovFalnFCj1y/qBQpbfd6sc4cn+PGBrxWCVDIint5HWOaiBbXicB4AakTzktP/8GJP0DAeZ/c7FTw==",
-      "piManifest": {
-        "image": "https://github.com/llblab/pi-claude-usage/raw/main/banner.jpg",
-        "extensions": [
-          "./index.ts"
-        ]
-      },
-      "dependencies": {
-        "@llblab/pi-command-fast": "^0.1.0"
-      },
-      "peerDependencies": {
-        "@sinclair/typebox": "*",
-        "@earendil-works/pi-ai": ">=1.0.0",
-        "@earendil-works/pi-agent-core": ">=1.0.0",
-        "@earendil-works/pi-coding-agent": ">=1.0.0"
-      },
-      "keywords": [
-        "pi-package",
-        "pi-extension",
-        "pi",
-        "claude",
-        "usage",
-        "status"
-      ],
-      "description": "Minimal Pi extension that shows Anthropic Claude subscription usage limits using Pi OAuth auth",
       "downloads": 0
     },
     "pi-rakit-playwright-browser": {
@@ -306892,11 +306828,11 @@
     },
     "nilskluewer-pi-cache-guard": {
       "name": "@nilskluewer/pi-cache-guard",
-      "version": "0.6.2",
-      "tarball": "https://registry.npmjs.org/@nilskluewer/pi-cache-guard/-/pi-cache-guard-0.6.2.tgz",
-      "hash": "sha512-J+yBwIRkenZ32SGJqmBFWzD/MWnz7zl3WXGK42l4UxQfgyWqfCmM+OR5stNxJB7v9t01Fko5h2fDQ/ELm+PZhg==",
+      "version": "0.6.4",
+      "tarball": "https://registry.npmjs.org/@nilskluewer/pi-cache-guard/-/pi-cache-guard-0.6.4.tgz",
+      "hash": "sha512-a/FNpzpo84VjFpEeyMz5SA/MlyM+P9FCFdRuVLsz+HOSujULI+qJ236Uy0A77Ckj0+OX4WEDcKG4J8wWFyAFLQ==",
       "piManifest": {
-        "image": "https://cdn.jsdelivr.net/npm/@nilskluewer/pi-cache-guard@0.6.2/assets/cache-guard-preview.png",
+        "image": "https://cdn.jsdelivr.net/npm/@nilskluewer/pi-cache-guard@0.6.1/assets/cache-guard-preview.png",
         "extensions": [
           "./extensions/cache-guard.ts"
         ]
@@ -306915,9 +306851,11 @@
         "prompt-cache",
         "cache",
         "cost",
-        "anthropic"
+        "anthropic",
+        "cache-expiry",
+        "cache-miss"
       ],
-      "description": "Pi extension with a prompt-cache countdown and cost warnings. Dynamically adjusts cache estimates from API-reported hits and misses. With contributions from @paulrohde675.",
+      "description": "Prompt cache countdown and cache-miss cost warnings for the Pi coding agent, with estimates informed by reported cache hits and misses.",
       "downloads": 0
     },
     "thoth-agents-pi-questions-user": {
@@ -324911,9 +324849,9 @@
     },
     "foliox-transparent-compact-pi": {
       "name": "@foliox/transparent-compact-pi",
-      "version": "0.14.3",
-      "tarball": "https://registry.npmjs.org/@foliox/transparent-compact-pi/-/transparent-compact-pi-0.14.3.tgz",
-      "hash": "sha512-6cQNUQEo8Luq57wVqEQhdDqob/9+9+0B5W+omELKrHC+ML3Md0OjbnXsTlAvqeEehiMB745o4d35SnGWkjQMqg==",
+      "version": "0.14.4",
+      "tarball": "https://registry.npmjs.org/@foliox/transparent-compact-pi/-/transparent-compact-pi-0.14.4.tgz",
+      "hash": "sha512-J7hBvEJH4Gq49EcjlKCLtxJes053v+iqSqSASu9OxL02KaBk7vnV0veJGGbWU7A0nXXlcOmSoqPXEuer7VBBDA==",
       "piManifest": {
         "skills": [
           "./skills/context-retrieval"
@@ -326730,9 +326668,9 @@
     },
     "1aboveio-skills": {
       "name": "@1aboveio/skills",
-      "version": "1.1.14",
-      "tarball": "https://registry.npmjs.org/@1aboveio/skills/-/skills-1.1.14.tgz",
-      "hash": "sha512-smjw//tbOP3wXbSBkm4ZzE711iNs2184W56qkIXV69cDAwbiHd5MT0HGsm/K/p/zk5TJfpiD/MYbHl1/CAOMkw==",
+      "version": "1.1.15",
+      "tarball": "https://registry.npmjs.org/@1aboveio/skills/-/skills-1.1.15.tgz",
+      "hash": "sha512-RIARCJLNTtDjAo7Deb3d5mRq7qk+20jAFmftC5J/SwApiYbIL506GtxR2UEgOFJwT7wry9+3ibcNjiWQ4fM61Q==",
       "piManifest": {
         "skills": [
           "./skills/core",
@@ -326893,9 +326831,9 @@
     },
     "1aboveio-core-skills": {
       "name": "@1aboveio/core-skills",
-      "version": "1.1.14",
-      "tarball": "https://registry.npmjs.org/@1aboveio/core-skills/-/core-skills-1.1.14.tgz",
-      "hash": "sha512-1brVtK1sDPmW7oRT2LBeWGesU9PcRru2KCQRNAlJ5fPD7EFX2vlFPrIcga0pOb5FGNmIVHOdxGflDuCLBikrmg==",
+      "version": "1.1.15",
+      "tarball": "https://registry.npmjs.org/@1aboveio/core-skills/-/core-skills-1.1.15.tgz",
+      "hash": "sha512-LMaZ6pgx2eXwSR9rc1RhDYnNH+OB+PzVY4vAosmYWlHIQKSU4k6KdBIyreG62DKky2bT+hDyPh5iKtsDmNjLxA==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -326913,9 +326851,9 @@
     },
     "1aboveio-content-skills": {
       "name": "@1aboveio/content-skills",
-      "version": "1.1.14",
-      "tarball": "https://registry.npmjs.org/@1aboveio/content-skills/-/content-skills-1.1.14.tgz",
-      "hash": "sha512-QnDQiOUWP4QmiVZcyeB4LOlec5pK4XTTVbzThconeER0CdBO9Qow6ghzuHseGsA1y94pGP5ZH2ITTi5qzOC8PA==",
+      "version": "1.1.15",
+      "tarball": "https://registry.npmjs.org/@1aboveio/content-skills/-/content-skills-1.1.15.tgz",
+      "hash": "sha512-cHWzSJt/wqz9eFauWAiNBMeG1Vf0HVWhXjF0tPfqPjvASAlp717DsD6n4bGn5wKXdWjJz6rmdTVMvvW5GiCjdw==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -326933,9 +326871,9 @@
     },
     "1aboveio-engineering-skills": {
       "name": "@1aboveio/engineering-skills",
-      "version": "1.1.14",
-      "tarball": "https://registry.npmjs.org/@1aboveio/engineering-skills/-/engineering-skills-1.1.14.tgz",
-      "hash": "sha512-hlxjOShgiBr74th7sJ8A/7RwYGCJLZnr6vBvVnzmOqdHTUe2Oet4+Ow5JCykICre2iRDXD18obutQJfC9rwJmg==",
+      "version": "1.1.15",
+      "tarball": "https://registry.npmjs.org/@1aboveio/engineering-skills/-/engineering-skills-1.1.15.tgz",
+      "hash": "sha512-JlTvc0KnTbX0T75KvLvNQbRDnVGydJtuSzNbDHPdAmJ9BxbDG89lt+AwOs96MJc+sMFPY9wn1hImySA4+BJ2Ng==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -327180,9 +327118,9 @@
     },
     "1aboveio-cicd-skills": {
       "name": "@1aboveio/cicd-skills",
-      "version": "1.1.14",
-      "tarball": "https://registry.npmjs.org/@1aboveio/cicd-skills/-/cicd-skills-1.1.14.tgz",
-      "hash": "sha512-VhmIi3/P/V5qqLl/HDJxyNxQ7sDAgp4mIafwGT8DzBj+kbAb36dUVoZzEsIta+xrmgwo3ut4k8xnKakbjvbTBQ==",
+      "version": "1.1.15",
+      "tarball": "https://registry.npmjs.org/@1aboveio/cicd-skills/-/cicd-skills-1.1.15.tgz",
+      "hash": "sha512-XKYlvJvgoeCmukRiNx8lruDpywf5IXCfUi1CH84rjLklQfWabPyED8MQNTaHBcZq1pJEcZGCrWMG5IwSygbMaw==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -331417,9 +331355,9 @@
     },
     "1aboveio-app-dev-skills": {
       "name": "@1aboveio/app-dev-skills",
-      "version": "1.1.14",
-      "tarball": "https://registry.npmjs.org/@1aboveio/app-dev-skills/-/app-dev-skills-1.1.14.tgz",
-      "hash": "sha512-GMxg7ObsrpZ4GvmMM4emPgiLY7whdM/ST5ILYrG939CEsRKwxaRSVKvoOSgASxvAtW4JPzAgo22c2GeWo+Mfow==",
+      "version": "1.1.15",
+      "tarball": "https://registry.npmjs.org/@1aboveio/app-dev-skills/-/app-dev-skills-1.1.15.tgz",
+      "hash": "sha512-PFxghystUgBVpt/qg7+SxL4d7XbRSXWN/uN1q1ocVROFsDBh7btWGwoQvaS90Qjh/Mi68fJddSlDBxx4Qwdhlg==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -331909,9 +331847,9 @@
     },
     "personal-bot": {
       "name": "personal-bot",
-      "version": "0.6.0",
-      "tarball": "https://registry.npmjs.org/personal-bot/-/personal-bot-0.6.0.tgz",
-      "hash": "sha512-8tZROUek88ysd3tFlHjgF1b3erd2HDm/c0ERruEUqIJf+eI7A8JJbFyuzKQkBSM4B984fmsmKW6H3PMwN8wVsQ==",
+      "version": "0.6.1",
+      "tarball": "https://registry.npmjs.org/personal-bot/-/personal-bot-0.6.1.tgz",
+      "hash": "sha512-BNMFEWIfOO1Itz4ytUMaV3hy/W0dvn7GGDBm6Gy3Csh2e6G5iRpvlo2aSJZOi8LpwUFDSUCnNWCr60+2bxlkVg==",
       "piManifest": {
         "skills": [],
         "themes": [],
@@ -337164,9 +337102,9 @@
     },
     "spinejit-pi-btw-cached": {
       "name": "@spinejit/pi-btw-cached",
-      "version": "0.1.0",
-      "tarball": "https://registry.npmjs.org/@spinejit/pi-btw-cached/-/pi-btw-cached-0.1.0.tgz",
-      "hash": "sha512-NdT4bFSroQRwMW01VurHMA+vXHoegHpmoTK+VjvJxi7DP/bq7afbnsseIIMVmvd4Kq1KBDbxVHmGa+JaUF4okg==",
+      "version": "0.2.0",
+      "tarball": "https://registry.npmjs.org/@spinejit/pi-btw-cached/-/pi-btw-cached-0.2.0.tgz",
+      "hash": "sha512-O9eYev7FiYYRb2pF4dPtUDoyuLSCg8KuFM9rzrSlcRFK0E48970e/wEZNr2kwRYwY49+aFFx5OxKjNs4Iujy+Q==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/GhabiX/pi-btw-cached/main/media/btw.gif",
         "extensions": [
@@ -347672,9 +347610,9 @@
     },
     "introspection-ai-operator": {
       "name": "@introspection-ai/operator",
-      "version": "0.5.7",
-      "tarball": "https://registry.npmjs.org/@introspection-ai/operator/-/operator-0.5.7.tgz",
-      "hash": "sha512-uQJJKbYxu2Cie+VlBGPlU5xzdO2E1HHvn4Fxc6CjUqAUZNXGVYPXW+CzGkNfWQJYedECbdxi4iBwrEgWiv3KnQ==",
+      "version": "0.5.8",
+      "tarball": "https://registry.npmjs.org/@introspection-ai/operator/-/operator-0.5.8.tgz",
+      "hash": "sha512-6LYTFkMDHiSlf3s/rvjStLdLIyh+iQ5v/ShmRPDHzY68YGs0TIKlgn33WkKqwqg1/OVgQOTzU7RzAhrnNz4WOA==",
       "piManifest": {
         "issues": [
           {
@@ -370879,9 +370817,9 @@
     },
     "steveimm-pi-background": {
       "name": "@steveimm/pi-background",
-      "version": "0.1.5",
-      "tarball": "https://registry.npmjs.org/@steveimm/pi-background/-/pi-background-0.1.5.tgz",
-      "hash": "sha512-tqafmankaPSbi/IGvzAk4GMHyjdogua26bt1IJcvCdfyG7cQVc2WhbY//XvwMXWiDMvQa07hPo5Gh73nX4H0xg==",
+      "version": "0.1.8",
+      "tarball": "https://registry.npmjs.org/@steveimm/pi-background/-/pi-background-0.1.8.tgz",
+      "hash": "sha512-+0Z7PRd40BT7ve2y7N26DNLgeJrDFdNlyrc1cFLrRpALOjPM6wrGYDRXwtHoz+X3d+C/1cbq4hqiWaMjgLMQmg==",
       "piManifest": {
         "extensions": [
           "./index.ts"
@@ -370896,7 +370834,7 @@
       "keywords": [
         "pi-package"
       ],
-      "description": "Background commands and polling watchers that notify the Pi agent",
+      "description": "Run background commands, checks, and reminders",
       "downloads": 0
     },
     "sh1so6-pi-claude-quota-router": {
@@ -371961,9 +371899,9 @@
     },
     "steveimm-pi-change-dir": {
       "name": "@steveimm/pi-change-dir",
-      "version": "0.2.0",
-      "tarball": "https://registry.npmjs.org/@steveimm/pi-change-dir/-/pi-change-dir-0.2.0.tgz",
-      "hash": "sha512-0dan5hHluclpawJ/74aKfkd6uV+95xVH4AgGhYy3+VeDUsloDmOdOedMDjiyoR70WYRwvuf8L6U2I7uaFDlWbA==",
+      "version": "0.2.2",
+      "tarball": "https://registry.npmjs.org/@steveimm/pi-change-dir/-/pi-change-dir-0.2.2.tgz",
+      "hash": "sha512-EqINV2v0/9aDsqUBfOPolz91iivCPfMeBeffK9tFOyN4G0vjvP/jFiziXiKsmRXvwFP9fL4QK/MI0AUqbkgcZA==",
       "piManifest": {
         "extensions": [
           "./index.ts"
@@ -371976,7 +371914,7 @@
       "keywords": [
         "pi-package"
       ],
-      "description": "Change Pi working directory with /cd while continuing the current session",
+      "description": "Change the working directory with /cd and continue the current session",
       "downloads": 0
     },
     "shelken-pi-status-bar": {
@@ -373110,9 +373048,9 @@
     },
     "steveimm-pi-queue-message": {
       "name": "@steveimm/pi-queue-message",
-      "version": "0.2.1",
-      "tarball": "https://registry.npmjs.org/@steveimm/pi-queue-message/-/pi-queue-message-0.2.1.tgz",
-      "hash": "sha512-FcK4u7/q6NlY5JbJtrawCxdc4fzdBtbJQJyRL+K1Zxw8NHs1uMATkdA8cxySHLOsndJoFfdNy+z7gWo/ZVFYfA==",
+      "version": "0.2.3",
+      "tarball": "https://registry.npmjs.org/@steveimm/pi-queue-message/-/pi-queue-message-0.2.3.tgz",
+      "hash": "sha512-TZC11fsUczjaptoL86ggKQWJaO3FLtF3Eiytp2h5XzwwH7uZTx3W/Dat+DCKGL2jZ6NCwDgtN4Nb0T+kb5Jmsw==",
       "piManifest": {
         "extensions": [
           "./index.ts"
@@ -373126,7 +373064,7 @@
       "keywords": [
         "pi-package"
       ],
-      "description": "Toggle queued Pi messages or interrupt to send them immediately",
+      "description": "Toggle queued messages with Tab, or interrupt and send them with Alt+S",
       "downloads": 0
     },
     "pi-profile-cycler": {
@@ -378142,9 +378080,9 @@
     },
     "pi-codeblocks": {
       "name": "pi-codeblocks",
-      "version": "0.2.0",
-      "tarball": "https://registry.npmjs.org/pi-codeblocks/-/pi-codeblocks-0.2.0.tgz",
-      "hash": "sha512-oApoV0FJttVGfAPORfvzNaIdJuwawBfSJjKmv9VVjyNgQsr5ylrdvS5eVSAGeKwVEViDfRcXljmtkVxJa9iN1Q==",
+      "version": "0.2.1",
+      "tarball": "https://registry.npmjs.org/pi-codeblocks/-/pi-codeblocks-0.2.1.tgz",
+      "hash": "sha512-73e4ts8i93ZdSgFG+ou5WvemLxr3PeHdxfXx4yKh8aerMvL1XMvmZowC2AdE5jWPMRzPNEehRzI3ToqWFCe04g==",
       "piManifest": {
         "extensions": [
           "./extensions/pi-codeblocks.ts"
@@ -384175,9 +384113,9 @@
     },
     "srobroek-pi-beads-enforcer": {
       "name": "@srobroek/pi-beads-enforcer",
-      "version": "2.10.1",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-beads-enforcer/-/pi-beads-enforcer-2.10.1.tgz",
-      "hash": "sha512-9NwpPyLoYxd1TLSAVkUrs9Sl8inqJtL90LFq3tl19ahUCbW9t0JzkS/3u0fbmE/jVhqHzBl0V6BAu0FMB2IyYg==",
+      "version": "2.11.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-beads-enforcer/-/pi-beads-enforcer-2.11.0.tgz",
+      "hash": "sha512-/hcn+teyv8OOE2NkB5hi5CoXWDLUuy2WgpRgN5cSRhm6F9lQ6D42+QITYhZAhjGQ/uQRMGXbFlsukUtTk7lJdA==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -384203,7 +384141,7 @@
       "keywords": [
         "pi-package"
       ],
-      "description": "Beads issue tracking: bd prime session context, shell gates on bd, git and gh commands, store pinning and the Beads skills.",
+      "description": "Beads issue tracking: a per-session actor on every bash call, the Beads tools and the Beads skills.",
       "downloads": 0
     },
     "srobroek-pi-project": {
@@ -384234,9 +384172,9 @@
     },
     "srobroek-pi-agent-reviewer": {
       "name": "@srobroek/pi-agent-reviewer",
-      "version": "0.22.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-agent-reviewer/-/pi-agent-reviewer-0.22.2.tgz",
-      "hash": "sha512-lCF4lFsBBWXz2D4g3v/ow+MeRNOfHbH0jR5cnF8Y53xR+KZ90OTwQrXWxxBDqvNUzZklLKMT8Y6wZ4K5CVKnOw==",
+      "version": "0.23.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-agent-reviewer/-/pi-agent-reviewer-0.23.0.tgz",
+      "hash": "sha512-n6uSnHOSPuRdhgghKyqhkeB+8BPnkXjg8rvsxBugJlrLvoCZd+z2xqWKbA5fzSq1KQs+3SnWlCFHKUl+9sc7Kg==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -384269,9 +384207,9 @@
     },
     "srobroek-pi-agent-coder": {
       "name": "@srobroek/pi-agent-coder",
-      "version": "0.21.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-agent-coder/-/pi-agent-coder-0.21.2.tgz",
-      "hash": "sha512-5fbO13h2sr11YbDoQoQ4tCvB/ebowoa0GdDGJzmyQncNbTeg+NWsGunnK72ClUYp3DUAVzSompeP5ZSHJ5GiWQ==",
+      "version": "0.22.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-agent-coder/-/pi-agent-coder-0.22.0.tgz",
+      "hash": "sha512-8hsjNi8IcvQNWJmumc2JERUWmEpl6Xy3wA2Cy1oZSovFT0J8sy4/ut10RtWDDtHEdedHp7L1hNcbvhmRfZjB2A==",
       "piManifest": {
         "subagents": {
           "agents": [
@@ -384287,6 +384225,7 @@
         "pi-lens": "*",
         "pi-subagents": "*",
         "pi-web-access": "*",
+        "@srobroek/pi-repomix": "*",
         "@srobroek/pi-whats-new": "*",
         "@srobroek/pi-dep-update": "*",
         "@srobroek/pi-code-quality": "*"
@@ -384383,9 +384322,9 @@
     },
     "srobroek-pi-code-quality": {
       "name": "@srobroek/pi-code-quality",
-      "version": "0.25.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-code-quality/-/pi-code-quality-0.25.2.tgz",
-      "hash": "sha512-27Z4FKV9g9mn88G48mRn0fMFxmRAT2ETRjkhK5axY7yAqqDFZwfCE/c7Jj2o1QE0Zre4+mLVGVEpQp2zDxVf6g==",
+      "version": "0.25.3",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-code-quality/-/pi-code-quality-0.25.3.tgz",
+      "hash": "sha512-QzJcg9I1/5vbZbOJMKaduWoarBMUO4DgJtQaimhpZ3H6wxg5t1bqPeiRGIy8rar7jTZEirwJXZkwpS5nSdNf0w==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -384406,9 +384345,9 @@
     },
     "srobroek-pi-code-challenge": {
       "name": "@srobroek/pi-code-challenge",
-      "version": "2.9.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-code-challenge/-/pi-code-challenge-2.9.2.tgz",
-      "hash": "sha512-ML+oVGec9W65YKECVRmqNb60n7/LOTu1VneUJntZ6jrGvPS6NHK3YrfWenFw3AO9B/M7A0nGSYqCTdgfQ5QY3A==",
+      "version": "2.10.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-code-challenge/-/pi-code-challenge-2.10.0.tgz",
+      "hash": "sha512-TDsMs/8mh8+WBifc56wQOmE9AzuYdRfTk9pJpr/YkAH2yQ/CqdtEyvAOUbfdXHdFooN9kjRGBStHbvqKeTHICQ==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -385519,9 +385458,9 @@
     },
     "srobroek-pi-autopilot": {
       "name": "@srobroek/pi-autopilot",
-      "version": "2.2.3",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-autopilot/-/pi-autopilot-2.2.3.tgz",
-      "hash": "sha512-FVR+24SdZRcwtcLpajgohI5HL8aBx/nbEFkK/DOQI71F5MwjyfxQTvJCFLfZmoUigbjFo2EgDX5ediPCSw1/yQ==",
+      "version": "2.2.4",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-autopilot/-/pi-autopilot-2.2.4.tgz",
+      "hash": "sha512-4E4COspKHEiWdJAklC0cadN07HTK50CDlQFESx7bTgGX6NWdOUS36Gf18DjWDXSu2UjKGxqxxx2WtCjs1BIhUg==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -385545,9 +385484,9 @@
     },
     "srobroek-pi-lang-rust": {
       "name": "@srobroek/pi-lang-rust",
-      "version": "0.16.1",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-lang-rust/-/pi-lang-rust-0.16.1.tgz",
-      "hash": "sha512-SLM+xJCV0skfj7/DKRp3nbl3yHDl3ia9fsVzXM/iusw/oi1KdXR5tl0o83UtY3b0RXC4wl/o09YzGu08SDJKBQ==",
+      "version": "0.16.2",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-lang-rust/-/pi-lang-rust-0.16.2.tgz",
+      "hash": "sha512-YOHAzzpMvSJGJ12VypXGq4vrFicnNWI8HM9t7eneeMjt0cEXgNRKvQtp2PAcdNLShrkwXK6vEZmG69c8jVIYJw==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -385595,9 +385534,9 @@
     },
     "steveimm-pi-better-ui": {
       "name": "@steveimm/pi-better-ui",
-      "version": "0.1.0",
-      "tarball": "https://registry.npmjs.org/@steveimm/pi-better-ui/-/pi-better-ui-0.1.0.tgz",
-      "hash": "sha512-HfmAhDnsaLn+qrNh/g+aqXFQ9ZK/j7ShE/BZAJl7ZP+e73HLUFwxeCPYKMCMT/00GXhfB+4hJbixCse+v/VO6w==",
+      "version": "0.2.3",
+      "tarball": "https://registry.npmjs.org/@steveimm/pi-better-ui/-/pi-better-ui-0.2.3.tgz",
+      "hash": "sha512-x4D3ZWtW8bkA8Hx3YJ3vMh/le72jL4nUHw3KhODqvPVLAFAaNSXQaSXISgY+989+sa9/BksIMdOSkme+4LZV9g==",
       "piManifest": {
         "extensions": [
           "./index.ts"
@@ -385605,13 +385544,13 @@
       },
       "dependencies": {},
       "peerDependencies": {
-        "@earendil-works/pi-tui": ">=1.5.1",
-        "@earendil-works/pi-coding-agent": ">=1.5.1"
+        "@earendil-works/pi-tui": "*",
+        "@earendil-works/pi-coding-agent": "*"
       },
       "keywords": [
         "pi-package"
       ],
-      "description": "Sticky user prompts and response timing for Pi",
+      "description": "Pin messages, keep prompts visible while scrolling, show response timing, draw compact tool rows, and show extension status in the input box",
       "downloads": 0
     },
     "nia-teams-pi-bridge": {
@@ -385836,9 +385775,9 @@
     },
     "srobroek-pi-delivery": {
       "name": "@srobroek/pi-delivery",
-      "version": "1.5.1",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-delivery/-/pi-delivery-1.5.1.tgz",
-      "hash": "sha512-6ENlMYENDaZOtY96eZ176pMSvLKxQw9BVMcDELIPjSz0mg0meYbH1w/rjXnGZ+ZOZIeOpT1iqEI2DyzJCC1Dkw==",
+      "version": "1.6.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-delivery/-/pi-delivery-1.6.0.tgz",
+      "hash": "sha512-T/Btr2+Dc7wf8V602xAw6RxuQMIt/i36jw1JuwpS5QMPUxm2uwlnusguprh1o8rNWha9cBdOkfbg3Vy21pgB6Q==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -386887,9 +386826,9 @@
     },
     "srobroek-pi-dep-update": {
       "name": "@srobroek/pi-dep-update",
-      "version": "1.0.4",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-dep-update/-/pi-dep-update-1.0.4.tgz",
-      "hash": "sha512-R9xjqzCzcSes1pcDFBjDUAm0WxQfR9iNTgoDwwl8e2IE00o7OQpgCDME2YOiYFp5y+Yh72HNlSXDLTv/ZC+Kpw==",
+      "version": "1.0.5",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-dep-update/-/pi-dep-update-1.0.5.tgz",
+      "hash": "sha512-UliwPp+IDlls5gcDaIBApIIPLlJjpocm358DcUSjyNuyMcfMmfcnwCefI9trt9d8lGCsfZ51B56H32nTDfxEEw==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -386911,9 +386850,9 @@
     },
     "srobroek-pi-repomix": {
       "name": "@srobroek/pi-repomix",
-      "version": "0.8.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-repomix/-/pi-repomix-0.8.2.tgz",
-      "hash": "sha512-068FVPrso52wqUKSiHTehckl7gjM5Ju/1uGl2ND9VP/DIdtyMXUFC/KmbrC1A0cr16EOBtJHYOc28mZo+p2TSw==",
+      "version": "0.9.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-repomix/-/pi-repomix-0.9.0.tgz",
+      "hash": "sha512-J4ZDNPFlvKLfY719z15qhwT6XrU43fNVoEGFhMQK+YeO+QNa5H0clGh55JQ9M4NQaRwfR8+nPLfVRrZA6fzqRQ==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -388552,9 +388491,9 @@
     },
     "srobroek-pi-design": {
       "name": "@srobroek/pi-design",
-      "version": "0.19.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-design/-/pi-design-0.19.2.tgz",
-      "hash": "sha512-2go23qw2Q8OThRH54QmR2JsJW2eor5cmhNCgagT6WpmZcLvaPw8xrxEE5Mx9S46X2cF+25iHjLkDSzIMWvHCKQ==",
+      "version": "0.20.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-design/-/pi-design-0.20.0.tgz",
+      "hash": "sha512-FdI8edzH5OV+zrx21Kp/RjTEgDuApomdQcPJfPW6XzVanfcWb37Pk6MATesYdB85HBI3U29OQKMLO2xzI1m5tg==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -389406,15 +389345,17 @@
     },
     "aoshizuku-pi-provider": {
       "name": "@aoshizuku/pi-provider",
-      "version": "0.1.1",
-      "tarball": "https://registry.npmjs.org/@aoshizuku/pi-provider/-/pi-provider-0.1.1.tgz",
-      "hash": "sha512-eWiFGEnVq/ZVW8pSeTJOo4pwvzcRSHpARl0QW6InfOjyt6e5JSWfCegFmJ5EAq1km1O5AFlmPccOIK+7QyjNoA==",
+      "version": "0.2.1",
+      "tarball": "https://registry.npmjs.org/@aoshizuku/pi-provider/-/pi-provider-0.2.1.tgz",
+      "hash": "sha512-D8e0M8txA7QG5NN0+ReV3Vjlqyf/JsgK0pIfXP+RCUcbmf8KOU46WDaxPPu/sXNFFryaLqBQZxjZTLIJPEYPhw==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
         ]
       },
-      "dependencies": {},
+      "dependencies": {
+        "jsonc-parser": "^3.3.1"
+      },
       "peerDependencies": {
         "@earendil-works/pi-ai": "*",
         "@earendil-works/pi-tui": "*",
@@ -389426,7 +389367,7 @@
         "provider",
         "models"
       ],
-      "description": "Manage custom providers and models for pi in a panel: presets, /models discovery, per-field metadata sources",
+      "description": "Manage custom providers and built-in model overrides for pi in a panel: presets, /models discovery, per-field sources",
       "downloads": 0
     },
     "artale-pi-governed": {
@@ -389590,9 +389531,9 @@
     },
     "aoshizuku-pi-memory": {
       "name": "@aoshizuku/pi-memory",
-      "version": "0.1.1",
-      "tarball": "https://registry.npmjs.org/@aoshizuku/pi-memory/-/pi-memory-0.1.1.tgz",
-      "hash": "sha512-5So1MU6VHTA3sMQ3wpdRu3MV2g/dpM71b2YUDbSmZWZ+7/l/wtzwFFsa3k1CyBOwyo7DoGYALfmMP+E2GeUgKg==",
+      "version": "0.2.0",
+      "tarball": "https://registry.npmjs.org/@aoshizuku/pi-memory/-/pi-memory-0.2.0.tgz",
+      "hash": "sha512-BnCc2nKAnUvdQdIeevTz750yrghQ+puRC4st4kl6PF568ux3mt9z5ghYcNUXrwQsd0NHqcSf43gOQ0vSH4v7UQ==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
@@ -390072,9 +390013,9 @@
     },
     "srobroek-pi-agent-researcher": {
       "name": "@srobroek/pi-agent-researcher",
-      "version": "0.17.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-agent-researcher/-/pi-agent-researcher-0.17.2.tgz",
-      "hash": "sha512-i1SP/zCsoOYXZ82/aYiMdElkp8m85TmZhv5lRegnQaXGvFaWpRub34NuxUEXFqGe3mOll3etrfI9XvQOnvqw0w==",
+      "version": "0.18.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-agent-researcher/-/pi-agent-researcher-0.18.0.tgz",
+      "hash": "sha512-C+XKYbcJ2rkfG2Pnxwa73Cim5utipCivDvSZBnGgrtBbEWCFttPrLrdPZ+M9hhNEhXxLTWQAxrcjBzL7n1dbNA==",
       "piManifest": {
         "subagents": {
           "agents": [
@@ -390222,9 +390163,9 @@
     },
     "srobroek-pi-speckit-beads": {
       "name": "@srobroek/pi-speckit-beads",
-      "version": "3.5.1",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-speckit-beads/-/pi-speckit-beads-3.5.1.tgz",
-      "hash": "sha512-57Ge9iUCj91IcRHpNt/PZRZjxBjIusOIipHMgYim5r9oVzWRQNdr2ezhyes9y/A5B41bt77NhNCNGMLFdH64ew==",
+      "version": "3.6.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-speckit-beads/-/pi-speckit-beads-3.6.0.tgz",
+      "hash": "sha512-z6ZrV21odIwx0ow5Kv5huUdJrPRt00GxD2T4xWgXVKmgeJU5hxJE1RCG4SWGWIGpBKGPoQXJst6vgvJln4jGBA==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -390252,9 +390193,9 @@
     },
     "srobroek-pi-agent-mechanic": {
       "name": "@srobroek/pi-agent-mechanic",
-      "version": "0.13.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-agent-mechanic/-/pi-agent-mechanic-0.13.2.tgz",
-      "hash": "sha512-ZgBdBQg4pCTbTAlVG3ZgSkU9JWSpF0QCvHgZpvYUkjNvxPmrwhCRukGDE5e17OZ2VblZMX8QJ81A8lwjYtWkNQ==",
+      "version": "0.14.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-agent-mechanic/-/pi-agent-mechanic-0.14.0.tgz",
+      "hash": "sha512-hngv3y0iTi8JJmN2KP1BW56sdBxo9XeAYg2cQ9iiz6nwEVg+ruvufrXzgnNlTS/NGME62JBWEIQqwY08/zC0gQ==",
       "piManifest": {
         "subagents": {
           "agents": [
@@ -390415,9 +390356,9 @@
     },
     "srobroek-pi-agent-modes": {
       "name": "@srobroek/pi-agent-modes",
-      "version": "2.4.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-agent-modes/-/pi-agent-modes-2.4.2.tgz",
-      "hash": "sha512-iztYxz+NHFxYXPk3s52hSLMDh8S7vIc/NthxoS19xhSjM32Z6xQwxH57iirt/xg1Ock3w0k36y0jBy7htY0IxA==",
+      "version": "2.5.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-agent-modes/-/pi-agent-modes-2.5.0.tgz",
+      "hash": "sha512-iaHvBujoAFqZyfq0CqauuNNFL6mKZHC+7PAQdlkfw85vLNRw04zhTjXtxUnP8kYgSc+0CcPbS3nMri167+FbQA==",
       "piManifest": {
         "subagents": {
           "agents": [
@@ -390598,9 +390539,9 @@
     },
     "srobroek-pi-debate": {
       "name": "@srobroek/pi-debate",
-      "version": "1.4.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-debate/-/pi-debate-1.4.2.tgz",
-      "hash": "sha512-v2QkDTZlu8heGM7GCxa1eLPrS+OD5KH+JPH97bEQUfp5u/H5gjaxm8gguxc9F6piHVfQJX1XEpmBcHjD2kOcHQ==",
+      "version": "1.5.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-debate/-/pi-debate-1.5.0.tgz",
+      "hash": "sha512-gaBzei9ZIGfEJrLL5OBSMARM5Whats+1S+MvKAjAA85DN1GHiY4k09q5iDuwRDYWBOoZdgcYzjQuq6yGvlxbxA==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -390794,9 +390735,9 @@
     },
     "pi-team-mode": {
       "name": "pi-team-mode",
-      "version": "0.1.23",
-      "tarball": "https://registry.npmjs.org/pi-team-mode/-/pi-team-mode-0.1.23.tgz",
-      "hash": "sha512-HU6YecyEyud0yGDtGPjiAEN96UG63XLHb6dvD8GKT/IGq9BbXal0aIdTH8/We7F99vQAH1xVNdV1XDjVboNBhA==",
+      "version": "0.1.24",
+      "tarball": "https://registry.npmjs.org/pi-team-mode/-/pi-team-mode-0.1.24.tgz",
+      "hash": "sha512-6W2R+QQHBJaOtzQmnainDQnk0CPyXiS8igTZDIZ79s06Ggd6nQNhcpVDoxyAZZqM90ui9IAiNvOv24fqv2NN3g==",
       "piManifest": {
         "extensions": [
           "./dist/extension.js"
@@ -390867,9 +390808,9 @@
     },
     "pi-better-server": {
       "name": "pi-better-server",
-      "version": "0.18.6",
-      "tarball": "https://registry.npmjs.org/pi-better-server/-/pi-better-server-0.18.6.tgz",
-      "hash": "sha512-oRIvGhus5H9HU5ZjCyGVppov8zhCQldoJObFxBOI8TdHMgx+Ky3CYph/o2CoiJHCuKEPBYT6FxV17X7iYZGXOQ==",
+      "version": "0.19.0",
+      "tarball": "https://registry.npmjs.org/pi-better-server/-/pi-better-server-0.19.0.tgz",
+      "hash": "sha512-O87J2hopkN/nSUbckxJB9dDLnh4Jc57/GD0Npww7IzMNy5l/RjFqaEtl8+lld8XbGbr8OXp5aNqAWZZJFTWoLw==",
       "piManifest": {
         "extensions": [
           "./extensions/detach.ts",
@@ -390900,9 +390841,9 @@
     },
     "srobroek-pi-user-journeys": {
       "name": "@srobroek/pi-user-journeys",
-      "version": "0.8.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-user-journeys/-/pi-user-journeys-0.8.2.tgz",
-      "hash": "sha512-De4mdZrF+0nqaPUrt9zk8W35qrc65N/gEB9VU9xBNWGUoEz7+M4qeJyjgpA9IMDnvOvOhROXKhoc6FjeOCvVOQ==",
+      "version": "0.8.3",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-user-journeys/-/pi-user-journeys-0.8.3.tgz",
+      "hash": "sha512-K65rAO4fXsoWkNTKyNF8Z5oJOMCuh5ZZKiTxX+mwP50jNwsGxrTF2ZBZSfjWGkvNgk+TIkkL4ncGyhI4qT27bA==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -391204,9 +391145,9 @@
     },
     "srobroek-pi-find-tools": {
       "name": "@srobroek/pi-find-tools",
-      "version": "1.0.4",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-find-tools/-/pi-find-tools-1.0.4.tgz",
-      "hash": "sha512-vUdPU+JPVTuO2NK1m8ahxTXOXZw20D+6GN/3cTe0iJmDP8/2sOEdQOaWPvgSDI1CktEIF8GrQNCWSL6eIuJLAg==",
+      "version": "1.0.5",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-find-tools/-/pi-find-tools-1.0.5.tgz",
+      "hash": "sha512-ihSUTVvmEvf2NOByIgqac2Et4C2xDqfCwwAWqYIlAxIxqF6uUuWq8sRMUeVO5bRS321nxQuf63Mgop0gEsi8hg==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -391302,9 +391243,9 @@
     },
     "pi-spectorque": {
       "name": "pi-spectorque",
-      "version": "0.5.4",
-      "tarball": "https://registry.npmjs.org/pi-spectorque/-/pi-spectorque-0.5.4.tgz",
-      "hash": "sha512-Tj1jzXT8uScLKr+xbjpnS5WC/HuRp/sQiyIi6X5NpBv/r/sr5XjSWrd9TTFzh+LP67OWsgW3P3AcMqtHn3hpPw==",
+      "version": "0.5.5",
+      "tarball": "https://registry.npmjs.org/pi-spectorque/-/pi-spectorque-0.5.5.tgz",
+      "hash": "sha512-fH/gavjyEBtBXV8K/X7DCxuWrpKAfyGE+bDhNegEW/s7ytShcV10W0/J7gzda79dEH0kFthlfVcbLgmBH5BfqQ==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/jayanez/spec-torque/b4d86e053687a617e3dbcbae2f89eb7002e38f17/docs/assets/panels/pi.png",
         "video": "https://cdn.jsdelivr.net/gh/jayanez/spec-torque@3c1747797cc198f2aca7956336852f394ffa86e6/docs/assets/listing/pi-booking-review.mp4",
@@ -393273,9 +393214,9 @@
     },
     "srobroek-pi-secret-store": {
       "name": "@srobroek/pi-secret-store",
-      "version": "2.0.5",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-secret-store/-/pi-secret-store-2.0.5.tgz",
-      "hash": "sha512-h6DLbNqgvR8IM0RyBFImEZX5+TF6yPzo5WMZxLdTTkGEEUhSS/AeU6feouBXjDeXqCYUpHfHuWDs+pFj2iCJ5g==",
+      "version": "2.0.6",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-secret-store/-/pi-secret-store-2.0.6.tgz",
+      "hash": "sha512-vC5DJkxdv5lbSPoyONLK3BpuOOuUpGm4ShdI//ULsLLwDbsPWp3t0KIQx1hrU8AFj6TWpXWl99iRnUislnroIw==",
       "piManifest": {
         "extensions": [
           "./extensions/secret-store.js"
@@ -394861,9 +394802,9 @@
     },
     "srobroek-pi-whats-new": {
       "name": "@srobroek/pi-whats-new",
-      "version": "1.1.2",
-      "tarball": "https://registry.npmjs.org/@srobroek/pi-whats-new/-/pi-whats-new-1.1.2.tgz",
-      "hash": "sha512-3eyE0aqRd8sAk3IN8s6wiiFBsbDlmsez7ARScM00kthl90UsULrX2lEushOYe29QbGANUn0Qw4HN5qNOCcBFzQ==",
+      "version": "1.2.0",
+      "tarball": "https://registry.npmjs.org/@srobroek/pi-whats-new/-/pi-whats-new-1.2.0.tgz",
+      "hash": "sha512-HoXmaC2RK/oY/fMpAY0UmDAdyA0cnkbktcAUrNZ7lr4/n4QwB9GE1AUwNENHTZjZVBg5pql9r4URqyk5yrqeEg==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -397632,9 +397573,9 @@
     },
     "pi-agent-handoff": {
       "name": "pi-agent-handoff",
-      "version": "0.13.14",
-      "tarball": "https://registry.npmjs.org/pi-agent-handoff/-/pi-agent-handoff-0.13.14.tgz",
-      "hash": "sha512-TkfanWFg5c2VP/UhMS2x0TFBnm8urQKMt7Mp6VpeFx9l1xfCWf/lX8ifECHSowSw4P7DC8h8DdgoirK08fRAbw==",
+      "version": "0.14.0",
+      "tarball": "https://registry.npmjs.org/pi-agent-handoff/-/pi-agent-handoff-0.14.0.tgz",
+      "hash": "sha512-MhSZorF6p63CpjHfmkR5Jmp7w7k5nRQIz4E47rmqIVEbv3AC56Rpt71YTsyoawtn8meC08XVaJX3pRvI/BVJJw==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -397644,6 +397585,7 @@
         ]
       },
       "dependencies": {
+        "pi-auto-core": "^0.3.0",
         "pi-hub-client": "^0.1.4",
         "pi-plugin-kit": "^0.6.9",
         "pi-session-inject": "^0.1.0"
@@ -398461,9 +398403,9 @@
     },
     "astrofoundry-astrogate": {
       "name": "@astrofoundry/astrogate",
-      "version": "0.1.71",
-      "tarball": "https://registry.npmjs.org/@astrofoundry/astrogate/-/astrogate-0.1.71.tgz",
-      "hash": "sha512-71/CFs2sKW6aJ5uparIPr//eS7PwHohRIgEKVX/Zf/7oF1ATkn8WjMt0Rx7pnUlnJp/9W/TUF0c3axNQFjbw5A==",
+      "version": "0.1.72",
+      "tarball": "https://registry.npmjs.org/@astrofoundry/astrogate/-/astrogate-0.1.72.tgz",
+      "hash": "sha512-ihd9Xn+hgmd6ScFGrC9snI4KdaXnzQtpaILANaT0wL/BJE/S1nDWWbhoQ8c2TzPm09xjT5Bo/bha009v+URF4A==",
       "piManifest": {
         "extensions": [
           "./dist/extensions"
@@ -398794,9 +398736,9 @@
     },
     "pi-mailbox": {
       "name": "pi-mailbox",
-      "version": "0.13.2",
-      "tarball": "https://registry.npmjs.org/pi-mailbox/-/pi-mailbox-0.13.2.tgz",
-      "hash": "sha512-kCxTvCT8i3YotqpN+wDcsOEMesmWKojKcdH6JB4T4qKILP12Odd+PBCyGR4DwwyxEhgMr5Okdw9UkPt4YihGIg==",
+      "version": "0.14.0",
+      "tarball": "https://registry.npmjs.org/pi-mailbox/-/pi-mailbox-0.14.0.tgz",
+      "hash": "sha512-njYaXBOiNy8Jlyk2tOKmKslni9CY70T8yvi+R9/pbV3j7ysLc2zlfb76DlYMOkwizmhIaDA9NaDY4Ir7ySrSZA==",
       "piManifest": {
         "extensions": [
           "./index.ts"
@@ -398922,9 +398864,9 @@
     },
     "aoshizuku-pi-shizuku-settings": {
       "name": "@aoshizuku/pi-shizuku-settings",
-      "version": "0.1.1",
-      "tarball": "https://registry.npmjs.org/@aoshizuku/pi-shizuku-settings/-/pi-shizuku-settings-0.1.1.tgz",
-      "hash": "sha512-CZGG7bO2KaZQIn4EWac8N9RqcpG5oSgVpGq7r7rVYy7XXpCuD3/o4glNFAyN9UZEcWrdwTiIqKVBZSQEK6ItPA==",
+      "version": "0.2.0",
+      "tarball": "https://registry.npmjs.org/@aoshizuku/pi-shizuku-settings/-/pi-shizuku-settings-0.2.0.tgz",
+      "hash": "sha512-7EijdES68LJMWALsO3aWMZFm9RK5qavf5YtKnVz7K/JOW/srhLJNHrF34KdN+u5gSvWhKxurgWgy54sjuFBaOg==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
@@ -399146,9 +399088,9 @@
     },
     "aoshizuku-pi-sessions": {
       "name": "@aoshizuku/pi-sessions",
-      "version": "0.1.1",
-      "tarball": "https://registry.npmjs.org/@aoshizuku/pi-sessions/-/pi-sessions-0.1.1.tgz",
-      "hash": "sha512-Gr6dr1VvEl9gLosYkcfGZHdtsJ6/sk5IPP883Mu1ycKHq1T1M/Bumi4cafDCUoQ1Hff3v7YgdRsYCJkfeNygUg==",
+      "version": "0.2.0",
+      "tarball": "https://registry.npmjs.org/@aoshizuku/pi-sessions/-/pi-sessions-0.2.0.tgz",
+      "hash": "sha512-vuvVPOcRXo/BNAhd/kmlD6tvtTrLBcdZjsRelVM9vmjcnujA8vqqdfQfRVaAj514Pr0GFlzv26r4fqYIyJb+Ag==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
@@ -399396,9 +399338,9 @@
     },
     "duanz-pi-d-reach": {
       "name": "@duanz/pi-d-reach",
-      "version": "1.0.8",
-      "tarball": "https://registry.npmjs.org/@duanz/pi-d-reach/-/pi-d-reach-1.0.8.tgz",
-      "hash": "sha512-k1htorDK82ybalGU5k+N4SlXnI8mm3XnoNlVLoW+e28IkIqhdLHukX4pRYTSs0T9RAJxFVCQjJeBah6AOIp+6g==",
+      "version": "1.0.9",
+      "tarball": "https://registry.npmjs.org/@duanz/pi-d-reach/-/pi-d-reach-1.0.9.tgz",
+      "hash": "sha512-DqacJ7AvznaxASu3nLsTjObRGwwvDBoEkzj2TNJnp5A+TVRlUQdWOnXGblA+gwPE+RvHoVLyKGD8V1fLHDAIPw==",
       "piManifest": {
         "extensions": [
           "./plugin/index.ts"
@@ -399418,7 +399360,7 @@
         "scrape",
         "bilingual"
       ],
-      "description": "Bilingual multi-channel search (27 channels) + 10-tier web fetching + video understanding — the search front door for pi, with quota accounting, SSRF guards, and a 15-minute cache",
+      "description": "Bilingual multi-channel search (43 channels) + 11-tier web fetching + video understanding — the search front door for pi, with quota accounting, SSRF guards, and a 15-minute cache",
       "downloads": 0
     },
     "serendevity-pi-gtd": {
@@ -400097,16 +400039,16 @@
     },
     "pi-auto-unattended": {
       "name": "pi-auto-unattended",
-      "version": "7.3.0",
-      "tarball": "https://registry.npmjs.org/pi-auto-unattended/-/pi-auto-unattended-7.3.0.tgz",
-      "hash": "sha512-jc/HkGz+9vnCCe5pLnBT7Dy2MnEi5Kr2oBvL7BDsFx6JXBIODiW2fgzWOgDMdZHYqPZg3fXlF814n8V4tuIWIg==",
+      "version": "7.4.0",
+      "tarball": "https://registry.npmjs.org/pi-auto-unattended/-/pi-auto-unattended-7.4.0.tgz",
+      "hash": "sha512-BbGu7fuGKc7HBGJLBxBRANyYY3uc3QaccNdYjq/1EKn7Wwk3KRjeNDQ/sqB4R8tO0V1ZvXpUN7Yv/060z9chiw==",
       "piManifest": {
         "extensions": [
           "./extensions/pi-auto.ts"
         ]
       },
       "dependencies": {
-        "pi-auto-core": "^0.2.0",
+        "pi-auto-core": "^0.3.0",
         "pi-plugin-kit": "^0.6.9",
         "pi-session-inject": "^0.1.0"
       },
@@ -400666,9 +400608,9 @@
     },
     "jalaxy33-pi-permission": {
       "name": "@jalaxy33/pi-permission",
-      "version": "0.8.0",
-      "tarball": "https://registry.npmjs.org/@jalaxy33/pi-permission/-/pi-permission-0.8.0.tgz",
-      "hash": "sha512-sGTvVPqxOxOHuwR7WDQ7ESElXePN8m7SCFwXQ4UktiBFU/IDtQP8akmGIh1AbNvJEoUTjQn7UesMyaT1gHKjUQ==",
+      "version": "0.8.1",
+      "tarball": "https://registry.npmjs.org/@jalaxy33/pi-permission/-/pi-permission-0.8.1.tgz",
+      "hash": "sha512-geFGTzLEVkJl8JK1L70xtMchbyK/+cPzQG9J+LIlmi1mwh09sOLdHTxCcYZFz2FTJ3uatZU9p/F/d3Z3aaU4dg==",
       "piManifest": {
         "extensions": [
           "./index.ts"
@@ -402929,9 +402871,9 @@
     },
     "steveimm-pi-chat-template-kwargs": {
       "name": "@steveimm/pi-chat-template-kwargs",
-      "version": "0.2.1",
-      "tarball": "https://registry.npmjs.org/@steveimm/pi-chat-template-kwargs/-/pi-chat-template-kwargs-0.2.1.tgz",
-      "hash": "sha512-6rLcV9glZKhJqurOUoD4H3kZU58RNgRzDzCjW1rq9pMk6b1onjsbqSI9ZG/PEMBHudKBdWaQMWRNQ3Q39WkJ0g==",
+      "version": "0.2.2",
+      "tarball": "https://registry.npmjs.org/@steveimm/pi-chat-template-kwargs/-/pi-chat-template-kwargs-0.2.2.tgz",
+      "hash": "sha512-cVzCb9kPXsa8ztcwX6Rl0z3tK8GPooYDam9EdG2oOVnjBU/8rPBQgV+Kjuu1+3Lf/K1P0tHKzpI/3tzAaeWyhw==",
       "piManifest": {
         "extensions": [
           "./index.ts"
@@ -402945,7 +402887,7 @@
       "keywords": [
         "pi-package"
       ],
-      "description": "Pi extension: override chat_template_kwargs on the fly via /ctk",
+      "description": "Override chat_template_kwargs during a session with /ctk",
       "downloads": 0
     },
     "aiwayds-pi-orchestrator": {
@@ -407928,11 +407870,11 @@
     },
     "lusor-pi-phone-use": {
       "name": "@lusor/pi-phone-use",
-      "version": "0.3.2",
-      "tarball": "https://registry.npmjs.org/@lusor/pi-phone-use/-/pi-phone-use-0.3.2.tgz",
-      "hash": "sha512-Yf1Ro62DrB3xuDeNYuloeipV9YGvk/dRLxYpYmkQnFHbEz/Lu4oIGQYvH2IkgkirE5S/QrJOWtYbkJfKxR1JhA==",
+      "version": "0.3.3",
+      "tarball": "https://registry.npmjs.org/@lusor/pi-phone-use/-/pi-phone-use-0.3.3.tgz",
+      "hash": "sha512-/DH74kjZJFZSXHTEzefsT3+WzSTeKYQzHkCeyYb+57yPfb6tPwajG0l14h/LMh0s3Roe7bfyHZbw6Zl0g8x5cA==",
       "piManifest": {
-        "image": "https://unpkg.com/@lusor/pi-phone-use@0.3.2/assets/preview.png",
+        "image": "https://unpkg.com/@lusor/pi-phone-use@0.3.3/assets/preview.png",
         "skills": [
           "./skills"
         ],
@@ -408546,9 +408488,9 @@
     },
     "zetaloop-born-native": {
       "name": "@zetaloop/born-native",
-      "version": "0.3.2",
-      "tarball": "https://registry.npmjs.org/@zetaloop/born-native/-/born-native-0.3.2.tgz",
-      "hash": "sha512-1qquhdQwE35oqVN+FROn2/r6AUzliXfapU4kd6wqBQZK43t+1sgaVigKEBlJrRqu33nJRrAIQ3KWydjslt5yQg==",
+      "version": "0.4.0",
+      "tarball": "https://registry.npmjs.org/@zetaloop/born-native/-/born-native-0.4.0.tgz",
+      "hash": "sha512-fC6eru896mC70if7dfzTKQWixPijtBzx4G+zpZ+hx6HlK75qffO5lBbBBajW1LRDB15hGXFo/Dg+Cj6ndVpurQ==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
@@ -408928,16 +408870,16 @@
     },
     "ocsi-pi": {
       "name": "ocsi-pi",
-      "version": "0.0.16",
-      "tarball": "https://registry.npmjs.org/ocsi-pi/-/ocsi-pi-0.0.16.tgz",
-      "hash": "sha512-u69mWEvbL6XHubEkGLSHzRqT4UEyhAltkCpWRH4aLJxGjR8192hfvwJXi+bkal0qkXIqmiDh4XeKQkqB9eGlqg==",
+      "version": "0.0.20",
+      "tarball": "https://registry.npmjs.org/ocsi-pi/-/ocsi-pi-0.0.20.tgz",
+      "hash": "sha512-iSfbxkHH7gLR6/JEVNvYGA0VC7AEvKbgObVrqltOXotO1StBwQznDfXmrXDR5d8gKR0SYzlxkvueOpweBiGFGQ==",
       "piManifest": {
         "extensions": [
           "./src/extension.ts"
         ]
       },
       "dependencies": {
-        "opencode-self-improvement": "0.52.8"
+        "opencode-self-improvement": "0.52.12"
       },
       "peerDependencies": {
         "@earendil-works/pi-coding-agent": "1.7.0"
@@ -412255,9 +412197,9 @@
     },
     "brom95-pi-workbench": {
       "name": "@brom95/pi-workbench",
-      "version": "0.1.5",
-      "tarball": "https://registry.npmjs.org/@brom95/pi-workbench/-/pi-workbench-0.1.5.tgz",
-      "hash": "sha512-SPNkoVnFqbtMC/OYBSLbTshx48KA6fg7MuQfbzRSwqH1Uof25/DajeAorjr84BdiM0QHQLge44YMeuUQIWCZjQ==",
+      "version": "0.2.1",
+      "tarball": "https://registry.npmjs.org/@brom95/pi-workbench/-/pi-workbench-0.2.1.tgz",
+      "hash": "sha512-ivOtgBPqp+mertuYR9jplegVE7OdMJ7JLD4eejGotP/8wH8qYMS0eIAKMMQnOzxG+oMVmJwqPIC1PBTf6yf4ng==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -415262,9 +415204,9 @@
     },
     "pi-plugins-ecosystem": {
       "name": "pi-plugins-ecosystem",
-      "version": "0.3.24",
-      "tarball": "https://registry.npmjs.org/pi-plugins-ecosystem/-/pi-plugins-ecosystem-0.3.24.tgz",
-      "hash": "sha512-lgbJFSrdLcZrQYE4cOH/1kaxRye3df6iH0ETn/IeKdQqpN4XXBiPonb+5tb8iTRmGrEPO1fzOCRFZH3zD0PUlg==",
+      "version": "0.3.25",
+      "tarball": "https://registry.npmjs.org/pi-plugins-ecosystem/-/pi-plugins-ecosystem-0.3.25.tgz",
+      "hash": "sha512-q7S9fIvez3NEV4Vh4vHq3779fZF017YlLG3Q0/HaigIt2EdtmihfNPtxFpCfpNK0ZgI4C3nAz8tBrdO82N5Zsg==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -417645,9 +417587,9 @@
     },
     "pi-peer-agent": {
       "name": "pi-peer-agent",
-      "version": "0.6.10",
-      "tarball": "https://registry.npmjs.org/pi-peer-agent/-/pi-peer-agent-0.6.10.tgz",
-      "hash": "sha512-SzdzPDmsCSMoF1nxn6WY16N26+7Tq5vznrPGULTIbeI7sDJZXmOfgBtPgmsise1fdzsjI9jnBSuV9EwUGHIL+A==",
+      "version": "0.7.0",
+      "tarball": "https://registry.npmjs.org/pi-peer-agent/-/pi-peer-agent-0.7.0.tgz",
+      "hash": "sha512-PI84r224xGoWeg2Ub/3bj9wXizLL3TaXzcBy1StyYQMWQFiNa0StZw8JnZ5dAMqTG1VS/HuoNhxJ0pL8wwLm/A==",
       "piManifest": {
         "extensions": [
           "./extensions/pi-peer-agent.ts"
@@ -420333,9 +420275,9 @@
     },
     "rogeecn-pi-hindsight": {
       "name": "@rogeecn/pi-hindsight",
-      "version": "4.0.0",
-      "tarball": "https://registry.npmjs.org/@rogeecn/pi-hindsight/-/pi-hindsight-4.0.0.tgz",
-      "hash": "sha512-kd5WfbpQpUVILzanIbpDUy64khIaDyeuYPlpSlaK5MXnhf9LitbvyqUuEmQCiRUj9ydcncPBHquu/CmRXyg70g==",
+      "version": "4.0.1",
+      "tarball": "https://registry.npmjs.org/@rogeecn/pi-hindsight/-/pi-hindsight-4.0.1.tgz",
+      "hash": "sha512-+cyI25BFaxRnj51szWZNyqqv+C5jg/XNxo86Ha2qmKFrixGpN+sUmwe19p1tZSw5mk6WZt1gbHZ3zQs4bs5QVQ==",
       "piManifest": {
         "skills": [
           "skills"
@@ -421957,9 +421899,9 @@
     },
     "pi-persistent": {
       "name": "pi-persistent",
-      "version": "1.2.1",
-      "tarball": "https://registry.npmjs.org/pi-persistent/-/pi-persistent-1.2.1.tgz",
-      "hash": "sha512-qEi/rcgTjwLvoGcmw0SWJBh/e78XXNS5SAHnEyasuCuCc9HZ5islE48dbH43BcVmwsPrKbbBfWTCTSfDaf/c/g==",
+      "version": "1.2.2",
+      "tarball": "https://registry.npmjs.org/pi-persistent/-/pi-persistent-1.2.2.tgz",
+      "hash": "sha512-oYomab3xbcdiv7ZcvceBZKViXtSi3bwaZoRhoXr0VFJyHAbOYewj/fhX1nt3wiy+kNLy6Gkm6sAhg6oDQmPtcw==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -422093,9 +422035,9 @@
     },
     "duanz-pi-d-deck": {
       "name": "@duanz/pi-d-deck",
-      "version": "1.0.14",
-      "tarball": "https://registry.npmjs.org/@duanz/pi-d-deck/-/pi-d-deck-1.0.14.tgz",
-      "hash": "sha512-qVMWgge0qjrJvtvlHm+chKnTQQ63/Qq2Jc3jcUeQMd1fkTOV16AQDLgCrEmz9xZG8vRiv/NmyYW1PWZfpkJu8w==",
+      "version": "1.0.16",
+      "tarball": "https://registry.npmjs.org/@duanz/pi-d-deck/-/pi-d-deck-1.0.16.tgz",
+      "hash": "sha512-rQen+FC06wmBY11xN0aP+SsUuL/bYxfhpsUstTmy4pYE4Ez0ybKdigI8TxUD4AmMZMWTAXPk40alFsrIjIdfCg==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/DuanZGit/D-Hub/master/docs/covers/d-deck.png",
         "extensions": [
@@ -422241,31 +422183,6 @@
         "gentle-shell-extension"
       ],
       "description": "Local-first remote control for Gentle Shell sessions: live activity feed, steering, git diff, file drop and phone pairing from a single Rust daemon.",
-      "downloads": 0
-    },
-    "pi-latest-output-pager": {
-      "name": "pi-latest-output-pager",
-      "version": "0.5.0",
-      "tarball": "https://registry.npmjs.org/pi-latest-output-pager/-/pi-latest-output-pager-0.5.0.tgz",
-      "hash": "sha512-huEtYUXY7IsismZkIP+xOkhZNTnBWW5i+kdgA355GG3rXzjLdEsWreSeiJmmrshopsedN9SaXioea6Pfh9DkWw==",
-      "piManifest": {
-        "extensions": [
-          "./extensions"
-        ]
-      },
-      "dependencies": {},
-      "peerDependencies": {
-        "@earendil-works/pi-tui": "*",
-        "@earendil-works/pi-coding-agent": "*"
-      },
-      "keywords": [
-        "pi-package",
-        "pi",
-        "extension",
-        "pager",
-        "history"
-      ],
-      "description": "A less-like pager for pi assistant output, with follow-up questions asked without leaving the page",
       "downloads": 0
     },
     "pi-lean-usage": {
@@ -422528,15 +422445,16 @@
     },
     "pi-taskboard": {
       "name": "pi-taskboard",
-      "version": "0.3.12",
-      "tarball": "https://registry.npmjs.org/pi-taskboard/-/pi-taskboard-0.3.12.tgz",
-      "hash": "sha512-vTopbK4TZcRu3cdH4Wb+78bGntVpMM9CyvCw+UDQituBxo+caWReMObsY1LxEz6fkk+A/AvddcYwxVIuu4CeaA==",
+      "version": "0.4.0",
+      "tarball": "https://registry.npmjs.org/pi-taskboard/-/pi-taskboard-0.4.0.tgz",
+      "hash": "sha512-rJipeMJKFO5u/Zp27qTwPSOQLzcs71QLVDDDLlG5UQXDaTZKof8/mkxSGre2wFFOUuUEu+ISfSMI2l1OkECXeQ==",
       "piManifest": {
         "extensions": [
           "./extensions/pi-taskboard.ts"
         ]
       },
       "dependencies": {
+        "pi-auto-core": "^0.3.0",
         "pi-hub-client": "^0.1.4",
         "pi-plugin-kit": "^0.6.9",
         "pi-source-gate": "^0.1.4",
@@ -422864,9 +422782,9 @@
     },
     "omagents-omagents-pi": {
       "name": "@omagents/omagents-pi",
-      "version": "0.23.0",
-      "tarball": "https://registry.npmjs.org/@omagents/omagents-pi/-/omagents-pi-0.23.0.tgz",
-      "hash": "sha512-B/WWScXYXs+fMTzqNd3HZVggvy40Q4pSTVZMvPFq6K97StO3V9s0qnCvfH4IkVmOeu0JYDUKw6vwchLEGjE3Ww==",
+      "version": "0.24.0",
+      "tarball": "https://registry.npmjs.org/@omagents/omagents-pi/-/omagents-pi-0.24.0.tgz",
+      "hash": "sha512-/7kx3N3sYX/PwfvM5hG8rL47vcNK5gY8e3hXoZYMUjVoq2v6/N6e+9hTHcm212Ue8QZXsHKNEa6nL+2gfuqhKQ==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/omagents/omagents/main/docs/assets/pi/pi-package-cover.png",
         "video": "https://github.com/omagents/omagents/raw/refs/heads/main/docs/assets/pi/pi-demo.mp4",
@@ -422875,7 +422793,7 @@
         ]
       },
       "dependencies": {
-        "@omagents/core": "0.23.0"
+        "@omagents/core": "0.24.0"
       },
       "peerDependencies": {
         "typebox": "*",
@@ -423574,6 +423492,253 @@
         "situational-awareness"
       ],
       "description": "Soundings for Pi: timed questions with a declared reversible default — proceed while the human is away, review and reverse on return.",
+      "downloads": 0
+    },
+    "agimon-ai-po-di": {
+      "name": "@agimon-ai/po-di",
+      "version": "0.0.2-alpha.225",
+      "tarball": "https://registry.npmjs.org/@agimon-ai/po-di/-/po-di-0.0.2-alpha.225.tgz",
+      "hash": "sha512-ZXhmIkVAZSjaVDF37trHzipeaCa2d+lmhwwVEIWlUV84tNvpYI5DhaTezhmzi/R9vhiobX//HGdk4b5J3gCBnA==",
+      "piManifest": {},
+      "dependencies": {
+        "effect": "4.2.1"
+      },
+      "peerDependencies": {},
+      "keywords": [
+        "ai",
+        "coding-agent",
+        "developer-tools",
+        "pi-package",
+        "po",
+        "typescript"
+      ],
+      "description": "Portable Effect dependency graph, lifecycle and readiness primitives.",
+      "downloads": 0
+    },
+    "pi-agent-brief": {
+      "name": "pi-agent-brief",
+      "version": "0.5.0",
+      "tarball": "https://registry.npmjs.org/pi-agent-brief/-/pi-agent-brief-0.5.0.tgz",
+      "hash": "sha512-aBW/XB4W4GYE8aebq18Q4YlsL0J8ws6olCzbGSforpy/Abm1Z5672rQbyUXkl6vePYTx6X09Kow+sEqEIUKuIQ==",
+      "piManifest": {
+        "extensions": [
+          "./index.ts"
+        ]
+      },
+      "dependencies": {},
+      "peerDependencies": {
+        "typebox": ">=1.3.27 <2",
+        "@earendil-works/pi-tui": ">=1.10.0 <2",
+        "@earendil-works/pi-coding-agent": ">=1.10.0 <2"
+      },
+      "keywords": [
+        "pi-package",
+        "pi-extension",
+        "pi",
+        "subagent",
+        "delegation",
+        "budget"
+      ],
+      "description": "Subagent delegation with a hard cost ceiling: brief an isolated agent, get a bounded digest back.",
+      "downloads": 0
+    },
+    "pi-tether": {
+      "name": "pi-tether",
+      "version": "0.1.5",
+      "tarball": "https://registry.npmjs.org/pi-tether/-/pi-tether-0.1.5.tgz",
+      "hash": "sha512-hAEsoaGtdx7lohTEymQYB0SnFo6SzxExyTOU37TyNyRvnZKxf9zSca3UzL5TEA+RMMmb4F1bnYZd+RL6vK9j2Q==",
+      "piManifest": {
+        "image": "https://raw.githubusercontent.com/jacobaraujo7/pi_tether/main/branding/banner.png",
+        "extensions": [
+          "./dist"
+        ]
+      },
+      "dependencies": {
+        "ws": "^8.23.4",
+        "zod": "^4.6.7",
+        "croner": "^10.0.1",
+        "@noble/ed25519": "^3.3.0",
+        "qrcode-terminal": "^0.12.0",
+        "@napi-rs/keyring": "^1.3.0",
+        "@modelcontextprotocol/sdk": "^1.32.3"
+      },
+      "peerDependencies": {
+        "typebox": "*",
+        "@earendil-works/pi-tui": "*",
+        "@earendil-works/pi-coding-agent": "*"
+      },
+      "keywords": [
+        "pi",
+        "pi-package",
+        "pi-extension",
+        "pi-coding-agent",
+        "remote-control",
+        "mobile",
+        "coding-agent",
+        "agent-mesh",
+        "agent-network",
+        "uds",
+        "broker",
+        "qr-pairing",
+        "websocket"
+      ],
+      "description": "Mobile remote control and local agent mesh for the Pi coding agent. Pair your phone via QR over a relay, watch tool calls in real time, run multi-Pi sessions over a local Unix Domain Socket broker, and let agents talk to each other through structured requ",
+      "downloads": 0
+    },
+    "dougbots-pi-poo-tools": {
+      "name": "@dougbots/pi-poo-tools",
+      "version": "0.4.0",
+      "tarball": "https://registry.npmjs.org/@dougbots/pi-poo-tools/-/pi-poo-tools-0.4.0.tgz",
+      "hash": "sha512-Q6BJxl0rTzBh3ZkbnbYYjSbIbRzzZr/V7/BEt698IvlPivoTeC4gKcLtOzUMLCMDMbH+4bfM2TfwiDNigcuwmA==",
+      "piManifest": {
+        "extensions": [
+          "./src/index.ts"
+        ]
+      },
+      "dependencies": {
+        "@dougbots/agent-feeds-core": "^0.5.0"
+      },
+      "peerDependencies": {
+        "typebox": "*",
+        "@earendil-works/pi-ai": "*",
+        "@earendil-works/pi-tui": "*",
+        "@earendil-works/pi-agent-core": "*",
+        "@earendil-works/pi-coding-agent": "*"
+      },
+      "keywords": [
+        "pi-package",
+        "pi",
+        "pi-extension"
+      ],
+      "description": "Event-driven async jobs, feeds, scripts, and bash hygiene from poo (gopoo.dev) for Pi",
+      "downloads": 0
+    },
+    "pi-jev-picks": {
+      "name": "pi-jev-picks",
+      "version": "0.2.0",
+      "tarball": "https://registry.npmjs.org/pi-jev-picks/-/pi-jev-picks-0.2.0.tgz",
+      "hash": "sha512-WlTMnQvXgWDnSiBxvGS6nQePVFlb+sJIl1ikTPI7RMz6lnbHiuFzfHPS2VWNLWN9FMFD4j2weXdEw4CyPE3zAg==",
+      "piManifest": {
+        "extensions": [
+          "./src/index.ts"
+        ]
+      },
+      "dependencies": {},
+      "peerDependencies": {
+        "@earendil-works/pi-coding-agent": "*"
+      },
+      "keywords": [
+        "pi-package",
+        "pi",
+        "extension",
+        "jev",
+        "thinking"
+      ],
+      "description": "Configurable Jev choice questions and per-prompt thinking for pi",
+      "downloads": 0
+    },
+    "aiti-ai-pi-cmd-log": {
+      "name": "@aiti-ai/pi-cmd-log",
+      "version": "0.1.17",
+      "tarball": "https://registry.npmjs.org/@aiti-ai/pi-cmd-log/-/pi-cmd-log-0.1.17.tgz",
+      "hash": "sha512-/PDEmKgVYwiu4Vy5T6EWkMhC8nlifhCPLoJ0Syqv9nlP19Jq2dWIufH5eULAChuUX62dUM9m1TKV0LkedypCfQ==",
+      "piManifest": {
+        "extensions": [
+          "./src/index.ts"
+        ]
+      },
+      "dependencies": {
+        "unbash": "^6.0.6"
+      },
+      "peerDependencies": {
+        "@earendil-works/pi-coding-agent": "*"
+      },
+      "keywords": [
+        "pi",
+        "pi-package",
+        "pi-extension",
+        "pi-coding-agent",
+        "command-log",
+        "full-output",
+        "bash",
+        "logs",
+        "tail",
+        "head",
+        "tee",
+        "truncation",
+        "cmd-log-read",
+        "debugging"
+      ],
+      "description": "Keep the full output of bash tool calls: tee-capture the stream behind `| tail` / `| head`, keep files the command redirects its own output into, persist pi's truncated-output temp files, index them per session, and list them back with the cmd_log_list to",
+      "downloads": 0
+    },
+    "hermes-labs-lintlang-pi": {
+      "name": "@hermes-labs/lintlang-pi",
+      "version": "0.10.0",
+      "tarball": "https://registry.npmjs.org/@hermes-labs/lintlang-pi/-/lintlang-pi-0.10.0.tgz",
+      "hash": "sha512-Z/IirxgFvl2auJznO0XJYdImodIu9lNGqLWZ7hxDY1QG0IVUpkF9dp/XvBtCyCxu/wcPdtUXYGy3TPKNqimZoQ==",
+      "piManifest": {
+        "skills": [
+          "./skills/lintlang"
+        ]
+      },
+      "dependencies": {},
+      "peerDependencies": {},
+      "keywords": [
+        "pi-package",
+        "agent-skills",
+        "linter",
+        "static-analysis",
+        "prompt-linting",
+        "agent-instructions",
+        "tool-descriptions"
+      ],
+      "description": "Lint agent instructions, SKILL.md, AGENTS.md, system prompts and tool descriptions in Pi. LintLang flags ambiguous tools and missing constraints locally without model calls.",
+      "downloads": 0
+    },
+    "yearsadrift-pi-tool-ui": {
+      "name": "@yearsadrift/pi-tool-ui",
+      "version": "0.6.1",
+      "tarball": "https://registry.npmjs.org/@yearsadrift/pi-tool-ui/-/pi-tool-ui-0.6.1.tgz",
+      "hash": "sha512-OlOSOOszD8sVwPwCGyQI/uohGvcgq9kQCk3Ac6yEEBwaPFJnYxbZ0/5G7mBU/yrV/8STTRMPEmLJ0lD6XOSDmw==",
+      "piManifest": {
+        "image": "https://raw.githubusercontent.com/yearsadrift/pi-tool-ui/main/assets/preview.svg",
+        "extensions": [
+          "./index.ts"
+        ]
+      },
+      "dependencies": {},
+      "peerDependencies": {
+        "@earendil-works/pi-tui": "*",
+        "@earendil-works/pi-coding-agent": ">=1.6.1"
+      },
+      "keywords": [
+        "pi-package",
+        "pi-coding-agent",
+        "pi-extension",
+        "pi-plugin",
+        "tui"
+      ],
+      "description": "Pi (@earendil-works/pi-coding-agent) plugin for clean, transparent, compact tool renderers with shell highlighting, accurate wide split diffs, and smart error extraction",
+      "downloads": 0
+    },
+    "agegr-pi-buddy": {
+      "name": "@agegr/pi-buddy",
+      "version": "0.2.0",
+      "tarball": "https://registry.npmjs.org/@agegr/pi-buddy/-/pi-buddy-0.2.0.tgz",
+      "hash": "sha512-EU3aNWgwEoO7LM0aJyjo+KE3d5pnWAFdrxISMy+iCCtXwh3MLd8CA9KqjqGsL7S4af/1jgCijVFZMw/yglg9dw==",
+      "piManifest": {
+        "extensions": [
+          "./extension.ts"
+        ]
+      },
+      "dependencies": {},
+      "peerDependencies": {},
+      "keywords": [
+        "pi-package",
+        "pi-web"
+      ],
+      "description": "A railway station companion for Pi Web that follows your agent's activity",
       "downloads": 0
     }
   }
