@@ -931,9 +931,9 @@
     },
     "pi-agent-browser-native": {
       "name": "pi-agent-browser-native",
-      "version": "0.9.98",
-      "tarball": "https://registry.npmjs.org/pi-agent-browser-native/-/pi-agent-browser-native-0.9.98.tgz",
-      "hash": "sha512-6ShiuxgaazvZoq+3I6x0wyb1nYxLvz/X7AAZojkzZMaty+ggdQGCxLpfiJ+W6sBKrJiTjX1CV6jXriMyLuB9Bw==",
+      "version": "0.9.101",
+      "tarball": "https://registry.npmjs.org/pi-agent-browser-native/-/pi-agent-browser-native-0.9.101.tgz",
+      "hash": "sha512-+seIg6pmtsZahlneaFWQ5oJWjQqWzFwaeme6RzJprXGvayq8S7YAYXQBTsGeyEtyFP6vzfrnZVTe7i03nOwDPw==",
       "piManifest": {
         "extensions": [
           "./dist/extensions/agent-browser/index.js"
@@ -941,9 +941,13 @@
       },
       "dependencies": {},
       "peerDependencies": {
+        "react": "*",
         "typebox": "*",
         "@earendil-works/pi-ai": "*",
         "@earendil-works/pi-tui": "*",
+        "@earendil-works/pi-roam": "^1.12.0",
+        "@earendil-works/pi-durable": "*",
+        "@earendil-works/elanor-react": "*",
         "@earendil-works/pi-coding-agent": "*"
       },
       "keywords": [
@@ -952,8 +956,11 @@
         "extension",
         "npm-package",
         "pi",
+        "pi-durable",
         "pi-extension",
         "pi-package",
+        "pi-roam",
+        "pi-roam-plugin",
         "typescript"
       ],
       "description": "Fast, thin Pi extension exposing native agent-browser with persistent shared auth and Exa/Brave web search",
@@ -1528,9 +1535,9 @@
     },
     "pi-landstrip": {
       "name": "pi-landstrip",
-      "version": "0.28.3",
-      "tarball": "https://registry.npmjs.org/pi-landstrip/-/pi-landstrip-0.28.3.tgz",
-      "hash": "sha512-zdoVKu272qyDUTP6OzY+RVKXqgw0CISMcKm3nvNNMY5P1/UnoV6tCOItaGUPJREaoCWESi6hyN0zKx/XyIoIBQ==",
+      "version": "0.28.4",
+      "tarball": "https://registry.npmjs.org/pi-landstrip/-/pi-landstrip-0.28.4.tgz",
+      "hash": "sha512-qaG8UKL9vXgRqXjGqlL9/h+H6CqILMyXSJTJPmwVQt8N49ZLmbLm4Tvtw048t16GDWm7XcSOvfSTHHlSV6Hw9w==",
       "piManifest": {
         "extensions": [
           "./dist/index.ts"
@@ -1543,7 +1550,7 @@
         "minimatch": "^11.0.9",
         "shell-quote": "^1.12.0",
         "jsonc-parser": "^3.3.1",
-        "@landstrip/landstrip-api": "^0.28.3"
+        "@landstrip/landstrip-api": "^0.28.4"
       },
       "peerDependencies": {
         "typebox": "*",
@@ -1662,9 +1669,9 @@
     },
     "pi-cursor-sdk": {
       "name": "pi-cursor-sdk",
-      "version": "0.5.72",
-      "tarball": "https://registry.npmjs.org/pi-cursor-sdk/-/pi-cursor-sdk-0.5.72.tgz",
-      "hash": "sha512-IHngKq5Wa952IxeiFoPriT9IkOT48Xiv1bnh3gwQUQBj40GNKD4J6uLpb7ZFWiS4RoRrBFqqWceUe6ETAv1pow==",
+      "version": "0.5.74",
+      "tarball": "https://registry.npmjs.org/pi-cursor-sdk/-/pi-cursor-sdk-0.5.74.tgz",
+      "hash": "sha512-/btTl7aqlw21ntdEuFN7cCAg4PsgSgrnzofd46flBZZLZB+9hTDJE/HLZNeUPyHjJk5tCfBN4mwdjw5wtECfWQ==",
       "piManifest": {
         "extensions": [
           "./dist/index.js"
@@ -1672,7 +1679,7 @@
       },
       "dependencies": {
         "zod": "4.6.6",
-        "hono": "4.13.24",
+        "hono": "4.13.28",
         "@cursor/sdk": "1.5.6",
         "@hono/node-server": "2.1.11",
         "@modelcontextprotocol/hono": "2.0.2",
@@ -1685,13 +1692,13 @@
         "@earendil-works/pi-coding-agent": "*"
       },
       "keywords": [
-        "pi-package",
-        "pi",
-        "pi-extension",
+        "ai",
         "cursor",
         "cursor-sdk",
-        "ai",
-        "extension"
+        "extension",
+        "pi",
+        "pi-extension",
+        "pi-package"
       ],
       "description": "pi provider extension backed by @cursor/sdk local and cloud agents",
       "downloads": 0
@@ -2109,9 +2116,9 @@
     },
     "pi-codex-goal": {
       "name": "pi-codex-goal",
-      "version": "0.7.29",
-      "tarball": "https://registry.npmjs.org/pi-codex-goal/-/pi-codex-goal-0.7.29.tgz",
-      "hash": "sha512-COb1VPbIQhDf8954MwSWQcaZNFFGUQ/0E/Q4maQyT4ovhev9U09dr62dpmefcG90LBFI2F24+4XAbWL8xEqqAQ==",
+      "version": "0.7.30",
+      "tarball": "https://registry.npmjs.org/pi-codex-goal/-/pi-codex-goal-0.7.30.tgz",
+      "hash": "sha512-8BSmH6tUTW3QK/BpTN6eE40o/fjlAHw/XQg80MhX9e+FdhxPWC8UYkNcSVaDbQHjlvu72pBeB7rTYDSUGEUOPw==",
       "piManifest": {
         "prompts": [
           "./prompts"
@@ -2499,9 +2506,9 @@
     },
     "aliou-pi-guardrails": {
       "name": "@aliou/pi-guardrails",
-      "version": "0.24.2",
-      "tarball": "https://registry.npmjs.org/@aliou/pi-guardrails/-/pi-guardrails-0.24.2.tgz",
-      "hash": "sha512-QravzTrvxABUIOe453rDOPKMdR6e7gfs2qbITjaZjTnXbx6e/28gD/Thx0cL6Z6QOLqinoVYDsVhyjDqt0ZCnw==",
+      "version": "0.24.3",
+      "tarball": "https://registry.npmjs.org/@aliou/pi-guardrails/-/pi-guardrails-0.24.3.tgz",
+      "hash": "sha512-E5USxP0i8LiqdgKpgy2On3BBrB+LVbUACx3V6QUNolbsxhi+XEWS/8g+8v+QArPuU302/GUyR3GKhluJRX+m6A==",
       "piManifest": {
         "image": "https://assets.aliou.me/github/aliou/pi-guardrails/banner.png",
         "video": "https://assets.aliou.me/github/aliou/pi-guardrails/demo.mp4",
@@ -2597,16 +2604,16 @@
     },
     "pi-goosedump": {
       "name": "pi-goosedump",
-      "version": "0.15.8",
-      "tarball": "https://registry.npmjs.org/pi-goosedump/-/pi-goosedump-0.15.8.tgz",
-      "hash": "sha512-XASwt0m1CPOZQGOnENnehizPjFD7VjyooakL8IKGJfmJRkm0XaGE8gI4d/0DeheHy/Ig0hLmQZwmp/iBM68FvQ==",
+      "version": "0.15.9",
+      "tarball": "https://registry.npmjs.org/pi-goosedump/-/pi-goosedump-0.15.9.tgz",
+      "hash": "sha512-iiVQSfVNKvXmdexDFfqMqgRBCgiMZ/ORp2PV1o38xhnrwbvc1R1oZFMN6/fyJWvVfUmZ2ZVoOt7w92DLPynrGQ==",
       "piManifest": {
         "extensions": [
           "./dist/index.ts"
         ]
       },
       "dependencies": {
-        "@jarkkojs/goosedump": "^0.15.8"
+        "@jarkkojs/goosedump": "^0.15.9"
       },
       "peerDependencies": {
         "typebox": "^1.3.7",
@@ -9813,9 +9820,9 @@
     },
     "aliou-pi-neuralwatt": {
       "name": "@aliou/pi-neuralwatt",
-      "version": "0.25.0",
-      "tarball": "https://registry.npmjs.org/@aliou/pi-neuralwatt/-/pi-neuralwatt-0.25.0.tgz",
-      "hash": "sha512-ay+gmazuinFAYzDchQ87Zz863TypgT/WyNMGVtmaOb5hH7yz+g7n1pNKvPkmbAlyUhQh+IL6ajpv9fY6HlxBKQ==",
+      "version": "0.25.1",
+      "tarball": "https://registry.npmjs.org/@aliou/pi-neuralwatt/-/pi-neuralwatt-0.25.1.tgz",
+      "hash": "sha512-Y2Ty9jcrRSGQr3mNQm5WqOpd9a87/EJgaVj4txya/V/KwB8O2ZuSdFi0+BXHMifT4Ssryk0EbbcD1BIBQbtLnw==",
       "piManifest": {
         "extensions": [
           "./dist/extensions/provider/index.js",
@@ -9826,10 +9833,10 @@
       },
       "dependencies": {
         "@aliou/pi-utils-ui": "0.6.0",
-        "@aliou/neuralwatt-client": "^0.25.0",
+        "@aliou/neuralwatt-client": "^0.25.1",
         "@aliou/pi-utils-settings": "0.24.0",
         "@earendil-works/pi-schema": ">=1.5.0",
-        "@aliou/pi-neuralwatt-provider": "^0.25.0"
+        "@aliou/pi-neuralwatt-provider": "^0.25.1"
       },
       "peerDependencies": {
         "react": ">=19.0.0",
@@ -10878,9 +10885,9 @@
     },
     "pi-oracle": {
       "name": "pi-oracle",
-      "version": "0.7.63",
-      "tarball": "https://registry.npmjs.org/pi-oracle/-/pi-oracle-0.7.63.tgz",
-      "hash": "sha512-NWKEdNQrNKSMskNiQR5iIVqdgARGFR/fnO/Q6oef/RJobwalvDgJf2F3hlZY0MpvzxPZpbAw7U9g1Rlm9VlQrg==",
+      "version": "0.7.64",
+      "tarball": "https://registry.npmjs.org/pi-oracle/-/pi-oracle-0.7.64.tgz",
+      "hash": "sha512-UNvtSHQsyXv6S90wYtIBSWV2foRBK4HD+fk8G0DSu4itmp3TWDoodyidyw05lUiW6fMmSL8qdRwQLXtxwJBtuw==",
       "piManifest": {
         "prompts": [
           "./prompts"
@@ -10892,7 +10899,7 @@
       "dependencies": {
         "valibot": "^1.6.0",
         "modern-tar": "^0.8.7",
-        "agent-browser": "^0.45.0"
+        "agent-browser": "^0.45.1"
       },
       "peerDependencies": {
         "typebox": "*",
@@ -11408,9 +11415,9 @@
     },
     "pi-zai-mcp": {
       "name": "pi-zai-mcp",
-      "version": "0.2.41",
-      "tarball": "https://registry.npmjs.org/pi-zai-mcp/-/pi-zai-mcp-0.2.41.tgz",
-      "hash": "sha512-wcRgz1xMxfaMJe1tFDuXnUxhbEFSXYjqHHRA638jLBenOqZ4Q0CPa3zKrvzZh9SlXqkLjJIMVJDbldEtrQLpew==",
+      "version": "0.2.42",
+      "tarball": "https://registry.npmjs.org/pi-zai-mcp/-/pi-zai-mcp-0.2.42.tgz",
+      "hash": "sha512-Xoj4GMHIPUGAWXlF409uBGFMD6ullHB+kFzZaKmFF6KoAIY6kc/WU7lhiv8H+VXWBfY0B/h3owH6fdpjY0C8/g==",
       "piManifest": {
         "extensions": [
           "./extensions/zai-mcp-search.ts",
@@ -22286,9 +22293,9 @@
     },
     "pi-goal-x": {
       "name": "pi-goal-x",
-      "version": "0.39.4",
-      "tarball": "https://registry.npmjs.org/pi-goal-x/-/pi-goal-x-0.39.4.tgz",
-      "hash": "sha512-D3bZz0iG2V6y06RmPb64sUb5+LU/x9YnTKziJ6zGq++Oy4Ajeyi80xIlj9PzsqGD5L4jVkl71JBuBK4zGnmDlA==",
+      "version": "0.40.0",
+      "tarball": "https://registry.npmjs.org/pi-goal-x/-/pi-goal-x-0.40.0.tgz",
+      "hash": "sha512-mEBUf5cmu5DwuGR0M5k/4CPzSiVlmftvRHgnHWjSpmjegFY0uOHgD41XT9+p6RE/r1dKeR/REliTuUF3qAAUVw==",
       "piManifest": {
         "image": "https://github.com/tmonk/pi-goal-x/raw/main/pi-goal-x.png",
         "extensions": [
@@ -44528,12 +44535,13 @@
     },
     "pi-match-rules": {
       "name": "pi-match-rules",
-      "version": "0.1.1",
-      "tarball": "https://registry.npmjs.org/pi-match-rules/-/pi-match-rules-0.1.1.tgz",
-      "hash": "sha512-rzJ1pONNSkIAAttEbMvy6Nj3th7wBR7xous64UU3ImS5MhwjlPpfaJsHugausNefgW6wnFpm1mgWnULPbDqUVg==",
+      "version": "0.9.0",
+      "tarball": "https://registry.npmjs.org/pi-match-rules/-/pi-match-rules-0.9.0.tgz",
+      "hash": "sha512-RU2Ok5wEpOgos44g1z01FylsW48KadxysMsf4ysFMDaXShfpLsNGN8+eO6/n9soy/laxrVJex7Z3Z07rq1IQyQ==",
       "piManifest": {
         "extensions": [
-          "./index.ts"
+          "./extensions/rules.ts",
+          "./extensions/subdir-agents.ts"
         ]
       },
       "dependencies": {},
@@ -44543,7 +44551,7 @@
       "keywords": [
         "pi-package"
       ],
-      "description": "A pi extension that loads Markdown rules from global and project-local .claude/rules directories and injects the relevant rules into pi's system prompt.",
+      "description": "Pi extensions for condition-based and model-decision Markdown rule loading plus subdirectory AGENTS.md injection.",
       "downloads": 0
     },
     "wierdbytes-pi-facelift": {
@@ -66660,19 +66668,20 @@
     },
     "patchmill": {
       "name": "patchmill",
-      "version": "1.4.0",
-      "tarball": "https://registry.npmjs.org/patchmill/-/patchmill-1.4.0.tgz",
-      "hash": "sha512-xGNoagLDKPuzaMFXowC9WkjkVllExRUn/OS6pF5RjZLw9CHqb2hAr3vsuNcfz5Zc305nHJzztACwJ3XG6Za7Lg==",
+      "version": "1.5.0",
+      "tarball": "https://registry.npmjs.org/patchmill/-/patchmill-1.5.0.tgz",
+      "hash": "sha512-jNwlgi6CGFzC1KxC8QpOmnebKt9yQTTg1bIMiUqw7n0XRdOn6UvZbdJRyAcuKD9mOuQl32LNfRP77MKalDIrHA==",
       "piManifest": {},
       "dependencies": {
+        "yaml": "2.9.0",
         "fs-ext": "2.1.1",
         "typebox": "1.3.7",
-        "superpowers": "https://github.com/obra/superpowers/archive/refs/tags/v7.0.2.tar.gz",
-        "pi-subagents": "0.90.0",
+        "superpowers": "https://github.com/obra/superpowers/archive/refs/tags/v7.1.0.tar.gz",
+        "pi-subagents": "0.91.0",
         "simple-english": "file:vendor/simple-english",
         "mattpocock-skills": "https://github.com/mattpocock/skills/archive/5863806dd4e15c63174bee4e7515a4256792ecfa.tar.gz",
-        "@earendil-works/pi-tui": "1.8.0",
-        "@earendil-works/pi-coding-agent": "1.8.0"
+        "@earendil-works/pi-tui": "1.12.0",
+        "@earendil-works/pi-coding-agent": "1.12.0"
       },
       "peerDependencies": {},
       "keywords": [
@@ -146556,9 +146565,9 @@
     },
     "bestony-pi-preset": {
       "name": "bestony-pi-preset",
-      "version": "0.0.149",
-      "tarball": "https://registry.npmjs.org/bestony-pi-preset/-/bestony-pi-preset-0.0.149.tgz",
-      "hash": "sha512-CF4wWSONd3hpXGWkKZDxu4o2s8bdqWZIZfUSa0ApQlx1MYs+ira9avwcBIe579s7F58aTHyUKnbt2r1wMprz0Q==",
+      "version": "0.0.150",
+      "tarball": "https://registry.npmjs.org/bestony-pi-preset/-/bestony-pi-preset-0.0.150.tgz",
+      "hash": "sha512-Go7FNnpLnrQe4zqEW5ejRfeUPr0Du2xQhUPkyURCCbu801qBxfyDSe3Jja5R6IICb+0pnh7Mkri1DqmlSKKvcw==",
       "piManifest": {
         "skills": [
           "./skills",
@@ -146602,10 +146611,10 @@
         "statusline-pi": "^1.5.0",
         "pi-session-name": "^0.1.7",
         "@mohndoe/pi-atlas": "^0.2.1",
-        "@narumitw/pi-goal": "^0.59.0",
+        "@narumitw/pi-goal": "^0.59.1",
         "@lanlance/pi-recap": "^0.3.0",
         "pi-cache-optimizer": "^2.10.14",
-        "@narumitw/pi-plan-mode": "^0.68.1",
+        "@narumitw/pi-plan-mode": "^0.70.0",
         "@trevonistrevon/pi-loop": "^0.8.9",
         "@dietrichgebert/ponytail": "^5.4.0",
         "@quintinshaw/pi-dynamic-workflows": "^3.19.1"
@@ -165028,9 +165037,9 @@
     },
     "estebanforge-pi-antigravity-bridge": {
       "name": "@estebanforge/pi-antigravity-bridge",
-      "version": "1.24.9",
-      "tarball": "https://registry.npmjs.org/@estebanforge/pi-antigravity-bridge/-/pi-antigravity-bridge-1.24.9.tgz",
-      "hash": "sha512-OBXKFQ94E+73XA5nDEiJO55Y1UcU0C7EnSyTmB0zgLWR8ZdrPk1Plp7jzEY4LD1ZMceWGRNJCWCMPQA25Omz+A==",
+      "version": "1.24.10",
+      "tarball": "https://registry.npmjs.org/@estebanforge/pi-antigravity-bridge/-/pi-antigravity-bridge-1.24.10.tgz",
+      "hash": "sha512-+W4Is/M02W6WbKty+lSQT80Sq60b0MOL190HxLaklPnL0ymGTsU1Jii1IOW++oq0afTPuJ7VGFVPphyvT5I6hw==",
       "piManifest": {
         "extensions": [
           "./extensions"
@@ -167410,9 +167419,9 @@
     },
     "arcanemachine-pi-supercompact": {
       "name": "@arcanemachine/pi-supercompact",
-      "version": "0.15.0",
-      "tarball": "https://registry.npmjs.org/@arcanemachine/pi-supercompact/-/pi-supercompact-0.15.0.tgz",
-      "hash": "sha512-AyqSuXC+zPeEEI1bHdKEW7QSIK6uM8ruEg61e6JpI9l5YmDD46B2GIfBkIQ1DiSKpR5iHBTNiopSF9hyjKZs/A==",
+      "version": "0.19.0",
+      "tarball": "https://registry.npmjs.org/@arcanemachine/pi-supercompact/-/pi-supercompact-0.19.0.tgz",
+      "hash": "sha512-OpT/YOTUO7zghqrAS5/IecsVaZW9x8/fQGa/nshWE8yVGGBWnPUxVZL06VRP/cSkSwIZXOU2dp1MBszvMr+WfQ==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/arcanemachine/pi-supercompact/main/logo.jpg",
         "extensions": [
@@ -167423,6 +167432,7 @@
         "typebox": "1.1.38"
       },
       "peerDependencies": {
+        "@earendil-works/pi-ai": "*",
         "@earendil-works/pi-tui": "*",
         "@earendil-works/pi-coding-agent": "*"
       },
@@ -167488,17 +167498,17 @@
     },
     "memongo-pi-extension": {
       "name": "@memongo/pi-extension",
-      "version": "4.6.0",
-      "tarball": "https://registry.npmjs.org/@memongo/pi-extension/-/pi-extension-4.6.0.tgz",
-      "hash": "sha512-jyJHt9hsm2gArqqvJPdQIU7nevu4fEaabhluQ6oH/Omyx2Tnea000M3hLe5HANF/DImOU9Eijq3UkQxIZnnnUw==",
+      "version": "4.7.0",
+      "tarball": "https://registry.npmjs.org/@memongo/pi-extension/-/pi-extension-4.7.0.tgz",
+      "hash": "sha512-dCrLXqjKqkwSBV6zywYc+LLkWqcSGENc73oNeOqg8Pu8MkCfCPO6ui/5bZHv3m32zIxd1pqmcN6uqC5uQLNMqw==",
       "piManifest": {
         "extensions": [
           "./extensions"
         ]
       },
       "dependencies": {
-        "@memongo/tools": "^4.6.0",
-        "@memongo/client": "^4.6.0"
+        "@memongo/tools": "^4.7.0",
+        "@memongo/client": "^4.7.0"
       },
       "peerDependencies": {
         "typebox": "*",
@@ -206834,9 +206844,9 @@
     },
     "pi-kaush-pi-footer-minimal": {
       "name": "@pi-kaush/pi-footer-minimal",
-      "version": "0.1.10",
-      "tarball": "https://registry.npmjs.org/@pi-kaush/pi-footer-minimal/-/pi-footer-minimal-0.1.10.tgz",
-      "hash": "sha512-jp9Sy6+lY+RGr2EkgwKI35ZPDmuug/5+SFDobknVs+nXRRzAD97OkZJzIuUfD4aLeEzmVz2vp1R3uym/jAI6Yg==",
+      "version": "0.1.11",
+      "tarball": "https://registry.npmjs.org/@pi-kaush/pi-footer-minimal/-/pi-footer-minimal-0.1.11.tgz",
+      "hash": "sha512-0P882UbUmsn1m+gCNCojvQYrWexjhpB3X0j2KpPTgnsL0wcDrJTTItYLvS+MvyDXCVHcxSoUlLM4YCurBLPVbg==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
@@ -209719,14 +209729,14 @@
     },
     "arcanemachine-pi-retry": {
       "name": "@arcanemachine/pi-retry",
-      "version": "0.2.1",
-      "tarball": "https://registry.npmjs.org/@arcanemachine/pi-retry/-/pi-retry-0.2.1.tgz",
-      "hash": "sha512-Mj1D9nE9DW+L3nZeZTQ9LsbLIzdDIiV+BQ3SaVoK3/sdsNB8SZtklX6P23bx3Rc6ZFTgJTCOxWLZRkH1seZ9XA==",
+      "version": "0.3.2",
+      "tarball": "https://registry.npmjs.org/@arcanemachine/pi-retry/-/pi-retry-0.3.2.tgz",
+      "hash": "sha512-Ixf6AZeRfbsedWhvbySVPX3kR5+hWd9mWMnyvDY9dceCKktn0DbTOBOiHjAK3oRmSJSkd7cSjb0ebCmC3PTzKg==",
       "piManifest": {
+        "image": "https://raw.githubusercontent.com/arcanemachine/pi-retry/main/logo.jpg",
         "extensions": [
           "./src/index.ts"
-        ],
-        "image": "https://raw.githubusercontent.com/arcanemachine/pi-retry/main/logo.jpg"
+        ]
       },
       "dependencies": {},
       "peerDependencies": {
@@ -229711,9 +229721,9 @@
     },
     "neon-skills": {
       "name": "@neon/skills",
-      "version": "3.1.8",
-      "tarball": "https://registry.npmjs.org/@neon/skills/-/skills-3.1.8.tgz",
-      "hash": "sha512-jicVCilC/sg0o8g+xMpXAN/0WjU2ubT2BsFasD5sCJpvRgq5R3XIrmOspwlatj66tIUzCECYCunC2foM9Z8CNg==",
+      "version": "3.2.0",
+      "tarball": "https://registry.npmjs.org/@neon/skills/-/skills-3.2.0.tgz",
+      "hash": "sha512-Gu7tybDoPkRw2qMxcBAP8kK5bR1HZBV2cx2KY82n8kbR+ZaIS/4ztXbZXu+CIs1yDFPkLZOSBr+MyDr7xb0EyA==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -240159,9 +240169,9 @@
     },
     "arcanemachine-pi-subagent": {
       "name": "@arcanemachine/pi-subagent",
-      "version": "1.20.2",
-      "tarball": "https://registry.npmjs.org/@arcanemachine/pi-subagent/-/pi-subagent-1.20.2.tgz",
-      "hash": "sha512-oG/lSibFsHpEzjsQGmeREBnYRXKMoL3vW5yBVY+wllR5S00k7KkddGMn+QY/5udzX/UdAqN8zWClAMDATiHhWQ==",
+      "version": "1.21.0",
+      "tarball": "https://registry.npmjs.org/@arcanemachine/pi-subagent/-/pi-subagent-1.21.0.tgz",
+      "hash": "sha512-cssomJTJLEn0ALrQF8MX509qFAWdNjzz2tcx9zsosxk4pKW/sv4e4M3Aq5TlA4WkqOAuHLcyvO4KZ0lTUraBrQ==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/arcanemachine/pi-subagent/main/logo.jpg",
         "extensions": [
@@ -240665,9 +240675,9 @@
     },
     "gang-of-beads-pi-web": {
       "name": "@gang-of-beads/pi-web",
-      "version": "2.202612.9",
-      "tarball": "https://registry.npmjs.org/@gang-of-beads/pi-web/-/pi-web-2.202612.9.tgz",
-      "hash": "sha512-dplIbJUZQweZFkKoiTPL6nCmSh3+pGMB2qrPSCwP6Lhhhb0imxryIOHQbrKkPZ7nPnnvXXi+m7CDDrhiFKa7eg==",
+      "version": "2.202701.0",
+      "tarball": "https://registry.npmjs.org/@gang-of-beads/pi-web/-/pi-web-2.202701.0.tgz",
+      "hash": "sha512-R/abifVg4gvIf56x9EX6kD9IVnBovl9WkjMT/r7Y4ydWTQq0jklELZsEcfg3nGF/vg3wVsf6D6vUFnXeINxKIQ==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/Gang-of-Beads/pi-web/main/docs/assets/pi-web-banner.png",
         "extensions": [
@@ -240675,7 +240685,7 @@
         ]
       },
       "dependencies": {
-        "ws": "^8.23.1",
+        "ws": "^8.23.4",
         "lit": "^3.3.3",
         "diff": "^9.0.0",
         "marked": "^18.0.6",
@@ -243255,9 +243265,9 @@
     },
     "cratis-pi": {
       "name": "@cratis/pi",
-      "version": "8.73.2",
-      "tarball": "https://registry.npmjs.org/@cratis/pi/-/pi-8.73.2.tgz",
-      "hash": "sha512-N9G4e+d0mZXXs+f6QuAp/mZ5BcUnaOx+PPPqPX2XZjLG6UXany43Lg7rV2vY1geo7Ly1TRfWq0o3pBqjyrcQmQ==",
+      "version": "8.74.0",
+      "tarball": "https://registry.npmjs.org/@cratis/pi/-/pi-8.74.0.tgz",
+      "hash": "sha512-gsQjYX9JuGpsZKyc4bKGlRemhMLsg8ebAplIDsgqpTw0Lw9yib/yYM7NdMNZZwN3sBqCxNv5iUR8vIEfJISnYQ==",
       "piManifest": {
         "extensions": [
           "./src/index.ts",
@@ -245569,9 +245579,9 @@
     },
     "pi-outpost": {
       "name": "pi-outpost",
-      "version": "0.93.0",
-      "tarball": "https://registry.npmjs.org/pi-outpost/-/pi-outpost-0.93.0.tgz",
-      "hash": "sha512-+JHKBwX3bM/S9FhvyEeePso8vDY7X9KBV5POdIybFJFKNS/YPbzFc/sQUBl8H3QptxytaXx7iVzIi40/PfhG+g==",
+      "version": "0.93.1",
+      "tarball": "https://registry.npmjs.org/pi-outpost/-/pi-outpost-0.93.1.tgz",
+      "hash": "sha512-ob+j9+mRAwV+Gkmuq7NoxOUHh80+PY9PyyiwtWPBbPv9gKeYcmawDulvjdRjaFx5Z1ki2WgxUUKIk1aauVXt9w==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/laurentftech/pi-outpost/main/docs/demo/demo-light.jpg"
       },
@@ -246293,9 +246303,9 @@
     },
     "pi-posthorse": {
       "name": "pi-posthorse",
-      "version": "0.10.119",
-      "tarball": "https://registry.npmjs.org/pi-posthorse/-/pi-posthorse-0.10.119.tgz",
-      "hash": "sha512-drV40kVEgZhNF3uuFZ+0w+ZJ/AaO+lY+kujRKl49iv0WTTg3xBXtf5AgaNAnZROOYXOjFHG0nRSDucp2vv+TSg==",
+      "version": "0.10.120",
+      "tarball": "https://registry.npmjs.org/pi-posthorse/-/pi-posthorse-0.10.120.tgz",
+      "hash": "sha512-DChspkJjZsQtNiAdlJ3GNxcN1Nmdbt+vvfaxCghiNUFiSiS1SIpKOS51FFyRD/CepageUStspzhDeyRDH/JxNA==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/fitchmultz/pi-posthorse/main/diagram.png",
         "extensions": [
@@ -266306,9 +266316,9 @@
     },
     "fitchmultz-pi-mcp-adapter": {
       "name": "@fitchmultz/pi-mcp-adapter",
-      "version": "9.0.40",
-      "tarball": "https://registry.npmjs.org/@fitchmultz/pi-mcp-adapter/-/pi-mcp-adapter-9.0.40.tgz",
-      "hash": "sha512-x4ISM0R3wAIoenQ1h4scdCq4W0IZRSjWMdrGyKRs8vKc3wkz5b6Nd1biFKnkeaf0WTZnit/LR8NggssPA4fJeA==",
+      "version": "9.0.42",
+      "tarball": "https://registry.npmjs.org/@fitchmultz/pi-mcp-adapter/-/pi-mcp-adapter-9.0.42.tgz",
+      "hash": "sha512-uY1FXHdI1AvHyWaa7U1Co5CTtc7UjT6fpgu6ncm5jBDXL71piQW4sGow02UHdOv5ZLPKC5O7L2Ujg6OdFAcbrw==",
       "piManifest": {
         "video": "https://github.com/fitchmultz/pi-mcp-adapter/raw/refs/heads/main/pi-mcp.mp4",
         "extensions": [
@@ -266319,7 +266329,7 @@
         "zod": "4.6.7",
         "open": "11.0.4",
         "smol-toml": "1.9.1",
-        "minisearch": "7.2.0",
+        "minisearch": "7.3.0",
         "cross-spawn": "8.0.0",
         "jsonc-parser": "3.3.1",
         "@napi-rs/keyring": "2.1.3",
@@ -284974,9 +284984,9 @@
     },
     "groundfast": {
       "name": "groundfast",
-      "version": "0.27.8",
-      "tarball": "https://registry.npmjs.org/groundfast/-/groundfast-0.27.8.tgz",
-      "hash": "sha512-28ramQ4kakU9QlgYU+HTz3dWfKiBBmV1pIvTD+LJGwclh9mr0uwAAZfZypW//rsZTM2+Ud1VQ+FEPIQ9kjc0Kg==",
+      "version": "0.28.0",
+      "tarball": "https://registry.npmjs.org/groundfast/-/groundfast-0.28.0.tgz",
+      "hash": "sha512-Nb3p4YzASz8htRc92TnHx2HDmmYVxRMXFM8ooUPJD6ty1cexRm16+DYkJEj7HbfGe6DvsowjibggwYgtSryqnA==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -286712,9 +286722,9 @@
     },
     "pi-note": {
       "name": "pi-note",
-      "version": "0.154.0",
-      "tarball": "https://registry.npmjs.org/pi-note/-/pi-note-0.154.0.tgz",
-      "hash": "sha512-DYJAUHDrMR5wvBzpZD2Aeo3m3z4tHWmheZltFDjVh3HU5rpJ/r68cFt2klmsnh4BS8EUeopjo3wV5t1EZx6y+g==",
+      "version": "0.154.1",
+      "tarball": "https://registry.npmjs.org/pi-note/-/pi-note-0.154.1.tgz",
+      "hash": "sha512-Vfabt6JCltA87cnLJKL9keLS7Yvg8z2fRqxo4ypkNb9GGxBA01WkbhtAuxA0aLSELwnBc/tlARC8w5Y670gJEQ==",
       "piManifest": {
         "extensions": [
           "./index.ts"
@@ -299752,9 +299762,9 @@
     },
     "fitchmultz-pi-subagents": {
       "name": "@fitchmultz/pi-subagents",
-      "version": "0.52.192",
-      "tarball": "https://registry.npmjs.org/@fitchmultz/pi-subagents/-/pi-subagents-0.52.192.tgz",
-      "hash": "sha512-26xnVPICInN9YGn5FnpfpJroC4hV7FTJ1xIhBSJR6tMUpYs8aTpJ6qUvtRTKkA3thw4b4OQTHNXQySQtBSgVbw==",
+      "version": "0.52.194",
+      "tarball": "https://registry.npmjs.org/@fitchmultz/pi-subagents/-/pi-subagents-0.52.194.tgz",
+      "hash": "sha512-WoCT81pSa7fNI4pIoD8lWAMDwo3xKCyJYla/WFG4Opvzn2ZEdhvXzoejgSDsgUycSkRP+E8PwaWZ+o5YI1UJBg==",
       "piManifest": {
         "extensions": [
           "./dist/index.js"
@@ -299762,15 +299772,15 @@
       },
       "dependencies": {
         "ws": "8.23.4",
-        "diff": "10.0.1",
         "semver": "7.8.6",
-        "sh-syntax": "0.8.7",
         "@earendil-works/pi-schema": "1.12.0"
       },
       "peerDependencies": {
         "typebox": "*",
         "@earendil-works/pi-ai": "*",
         "@earendil-works/pi-tui": "*",
+        "@earendil-works/pi-roam": "*",
+        "@earendil-works/pi-durable": "*",
         "@earendil-works/pi-agent-core": "*",
         "@earendil-works/pi-coding-agent": "*"
       },
@@ -299783,6 +299793,7 @@
         "pi",
         "pi-coding-agent",
         "pi-package",
+        "pi-roam-plugin",
         "subagents"
       ],
       "description": "Unified Pi extension for subagent delegation and peer-to-peer Intercom messaging",
@@ -303415,9 +303426,9 @@
     },
     "mirror-mind": {
       "name": "mirror-mind",
-      "version": "0.45.0",
-      "tarball": "https://registry.npmjs.org/mirror-mind/-/mirror-mind-0.45.0.tgz",
-      "hash": "sha512-s3MoSoHWX+zunZE3hN+o04OL/+26Q+k/vNMUeGM3QjQyDg8TTT/Cpl7Cde/BDVQYfxJpRaYnIbb/HBGmcCALsg==",
+      "version": "0.45.1",
+      "tarball": "https://registry.npmjs.org/mirror-mind/-/mirror-mind-0.45.1.tgz",
+      "hash": "sha512-kZBEDMYYNh+8rZTV3zEyErMBEmjeXZMwkf3P10zwXZ9G0dL2uKlxWhdD0rkrtwxq4u0HFnVTWDJf9vbw7LjPUA==",
       "piManifest": {
         "skills": [
           "./.pi/skills"
@@ -311676,9 +311687,9 @@
     },
     "spinejit-pi-spinejit": {
       "name": "@spinejit/pi-spinejit",
-      "version": "0.1.11",
-      "tarball": "https://registry.npmjs.org/@spinejit/pi-spinejit/-/pi-spinejit-0.1.11.tgz",
-      "hash": "sha512-jLM0/O4btq7B1FQ3A7+lQ5QbRFAlmjL/qzxt2hnCLHRII+Gt0uSJgL2DdQUYwLuoXA8+9y1XguKnwTgHoS8RYg==",
+      "version": "0.1.12",
+      "tarball": "https://registry.npmjs.org/@spinejit/pi-spinejit/-/pi-spinejit-0.1.12.tgz",
+      "hash": "sha512-H+FX1l/mhtpiTTxOctY/OngrXIhKgJ+zeYBk7rwJhQHwEZ0heqPndNg8MBVYPTNske4VU1ZcShkEkV1GqTABcg==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/GhabiX/spine-plugin/main/doc/images/pi-spine.gif",
         "extensions": [
@@ -311686,7 +311697,7 @@
         ]
       },
       "dependencies": {
-        "@spinejit/spine-sdk": "0.1.5",
+        "@spinejit/spine-sdk": "0.1.6",
         "@spinejit/spine-host": "0.1.1"
       },
       "peerDependencies": {
@@ -316058,9 +316069,9 @@
     },
     "acstack": {
       "name": "acstack",
-      "version": "0.85.0",
-      "tarball": "https://registry.npmjs.org/acstack/-/acstack-0.85.0.tgz",
-      "hash": "sha512-WhU1kFFOQHtbBtS1Nyk41zzaXgF6fH+MCxuGgCLHO04iaqXeayWsgvmWxknULyqq5Ut7defeOQVz1N6EGSqqgw==",
+      "version": "0.85.1",
+      "tarball": "https://registry.npmjs.org/acstack/-/acstack-0.85.1.tgz",
+      "hash": "sha512-J0VF5MvuO9OZFgCkzNxE7TieVH4GrRm0PH47ibKlBXFFkViq3TWdctbyEmJ+qSdUiT4NBxRaxgGgdVDsOug6oA==",
       "piManifest": {
         "subagents": {
           "agents": [
@@ -319397,9 +319408,9 @@
     },
     "pi-pstack-adapter": {
       "name": "pi-pstack-adapter",
-      "version": "0.15.0",
-      "tarball": "https://registry.npmjs.org/pi-pstack-adapter/-/pi-pstack-adapter-0.15.0.tgz",
-      "hash": "sha512-XdK3yHq40jsmsn9D/lBSh0A6fSLv2ka2+QH6B+hV/a1M/eaoi9frp5MMrMmjNMn4HZwNAsbTY32D36GgI1LrDg==",
+      "version": "0.16.0",
+      "tarball": "https://registry.npmjs.org/pi-pstack-adapter/-/pi-pstack-adapter-0.16.0.tgz",
+      "hash": "sha512-voIPYoc1QUhhtVnDB3+nQSTNqIfj4oX6hFa8GsQTnfE11LLwKmN5mI31gHJEN1qqXDdokDc2jAlsIQxEa/+POw==",
       "piManifest": {
         "skills": [],
         "extensions": [
@@ -323825,9 +323836,9 @@
     },
     "gang-of-beads-pi-subagents": {
       "name": "@gang-of-beads/pi-subagents",
-      "version": "0.91.3",
-      "tarball": "https://registry.npmjs.org/@gang-of-beads/pi-subagents/-/pi-subagents-0.91.3.tgz",
-      "hash": "sha512-VtsMMeXkWtj7CDOY1KUAjPtezPgzl//sS/wKIM2dk0c0NfY/DBI9/WYU8LgOq4Dr5mU6ULR57B88gTbby0oUCA==",
+      "version": "0.91.4",
+      "tarball": "https://registry.npmjs.org/@gang-of-beads/pi-subagents/-/pi-subagents-0.91.4.tgz",
+      "hash": "sha512-DAr7JLbDh0sfJ7AdP8u8lkeSKDMByUDaDG4Dzgq+u0Dyl8aPHAUJ84BwWzR0dyXrheF5FSJ3sCclI9OGxCozZw==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -324056,9 +324067,9 @@
     },
     "gang-of-beads-pi-web-themes": {
       "name": "@gang-of-beads/pi-web-themes",
-      "version": "0.2.2",
-      "tarball": "https://registry.npmjs.org/@gang-of-beads/pi-web-themes/-/pi-web-themes-0.2.2.tgz",
-      "hash": "sha512-gGRdhLpFNdwFxSo4LGyJcAcr0zrpwCnnkWOuX3tx4rwZyXsAGAEMfNhl8fPRNwUbarXZf747iDONo3yZceA5PA==",
+      "version": "0.2.3",
+      "tarball": "https://registry.npmjs.org/@gang-of-beads/pi-web-themes/-/pi-web-themes-0.2.3.tgz",
+      "hash": "sha512-FEPccdrwQjMfvYSfiK7XPIq1DhsJXcq+vcv5IoSkC/d2XTE5SwvQlxHkZqjB7yhgMlIMCkp083gfCeUWD+IXUg==",
       "piManifest": {
         "extensions": []
       },
@@ -329643,9 +329654,9 @@
     },
     "tryglen-pi": {
       "name": "@tryglen/pi",
-      "version": "0.6.24",
-      "tarball": "https://registry.npmjs.org/@tryglen/pi/-/pi-0.6.24.tgz",
-      "hash": "sha512-eUEkA60Q14OCMSQcVR4s6FPzqIpxAEZsxm70IviCsdl974aRAit777uQtIgimE/9qsw3vEPyCbQDoIgUt9bGrw==",
+      "version": "0.6.25",
+      "tarball": "https://registry.npmjs.org/@tryglen/pi/-/pi-0.6.25.tgz",
+      "hash": "sha512-fxt0A5gAj0GO7gtNeiTDodHvttGsFboM2y9kYNbBQpv7Q79mE6PD/kTmqiIDlhJi4znBqX3aBdtP6SQg55nywQ==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -345373,9 +345384,9 @@
     },
     "juanhuttemann-pi-deep-research": {
       "name": "@juanhuttemann/pi-deep-research",
-      "version": "0.36.2",
-      "tarball": "https://registry.npmjs.org/@juanhuttemann/pi-deep-research/-/pi-deep-research-0.36.2.tgz",
-      "hash": "sha512-O1pvavMw9NCASjoBjDbRHKkxrNKgiuFNCCayVkiS2S8s5Tt0GgoDrZB+NJ+BYcIMyop2NVhqVsqXZ5uUaLjvPw==",
+      "version": "0.37.0",
+      "tarball": "https://registry.npmjs.org/@juanhuttemann/pi-deep-research/-/pi-deep-research-0.37.0.tgz",
+      "hash": "sha512-QZoT+t+zz6Wg+GdYg4U6E7CBIBHr5xJi1PCFh7f5sxUXrOW8U60RYMPIMjNXdl4sSI8/x2+fJ+DEWrjJRSdEaw==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/juanhuttemann/deep-research/main/docs/images/pi-gallery.png",
         "extensions": [
@@ -358971,9 +358982,9 @@
     },
     "dangerboi-kata-pi": {
       "name": "@dangerboi/kata-pi",
-      "version": "4.6.0",
-      "tarball": "https://registry.npmjs.org/@dangerboi/kata-pi/-/kata-pi-4.6.0.tgz",
-      "hash": "sha512-2R/tQBJevkrKy19CsptkZ32HC3Di54kk7EuccSLvi/1Mlth3srOpM5smdOp7DO6Gl/Dh1CT2OQYvaMVk/xrm2g==",
+      "version": "5.0.0",
+      "tarball": "https://registry.npmjs.org/@dangerboi/kata-pi/-/kata-pi-5.0.0.tgz",
+      "hash": "sha512-At+6RVGr4kLtdmA4WaW46tb4MibDbBmPOPwL6Bk+XJGC7sX2NsqBSLYP7fiTgh8KgVnBEq36K8x8Q7K+vRfY5g==",
       "piManifest": {
         "image": "https://raw.githubusercontent.com/Dangerboi/kata-plugin/main/docs/media/kata-pi.png",
         "video": "https://github.com/Dangerboi/kata-plugin/raw/refs/heads/main/docs/media/kata-pi.mp4",
@@ -360659,9 +360670,9 @@
     },
     "celljs-ta-permission-gate": {
       "name": "@celljs/ta-permission-gate",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-permission-gate/-/ta-permission-gate-4.82.0.tgz",
-      "hash": "sha512-c6kjwY7YDsZTqVNwsDeW1mzB8iMaMzibVvLGx5I9OgFoef1njlYXcK5AQyq/2RXIR5Urvo6GQVP1k+urnTmtfg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-permission-gate/-/ta-permission-gate-4.83.0.tgz",
+      "hash": "sha512-2ZBx4eJCxcDmGBEys/5SN4POXjJjls41F8QbyPiloOGMWhOMC0CTi2waAKOYQ1+VbneZYbPom6OsS6ahrfkwXQ==",
       "piManifest": {
         "icon": "ShieldCheck",
         "group": "tools",
@@ -360682,7 +360693,7 @@
         ]
       },
       "dependencies": {
-        "@celljs/ta-protocol": "4.82.0"
+        "@celljs/ta-protocol": "4.83.0"
       },
       "peerDependencies": {
         "@earendil-works/pi-coding-agent": "^1.12.0"
@@ -363958,9 +363969,9 @@
     },
     "celljs-ta-channels": {
       "name": "@celljs/ta-channels",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-channels/-/ta-channels-4.82.0.tgz",
-      "hash": "sha512-afHr2lO/6vr1ELf9x2GBJKIQDtv7ydTl400BhjdlRgRVAvI1gdWnu5NRsesjSwHMwmrxRfvEOP6xGZZgNQlnYg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-channels/-/ta-channels-4.83.0.tgz",
+      "hash": "sha512-Ehe50GDAbsUKlcK9CLpoRWKr1BzL6kxztuUL+V0jjIz4tGij28YruzVQDN0+GfbCpkcbXh/YRIfa8apkZ+TwkQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -364375,9 +364386,9 @@
     },
     "celljs-ta-extensions": {
       "name": "@celljs/ta-extensions",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-extensions/-/ta-extensions-4.82.0.tgz",
-      "hash": "sha512-J274YakS1w4Zq98uScTWvPsXINZT6MS1OtryIrP4eJjSDqCTLBO+rRuu2EofFDHTP0GW3eAkb5miZc8ToXqwWQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-extensions/-/ta-extensions-4.83.0.tgz",
+      "hash": "sha512-1np22bKuMc1knPEDJxfZds9/+fQytP9Vtrhh3uhr1bNkKVlrsjGOE6GYwxjYCGcgp9R9LolvMyXDO//3ukpYJQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -364505,9 +364516,9 @@
     },
     "celljs-ta-workspace": {
       "name": "@celljs/ta-workspace",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-workspace/-/ta-workspace-4.82.0.tgz",
-      "hash": "sha512-YdqgdFwJQeOG9/kLLTiJwkIio3vWLTyumMwQAHfSv4Uxk57Qpe8R5U28QiVrZvnzebzeK+d4qLCX8t8SF27+uw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-workspace/-/ta-workspace-4.83.0.tgz",
+      "hash": "sha512-tfGBWgpDiRCsrmvwf27uHUteM4Dx6wJICzssFnvsgsKv3Zd/Dn73IheT1FVTnx/zcQ6OoV4waM8pdkqIJVzpeA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -365001,9 +365012,9 @@
     },
     "celljs-ta-computer-use": {
       "name": "@celljs/ta-computer-use",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-computer-use/-/ta-computer-use-4.82.0.tgz",
-      "hash": "sha512-TtHVS+oX2pHOBUyAugTl50XyeDgal2LSsjPsQUsgYHm6TLawcfvveRbXu8ZhrjoUT42+uXqB6s/NCIDQ49Vq6Q==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-computer-use/-/ta-computer-use-4.83.0.tgz",
+      "hash": "sha512-B1gyub2r7gAQ37zx+18cROnbzPAYMc1wniSj81M+W67tnYSpH31jTMxoKki3NQZO6esSLh1DCndFAOqFBOFBEA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -366075,9 +366086,9 @@
     },
     "celljs-ta-agents": {
       "name": "@celljs/ta-agents",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-agents/-/ta-agents-4.82.0.tgz",
-      "hash": "sha512-mo4UcZF7dIAReMpCmdSqmIefl5fJqpNMW4XltEOOdPXUGTzs7CMSfkKHPm1IG1pux1ZYHV/2hf3wqEMweji3qA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-agents/-/ta-agents-4.83.0.tgz",
+      "hash": "sha512-4ow0ZOf9obmi0rWHy8tzxm2gEv7pZ5PfK96sdDhimJgw4/HJmH2v2mPDz5PfevNNvgCFBVoEbubwD+yReN4pdA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -366144,9 +366155,9 @@
     },
     "celljs-ta-changes": {
       "name": "@celljs/ta-changes",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-changes/-/ta-changes-4.82.0.tgz",
-      "hash": "sha512-ODC71JoiMiWgUYUkpeJAAU8XwX39oLTat1wL43l8i0vcB8FwVR0zkAuabzM3OckoxQSnJkaR2yBht1sLZ6AYpA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-changes/-/ta-changes-4.83.0.tgz",
+      "hash": "sha512-OwXhivC0Vpz4fjRsmdAUvGGyHA+DXpZE5itRatR/ixP3fTaPabCpNTOCZw+7egj4kkBLkg2jBE/2qwBWqLaPMA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -366239,9 +366250,9 @@
     },
     "celljs-ta-cron": {
       "name": "@celljs/ta-cron",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-cron/-/ta-cron-4.82.0.tgz",
-      "hash": "sha512-NIUI7pZlkqLzIcvQ6KZKVMrJNJNM7use4c3LiPxrcGM8o7XudsWhdWm/80z8PWZ6hdBalyA1BYj4psTTAfDE1Q==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-cron/-/ta-cron-4.83.0.tgz",
+      "hash": "sha512-rDrOGkkSSnzM55/alYK2IDsoydIFSG4WhrwnlKw58gzvlJW95Rzwh+OlkH+tPQGTElFlmTBoeYnXOgkleUt4Eg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -366556,9 +366567,9 @@
     },
     "celljs-ta-launcher": {
       "name": "@celljs/ta-launcher",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-launcher/-/ta-launcher-4.82.0.tgz",
-      "hash": "sha512-yOPKe5iLLT9LsbaRMcsB/K5btnmOXW6+YHFf/dTS+zm+gZJlmldRyA5U2UUz+A2Kvps2bBKjW8X8JrfVwHAxgQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-launcher/-/ta-launcher-4.83.0.tgz",
+      "hash": "sha512-ZvFmvZOiWiu3U/FhrfJ/cK4mwMXtaFcxmccyK1juwWKWB/WMKTqiGNDCiqGZW8QRTSyG7kSdoZ56irGSf3w+hg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -366711,9 +366722,9 @@
     },
     "celljs-ta-bots": {
       "name": "@celljs/ta-bots",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-bots/-/ta-bots-4.82.0.tgz",
-      "hash": "sha512-R1tz5Up8NuDMgyreyvuCJUVHUJK0fi78OsByrlj2GI2l7Nn9aBwSkMAC0PVGnkkhtXMrC0/ZePrXIMlACC+MXA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-bots/-/ta-bots-4.83.0.tgz",
+      "hash": "sha512-xROQ3mJGbPWDfk1glxVewolt9rf+bx4byKLhyjltu68b/uqUyZSDSzY/kV7jDu9jJFcOkA1V0GJiY12IRmwE6A==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -368889,9 +368900,9 @@
     },
     "celljs-ta-town": {
       "name": "@celljs/ta-town",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-town/-/ta-town-4.82.0.tgz",
-      "hash": "sha512-5J5rtagCaabVeO42wmleOEOVlC4AOwY51jvmONEYVgjAK//HPHs6V98m+GlbAHM8ysAm9xIYXQaG2S8QtD5jSQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-town/-/ta-town-4.83.0.tgz",
+      "hash": "sha512-9Sut5lC1Z5pq/sORAa47S9W445OxaRMh8LfwiruSjaQaBQjsCCwmIdQ/FcLp2Z29tMkvxafs8Lr3uBqfbXU49g==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -369015,9 +369026,9 @@
     },
     "celljs-ta-glance": {
       "name": "@celljs/ta-glance",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-glance/-/ta-glance-4.82.0.tgz",
-      "hash": "sha512-KDn2r1zdX6KOLrsYT/FWR2C4QVPDyoMx3RDK5vK9A2NN2ss/j/UkBltMGDp5kQ7ZSiq11K5AzwOIauqx4rYhfA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-glance/-/ta-glance-4.83.0.tgz",
+      "hash": "sha512-iW+6+DWkGR4gI+atAJzPFHV/sqadB0Z8UN4X7EOezCaCwmH9hMCJvCIoPYd1xtOzTwtEDjaYuXxgodH7ff948Q==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -369053,9 +369064,9 @@
     },
     "celljs-ta-share": {
       "name": "@celljs/ta-share",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-share/-/ta-share-4.82.0.tgz",
-      "hash": "sha512-CVdN0yE407cwhJ24ErgCsJPikLkolD5HiTsesbmUbUM93L9SnDr8md3j5PaDPLEQqBeVn1j0fhuwdUC4Il3XWw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-share/-/ta-share-4.83.0.tgz",
+      "hash": "sha512-yYuwljTSSF2xNYoUlLUhROzX51xB0uWCbYl87z/KPzQ5Sbx1YV0HAy/BFr4osJ1JAoV0iM1OnHychp/t+waJbA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -369104,9 +369115,9 @@
     },
     "celljs-ta-rooms": {
       "name": "@celljs/ta-rooms",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-rooms/-/ta-rooms-4.82.0.tgz",
-      "hash": "sha512-fqivBrCPCIMWdEmRJbe5tRpbbK2ZBTQmdhzvGKkGIRnQ0FPPxAssdKgl/qHN2p+6yDspZXG27H63/U1wIKpD3g==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-rooms/-/ta-rooms-4.83.0.tgz",
+      "hash": "sha512-dZ+zUUWqriyYWUoXW78MvZlTytQ1jmqy0pRmOTJXoH1YctgaZkH4dowDb5QVfPNaPry8n62CbtDQsoBYlW0MsQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -369156,9 +369167,9 @@
     },
     "celljs-ta-manual": {
       "name": "@celljs/ta-manual",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-manual/-/ta-manual-4.82.0.tgz",
-      "hash": "sha512-oFlVqgsqpRtgg8POr6m1WSNUHTn85S9ZSNW9RTanS1dqWdJ5WQvTNfIIVPEfNSJFX3ucxlJ31rQCWgmOVpBSyQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-manual/-/ta-manual-4.83.0.tgz",
+      "hash": "sha512-ujPtw80qzj57qynoZ3U0dciFlOsXxdMqWN+bMdK0pTCzs/FRQ2PEbBcySM2fD9ClaTFMSiuZIepeubXsM8KqAw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -369198,9 +369209,9 @@
     },
     "celljs-ta-recall": {
       "name": "@celljs/ta-recall",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-recall/-/ta-recall-4.82.0.tgz",
-      "hash": "sha512-v7RBLS58o6pVolNwcIXFCJ3iU8rzUdVq5FnffMX8w5S2KD+vzDPWhjtlumcDZZYctgUbfOXzGwEWsLdKUl+8GQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-recall/-/ta-recall-4.83.0.tgz",
+      "hash": "sha512-BfEvOBja3+1+ffvCEhknKeBZQrhaALvmGv/qaCkPLkUws9kTKY5v969ecRiMRCeJkFsByjNFQYpMJO7OUUDMpQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -369262,9 +369273,9 @@
     },
     "celljs-ta-notify": {
       "name": "@celljs/ta-notify",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-notify/-/ta-notify-4.82.0.tgz",
-      "hash": "sha512-MpCprcJQIA54RAqRsGdPSQfeL9CaeRboD2Z0N5M1wbQy0C5SQNhieLIAaRz8qq12NjScg2a9wS8DOZZHFF0AGA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-notify/-/ta-notify-4.83.0.tgz",
+      "hash": "sha512-weaBzj5ZGZqtPfcirWH9UN8NPl0NTbeejitIHEHDNghxVWi/IOc1U3WEkSxFSlVyZYfyEVttBB8kGfsLsAeJMw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -369302,9 +369313,9 @@
     },
     "celljs-ta-games": {
       "name": "@celljs/ta-games",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-games/-/ta-games-4.82.0.tgz",
-      "hash": "sha512-ItgC2mLPLoN2pmAjTdxRpvl35nYyPpTf09Ik33Qn88YPD1T7KgKgcUbweaS8DLszMF+YN0bML/juTFFuH2fleA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-games/-/ta-games-4.83.0.tgz",
+      "hash": "sha512-aFWP233hNjyApGXdFvb4AnkHYYe5+TWXFFE2D7+8d+k4HcIOshKEla/8no9nkNJt2NNLcuM7GjqyyhQIKnxbOg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -369841,9 +369852,9 @@
     },
     "celljs-ta-team": {
       "name": "@celljs/ta-team",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-team/-/ta-team-4.82.0.tgz",
-      "hash": "sha512-1/RI3Sccrmx1YyP68Fwm1H1n1BiVbY22l1IpgV3eY0rWM4alouKYow+Dk3JZhQgaUJdyZpZMKGCmaMwONu+QWw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-team/-/ta-team-4.83.0.tgz",
+      "hash": "sha512-bI0PWILu4HCEE1NTkMprX5Qv1pLu/I70u/C4SgQ5GT9PLc7LF3orixa9FCU6d4+GQjPu5LF6NPBUXpslXCtgFg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -369981,9 +369992,9 @@
     },
     "celljs-ta-sync": {
       "name": "@celljs/ta-sync",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-sync/-/ta-sync-4.82.0.tgz",
-      "hash": "sha512-sJ2MDcIiv9l1TooGAH6IYXhjckWw2qo87oQJ3wM78N+nT1YxSfV869BVpm+bcNxdp7Y2RAohRbVd9UILqAfmog==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-sync/-/ta-sync-4.83.0.tgz",
+      "hash": "sha512-yIc6L3DX/2c6Qp5UOcQuReavWpMNQmlGpETUl+QgfKhZeuhR+B0SxauAOGDBqL3mrEIfVObnn9bWIhT949Sq2g==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -370048,9 +370059,9 @@
     },
     "celljs-ta-sync-cloud": {
       "name": "@celljs/ta-sync-cloud",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-sync-cloud/-/ta-sync-cloud-4.82.0.tgz",
-      "hash": "sha512-MB6IWOz65sugSUEeyXySqh5oFSGlBsO9ARSrzvcMyLoFJsgoGWR89YH2UZyGQIZaq3ooyFM3TXsk4uojXkMepg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-sync-cloud/-/ta-sync-cloud-4.83.0.tgz",
+      "hash": "sha512-mVSuFIN+1cUK8VxQ7EMz7KBfbrdR9yRfsDe0+GKyQz//XSee8HpN1Z+k+976rhI5F8J7soJK216ki+uM2HU/cA==",
       "piManifest": {
         "host": "./host/index.mjs",
         "icon": "Cloud",
@@ -370082,9 +370093,9 @@
     },
     "celljs-ta-initiative": {
       "name": "@celljs/ta-initiative",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-initiative/-/ta-initiative-4.82.0.tgz",
-      "hash": "sha512-syDbG5fyLdm1IFbYiEwuBWP3xeBpjseA3W9ldX1dE4YYZ5apENi3rON6TJJNeE3w6W0zqzC5hD5BTWLwbvWUag==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-initiative/-/ta-initiative-4.83.0.tgz",
+      "hash": "sha512-MmTt3WgKu3/+hj17wWqTyVTvLWtYdLD6x6A5+4cuXq/Jn/y0UEsqHh7EqjYVzrChBXZf6d88ZgFRzWkuGysNsw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -370145,9 +370156,9 @@
     },
     "celljs-ta-nearby": {
       "name": "@celljs/ta-nearby",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-nearby/-/ta-nearby-4.82.0.tgz",
-      "hash": "sha512-1gWPVfYljSTyhMDys7aahjyg6MdWRdVc1Tz0FJUk0uHS29cAGF0OAky6bIgjKklqzLVtUXT3MGmPRkIr5esLuw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-nearby/-/ta-nearby-4.83.0.tgz",
+      "hash": "sha512-2AoM1YuzRI4I9wCcwwWdU93omSXYIeXuq0qcZ9aXdXvC9OgM+/nTxsgwPucCCkc4kEWhC8L1ZT6BWx/Y4gthWA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -370461,9 +370472,9 @@
     },
     "remembrance-ai-pi-plugin": {
       "name": "@remembrance-ai/pi-plugin",
-      "version": "0.2.66",
-      "tarball": "https://registry.npmjs.org/@remembrance-ai/pi-plugin/-/pi-plugin-0.2.66.tgz",
-      "hash": "sha512-MdHxPccgXE7oDbDm7Kk/E4WzS5M1MYidjTYAn0ouXwitJH3GFbSYd86GPSlqQp+I5lhXK49kRvnarNkPw0tGyA==",
+      "version": "0.2.67",
+      "tarball": "https://registry.npmjs.org/@remembrance-ai/pi-plugin/-/pi-plugin-0.2.67.tgz",
+      "hash": "sha512-nkVknm6Lfq828dcq3Nv34X1HDcQYgeJJFGZxjRebMPKFIrf78YPSs4ADoCjnTthBExlNgOF1VI+vB99vJHax9w==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -372138,9 +372149,9 @@
     },
     "celljs-ta-moments": {
       "name": "@celljs/ta-moments",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-moments/-/ta-moments-4.82.0.tgz",
-      "hash": "sha512-eCxscEV/CFxao2q1YOHkjOLR1Js0zc7zv04203a1t/Wp+MMzn93+tLLBmsBnRZnNmgjGLUiqBKQ3lthzTsNSTA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-moments/-/ta-moments-4.83.0.tgz",
+      "hash": "sha512-MbtALWFKGq/u4s/mXbvXcYhkBqaCMmIQuE/iSX7sefX47up1AgobrGot1W9vCqTd9sET8bbr3V39BJCAJYM/zg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -372593,9 +372604,9 @@
     },
     "celljs-ta-plot": {
       "name": "@celljs/ta-plot",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-plot/-/ta-plot-4.82.0.tgz",
-      "hash": "sha512-9TG9MWuydxiyGgRXh9DI4zZrfpZ7gVi52X31XdHTthlIKXnxEkDK0JWAnZsLxOO7KTrBSesyrQEzaiGHrj9pZA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-plot/-/ta-plot-4.83.0.tgz",
+      "hash": "sha512-hFtrAQePLQF7rWCuLxLlVeJhsMXCBE1y2wdjg9nY1jsubsYWlvkBMTaAZ3aRm7KeOdncDc/tBr5i+1S+PqMmSg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -373090,9 +373101,9 @@
     },
     "celljs-ta-3d": {
       "name": "@celljs/ta-3d",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-3d/-/ta-3d-4.82.0.tgz",
-      "hash": "sha512-Ndl0lvFepf6yh3/7nqGIcCBmwStCDNAqPpL+kw/RBhy7s8aRcz88svh5ttsE8eQ7nqpjQObC/SUeC7OypP/XMw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-3d/-/ta-3d-4.83.0.tgz",
+      "hash": "sha512-MBfWFhCK0QxLyxqL7Qu21VczCv1PTVRVSecs3Ha+AWL4Tzcgqc2L2aYSSOHcF2l1j/2XeBwd1pnwHaSAB86QlA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -373882,9 +373893,9 @@
     },
     "pulsar": {
       "name": "pulsar",
-      "version": "2.11.0",
-      "tarball": "https://registry.npmjs.org/pulsar/-/pulsar-2.11.0.tgz",
-      "hash": "sha512-PovdZN/56CgSjb2gCpqBopSNSBLghgOyzwxOC8mZlFBGHvhZYxdMXZ1115sFftUAoM8Q6+MxeqoS927pLoCTlw==",
+      "version": "2.13.0",
+      "tarball": "https://registry.npmjs.org/pulsar/-/pulsar-2.13.0.tgz",
+      "hash": "sha512-/I8J96CeewsJe8Mon6w1ftzdTnvVJaaGJF9dQlHElbJXj2ojlZIZyfSpf3bZI1MvNBznR8/rNLlusleSODlCgA==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -375997,9 +376008,9 @@
     },
     "celljs-ta-feedback": {
       "name": "@celljs/ta-feedback",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-feedback/-/ta-feedback-4.82.0.tgz",
-      "hash": "sha512-nTFlSrBgIvg8Vevu/kA81TgOk+bhuD9h6sNGNFvZoeoNNo04aLwikJlJNb6gxpLNsVSCQ9MyEDbYh7chUNpuMw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-feedback/-/ta-feedback-4.83.0.tgz",
+      "hash": "sha512-GhevND62moQ2T8zR9aHgbCVI23XqlROmoaLFz2TEN8+ysYb7fM3HRsQcoWYsM2EUtAgWNFy4vQXsbBSHSxJLsw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -376193,9 +376204,9 @@
     },
     "celljs-ta-call": {
       "name": "@celljs/ta-call",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-call/-/ta-call-4.82.0.tgz",
-      "hash": "sha512-xhdW6Taa/cUbTp3CIO5AfOWNsdiVA2eclFC2sneJHRGOky3zbAhjNfww2JCIOKPiAOUuoz2QFDBMXflYV3D6yQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-call/-/ta-call-4.83.0.tgz",
+      "hash": "sha512-A6eJNynEz5MoNXGZ73WBQzXtlXUmvS2Xej2Qjzp+O4T0RwUMYIHKSR95IqpnrBkAe93Jsl9MF7a+qpPBy1JthA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -376286,9 +376297,9 @@
     },
     "celljs-ta-voice": {
       "name": "@celljs/ta-voice",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-voice/-/ta-voice-4.82.0.tgz",
-      "hash": "sha512-aTwna3z79X/jJ6Jyl9gdM1ywUFDF8v3qf8wbQydq5UKRdFe1MqtASFaacE/3xLGZFchJSZW1v+0Apb1CoY9PDw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-voice/-/ta-voice-4.83.0.tgz",
+      "hash": "sha512-HG8JMCj6hAZY9QVMF5TAXWPD+H4vNeZrYvWkjzqzuwMOO5aQav64LLnFLdbs9SP86Y4aAZXsOR9C5lrerwCF3w==",
       "piManifest": {
         "host": "./host/index.mjs",
         "icon": "Phone",
@@ -376468,9 +376479,9 @@
     },
     "celljs-ta-secrets": {
       "name": "@celljs/ta-secrets",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-secrets/-/ta-secrets-4.82.0.tgz",
-      "hash": "sha512-+5yrUKQcczgYxMJN6tkmV2tD2y/whz3o0/JuGA4hokyBqWGSIZlAprzeiIuMLXTJNxvLSrTwuI78qVcY/BDOHQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-secrets/-/ta-secrets-4.83.0.tgz",
+      "hash": "sha512-JfW/FvMGuo+jn7adi3lk8ZlYgPCSnuyfQKKOh9DVuXevMxj0UrV+VX4ZjDiKt57y/cZ1OyIZnQATLEvAm4lBQw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -376599,9 +376610,9 @@
     },
     "celljs-ta-app-use": {
       "name": "@celljs/ta-app-use",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-app-use/-/ta-app-use-4.82.0.tgz",
-      "hash": "sha512-cLjfcRGweJosrn7cflAYIRbhYF97rBh74lAZ0YNbBxj3SDlmk4sRciHlRW5jaV+s1Cs6XUAI6kP+OeYkYntFqQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-app-use/-/ta-app-use-4.83.0.tgz",
+      "hash": "sha512-EmYfKv2khVcK6U8lRuo+kQiolFFGMItKGBRK+ufA5oUTTV4gP7637yNXiBniBoUhpJ+5BrwD27KCBSdrOZfcMw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -376705,9 +376716,9 @@
     },
     "celljs-ta-usage": {
       "name": "@celljs/ta-usage",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-usage/-/ta-usage-4.82.0.tgz",
-      "hash": "sha512-HXObnGLCaJY/5QANRW8eg7wNE1J62Tpdylp9w7fuQsVBERwRE9YMuuBgRyHrslafuFqPfVOv6YMOCJR9tXQOjA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-usage/-/ta-usage-4.83.0.tgz",
+      "hash": "sha512-41lNedgWvYyQChKVhrS8zb7vq+MxvH4yZjSgxZMbmFE0FeEOPIV89LW+wmWUwu6CuR+Bfp8wyXI0AJ44qioldA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -377584,9 +377595,9 @@
     },
     "celljs-ta-goals": {
       "name": "@celljs/ta-goals",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-goals/-/ta-goals-4.82.0.tgz",
-      "hash": "sha512-Zrxw++eXEkbPPOi+uwcOLPJiYNNPUjDNWTG4RMkwP0EQRwDNc4zIcGnEaFCmw1PWvvNVAo2kN47JhJmZdtGAPw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-goals/-/ta-goals-4.83.0.tgz",
+      "hash": "sha512-Zu9QEr9+7HGyCMHGZ0r84m/vCFWDnXb7VRXlK7go/3bBncvZCgPTQ0z3qoDdsI2Ty++mL79FM7nb83BhCvNdgg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -377656,9 +377667,9 @@
     },
     "celljs-ta-screen-share": {
       "name": "@celljs/ta-screen-share",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-screen-share/-/ta-screen-share-4.82.0.tgz",
-      "hash": "sha512-OmMbVgxH/viN+Xxdnp9ngQ95vzeeEmewOkO03qeeA7Pn1qtsWtyDZyXNeA90NBiw/Tv0PiCxY13SntMkpjCRSw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-screen-share/-/ta-screen-share-4.83.0.tgz",
+      "hash": "sha512-BrH9QRSHgbBv6jpSyfIw9h8/wzE4cJO9ws0saPgoD2iAWD0bEviz7I6wi4Tv/xb5gsO8DKxh3BlaRUWmmNbxVQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -379345,9 +379356,9 @@
     },
     "celljs-ta-edu": {
       "name": "@celljs/ta-edu",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-edu/-/ta-edu-4.82.0.tgz",
-      "hash": "sha512-w0Zd7OQVzcqRW007WDjB83/ZvxALuqHYu/y3Ds064TroIxSTPdEDjz3kY+hklhJ05/ajyJTfyM/OrxXS5Sfx6A==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-edu/-/ta-edu-4.83.0.tgz",
+      "hash": "sha512-0/VsGFcAFBXHScVeGq06e02RYyFW5lbuvTEPNiyDh/HDh7w0EX8wIQuE/c4jgcKcsSGM1TEJCuzhCDIfXH0fYQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -381086,9 +381097,9 @@
     },
     "celljs-ta-boundaries": {
       "name": "@celljs/ta-boundaries",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-boundaries/-/ta-boundaries-4.82.0.tgz",
-      "hash": "sha512-T3xO2KSnz3dDxA3TJSpWntk5HX3N3cDB5x9vVJQCMIwTaZ9cUaMPUy5nMOveFwfeObcfp6WfSXMfmG63QtvnUQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-boundaries/-/ta-boundaries-4.83.0.tgz",
+      "hash": "sha512-8tCybBELqk3hfcFcAAaNmy6O6dNVFAuqJJ0FcRa6a5Q9LanesceUy/VBvDghkWbB/HQLL/DHOAzl8q1qVjhQIA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -381385,9 +381396,9 @@
     },
     "celljs-ta-play": {
       "name": "@celljs/ta-play",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-play/-/ta-play-4.82.0.tgz",
-      "hash": "sha512-pdG/RwmytvZBNqtOi0/3Wvmjn86pL5LZKfi7/AuY4a1vLIwaSbF+nKcwyaavDhC9ViIDCrAwUI0b/drVqKrCEQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-play/-/ta-play-4.83.0.tgz",
+      "hash": "sha512-LaD22HGm5QEOr/NkrLO9LHIiBsTFcMpR5WXsW/q4rVx8mUSfkX8eSU2EThJtZQUOYfGh3ucu5CZUD0nCxjUspA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -381426,9 +381437,9 @@
     },
     "celljs-ta-earth": {
       "name": "@celljs/ta-earth",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-earth/-/ta-earth-4.82.0.tgz",
-      "hash": "sha512-KpwDDMJGowscRHCBtHolULDQPGI6U8kWiPXfeTdj9+WJEVtf9EjNrtrU1DIJYgzRLDHFJN37NoQF5JO0zT0bXQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-earth/-/ta-earth-4.83.0.tgz",
+      "hash": "sha512-0H2w+PFO/S1PGncGn6aR/zKKJldObqHbNHDz66ETwOry5QUpVAeyDX0YEcXsF6IG/SSM4bydW1CCVr91Pv72fw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -382008,9 +382019,9 @@
     },
     "celljs-ta-creator": {
       "name": "@celljs/ta-creator",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-creator/-/ta-creator-4.82.0.tgz",
-      "hash": "sha512-NBGWa6OBCd0YtRvIyywM3iUiM39bjnrMCMirngJ+VzhYSDNmoQZLDTv0JNOfKhfFeqzTaQhQkGRzHCe9eOJUWg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-creator/-/ta-creator-4.83.0.tgz",
+      "hash": "sha512-x57ckiXPgByHLKXv03cFy/QOjhSW73jm2ipv5XrQrsFx1d70D/B0c1zzXBUFDNBZOObwbiio7R2+QIoO9JFMrw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -385821,9 +385832,9 @@
     },
     "celljs-ta-meeting": {
       "name": "@celljs/ta-meeting",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-meeting/-/ta-meeting-4.82.0.tgz",
-      "hash": "sha512-wwJ+FGqumKHTUfwycLu62sopXDjC49EhO9ljAxn7OdQBDLG9Oj4JgJn+sZJ/cOvMTi2hrLZJS6/KJbY9sGOi8Q==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-meeting/-/ta-meeting-4.83.0.tgz",
+      "hash": "sha512-AylHrbZG8WHrt3vbgfjFAEK2f0DM5004iBbHZAxnsv/KcGrEL4ZMGhZqnLuXgk7tvFcGmYUXIxrVlEQ/Ok2lWA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -386771,9 +386782,9 @@
     },
     "celljs-ta-secops": {
       "name": "@celljs/ta-secops",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-secops/-/ta-secops-4.82.0.tgz",
-      "hash": "sha512-OOxwUh72tIEBKi3RpxOZ4z5KA0lB0OEMsBc1MrefNxPKo+N9C2TDR8hshiIWxe/d2/hgdZN5L9QFWToQ9RwrVg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-secops/-/ta-secops-4.83.0.tgz",
+      "hash": "sha512-4ETPitzrIVQV7qOrKcf2sWh4o8WarbV6we2nFAJSyq1VuVjEvE38f3OxPOtorPsS8ig2EvUU8dsum55E0q0CoA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -386968,9 +386979,9 @@
     },
     "pi-todo-ledger": {
       "name": "pi-todo-ledger",
-      "version": "0.28.1",
-      "tarball": "https://registry.npmjs.org/pi-todo-ledger/-/pi-todo-ledger-0.28.1.tgz",
-      "hash": "sha512-ALh3tKg2BQQtBVqHvjF6QJnIQTMzJO8FFPvSS2ARSLFTgnfXVXvK0KYXt1gaoZ1jxSnkBC81n9MNp7xqB/ZZmQ==",
+      "version": "0.29.0",
+      "tarball": "https://registry.npmjs.org/pi-todo-ledger/-/pi-todo-ledger-0.29.0.tgz",
+      "hash": "sha512-ycSRjq6uTez4tC1vK1aLB/fDeUyEwq6hvRrDL2qH1G4qhIUtJcPbdevoUKClI0wWvThJ9886GakqqkNdv4PUZA==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
@@ -390393,9 +390404,9 @@
     },
     "celljs-ta-reflex": {
       "name": "@celljs/ta-reflex",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-reflex/-/ta-reflex-4.82.0.tgz",
-      "hash": "sha512-pTev0RDs3G1+qmAW59jvOw98vBTi8khT5DajUHI5bkOEQzffadmsApn3wPAgb21qr/rvD22qwwEr/6hmhzXY0A==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-reflex/-/ta-reflex-4.83.0.tgz",
+      "hash": "sha512-EX2oA7HKD8nDOP2SzD55d4/RS+p/doh77s365u0xK/XjMyX6fnkC0lbhXJbC2SxRwH2OHCRYb65Itrlv3ShXyw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -390532,9 +390543,9 @@
     },
     "celljs-ta-local-models": {
       "name": "@celljs/ta-local-models",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-local-models/-/ta-local-models-4.82.0.tgz",
-      "hash": "sha512-JMJflXGAHu/o7iovbWkaQ3UjNeGLucN4PZDINbi8GbPYfQs52XAfRZiERSC2VscFZ4+M6h766VFenBitHgTgHQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-local-models/-/ta-local-models-4.83.0.tgz",
+      "hash": "sha512-tBKYNhRmad8L6GeCo2EgjBpVfQTrcKFfCowSI214KvqohnVeikTsRHWIa5lj26q7oi/pTIkcZa6Bf7QKVbAb+Q==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -390762,9 +390773,9 @@
     },
     "celljs-ta-cloud-handoff": {
       "name": "@celljs/ta-cloud-handoff",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-cloud-handoff/-/ta-cloud-handoff-4.82.0.tgz",
-      "hash": "sha512-Dv02HhZaOyYn7N3ICyl/4Lw+ckv5pPBQ33iVfPswgZ1ScBW5y/FWPT1uIuuRH/ZWHqcpg4qFPaSn7Wsw1bi/uA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-cloud-handoff/-/ta-cloud-handoff-4.83.0.tgz",
+      "hash": "sha512-Fj8BblueW6y8A/FFoddr7CmHcmp5RLDyfRCGeM3xVhM43PWv2jo2yGxU3Kp+Kw2izvl1Xp6p6libq1GeOpv1Pg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -390833,9 +390844,9 @@
     },
     "pi-team-mode": {
       "name": "pi-team-mode",
-      "version": "0.1.25",
-      "tarball": "https://registry.npmjs.org/pi-team-mode/-/pi-team-mode-0.1.25.tgz",
-      "hash": "sha512-nwadeAnBnYD7rbjfri/MswNjmAPAdEFBoaYfI9WjmfWxe+gKDNm4T0erSWx2QlJst3UAoZCVBYa8kcn6/g8erQ==",
+      "version": "0.1.26",
+      "tarball": "https://registry.npmjs.org/pi-team-mode/-/pi-team-mode-0.1.26.tgz",
+      "hash": "sha512-pALue0JcH5dcxNb7+3L/rt75idtSlPW2FvkxbnsFs/tCT1OVs+UKFvbAOQyGicTJT0VkCMcQJaW9Zcg+jmP+4w==",
       "piManifest": {
         "extensions": [
           "./dist/extension.js"
@@ -391473,9 +391484,9 @@
     },
     "celljs-ta-offer": {
       "name": "@celljs/ta-offer",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-offer/-/ta-offer-4.82.0.tgz",
-      "hash": "sha512-Rtyq7yI5/hy67tvjytKF4IoX++TpC2GRkjUMt/GqnSSiGm6/L3bJJfRhjUDEMxjyDKRfUMLM4cyY5JDi50TOXA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-offer/-/ta-offer-4.83.0.tgz",
+      "hash": "sha512-V365B9hfASKRxui10SKjTm6iy/HiqxfYW21tskr4m9WgEq7gI80428aoaA34etgfvS4I26gOefy+SxGmB7cx6A==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -391597,9 +391608,9 @@
     },
     "celljs-ta-memory": {
       "name": "@celljs/ta-memory",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-memory/-/ta-memory-4.82.0.tgz",
-      "hash": "sha512-BuE/PZY3wIyk1zJw4DdDNhuKyULjBs60WIq0Kb4W41JYOaQMNI55kPJmzjfookboB6GxoR5K4i7KnfDaNbhGow==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-memory/-/ta-memory-4.83.0.tgz",
+      "hash": "sha512-qTlpxOIJsJ0uVcmnJLMl9ui+KkHVTWZ6Y8M1gDP8K2OFiZh4nVZ5xfM4BERlCo7JyH2KJrF65+m0r2P/z89JFg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -391676,9 +391687,9 @@
     },
     "celljs-ta-office": {
       "name": "@celljs/ta-office",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-office/-/ta-office-4.82.0.tgz",
-      "hash": "sha512-27EVR+l8Y0EwnO0kWZXoYgGgpqfMr3LuOMlPFTpng19j/jsMUMVF+dTbE6Nl4iYOEyScpZ9xg63A56ktocQn+w==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-office/-/ta-office-4.83.0.tgz",
+      "hash": "sha512-e1C1qhqy0Qk15pwR+CqpJn4vfteafwnHq2aeS6cgq9A9JqdFZVeZ2TWj/n0C6TL2g0dcGbM/Qguw4CE0rVAZIw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -391720,9 +391731,9 @@
     },
     "celljs-ta-works": {
       "name": "@celljs/ta-works",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-works/-/ta-works-4.82.0.tgz",
-      "hash": "sha512-W5fQwH18gtrWFSyvc4AOOYjeg29KhSQPFrjxIuF5s12DS6fJUUMPhU+njUo/JqwulPYU+jXhczCmk1wJDZjMQA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-works/-/ta-works-4.83.0.tgz",
+      "hash": "sha512-m4CuLS5C7HWfoolBqVoQM77mbr632twE7pFTGR9RPmabyPUR1n75IEamK4Hm9i0bFZuA6w573xgT7u2Arv3W7g==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -393214,9 +393225,9 @@
     },
     "celljs-ta-motion": {
       "name": "@celljs/ta-motion",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-motion/-/ta-motion-4.82.0.tgz",
-      "hash": "sha512-qeVaVTD8ohwdEYDksxPuaj9ZABSstsIRfyPnFsEHCQwytlR3rQHchs9/bUPLp4fezaGitvDK93kLN6Qwpu3yrQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-motion/-/ta-motion-4.83.0.tgz",
+      "hash": "sha512-DnC5MbeV2fY5dEAIltcIdXCQE4pOmivJ2/9C+ORmNwGBNmzVUnBhUzbT7p6VZh/xduS0fjb9Ej009H/xU1AiZA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -393416,9 +393427,9 @@
     },
     "celljs-ta-dash": {
       "name": "@celljs/ta-dash",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-dash/-/ta-dash-4.82.0.tgz",
-      "hash": "sha512-jscan2yfJM+dfpl9r7A68M+e/EBypXPaM7IehlpUU7YqV/Yb7pFSqj2Na0PKDweVkIExwk3Aq46mhXAMwPWxQQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-dash/-/ta-dash-4.83.0.tgz",
+      "hash": "sha512-0WYfPhYq+ps34eUP9mXUotoi7fNBGU+LINSYb9U1bh6hwPzK9J9KxN8iGd7cGs0uJQiYFy3UIA1TMOfRXJO/Fw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -397463,9 +397474,9 @@
     },
     "celljs-ta-mask": {
       "name": "@celljs/ta-mask",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-mask/-/ta-mask-4.82.0.tgz",
-      "hash": "sha512-i/aDw2sdH+7C0TZSHEfGd7KdLDX4MF4vg+etR5VJnt8ePvAfEZKkzpRQ9YOdgd1tZwj5zDo4EQk+8aYmf5VdWw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-mask/-/ta-mask-4.83.0.tgz",
+      "hash": "sha512-DaPTER5gv+Mi4ERGP9z65o2JIfVshR7WtAERUINJJXPYaHcOc26Kh1nf+if1tI8Xox5Y8kWroa5ZAbU+rkO3WQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -397941,9 +397952,9 @@
     },
     "celljs-ta-watch": {
       "name": "@celljs/ta-watch",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-watch/-/ta-watch-4.82.0.tgz",
-      "hash": "sha512-ADsmQ7ryxVEgeSq+Aione9XIqdNayFt3ZY9/OdzFKnT8gP0Y+mUhHOq3vl7hsj8Erq0O6YQQyoLSG0+KqZdgnw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-watch/-/ta-watch-4.83.0.tgz",
+      "hash": "sha512-VAAbMX2Du/wHberk2GzZ1cXw1n9CeGtqLZDp84hMOKFyUpAAaUWjU9fAyXMoYEB+btdl0yJhQYwbitO+3Wuuag==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -399519,9 +399530,9 @@
     },
     "celljs-ta-brand": {
       "name": "@celljs/ta-brand",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-brand/-/ta-brand-4.82.0.tgz",
-      "hash": "sha512-BoqeUdq+zlyBQoSx16IBGMtE/Vsqw7QuIhEHaIFKIABtjVl0vQgVaWSXlNGOxAp5z0o3ndtP9z9XTfShN8cCew==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-brand/-/ta-brand-4.83.0.tgz",
+      "hash": "sha512-OJQBSC5p979XzL0yZZpzIt24ktUYn7/vY01WvJj6XvMbDaNjoIsvqgC7sJ/M0aRZuDnL3yYrNAZWXqD3FCfNfQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -399685,9 +399696,9 @@
     },
     "fitchmultz-pi-apply-edits": {
       "name": "@fitchmultz/pi-apply-edits",
-      "version": "1.1.38",
-      "tarball": "https://registry.npmjs.org/@fitchmultz/pi-apply-edits/-/pi-apply-edits-1.1.38.tgz",
-      "hash": "sha512-U15ksM2dsSal88LMVm+/dBpgHu52LDuOlDpNa51+RG++eDm3we/kK/KruWhKtLPgECKToevqMEwIW5OyqiXW4A==",
+      "version": "1.1.39",
+      "tarball": "https://registry.npmjs.org/@fitchmultz/pi-apply-edits/-/pi-apply-edits-1.1.39.tgz",
+      "hash": "sha512-uqIyBS447ulpY3Q+AqiAsnPnd37Q8/XCnAKBq0Q6AH6vSSnDLZfCkaTqwrRitzxHsWyjRjTVVtTeNxCfxLWmyw==",
       "piManifest": {
         "extensions": [
           "./dist/extensions/apply-edits.js"
@@ -399801,9 +399812,9 @@
     },
     "pi-live-compact": {
       "name": "pi-live-compact",
-      "version": "0.4.1",
-      "tarball": "https://registry.npmjs.org/pi-live-compact/-/pi-live-compact-0.4.1.tgz",
-      "hash": "sha512-LwlJSWBitv7Wl7ueXhRbYmL9QgJ3YZ6K50foU5wRiGdMP2Dd2tPNitImzNc0tQBqDaKqSZa0B79aL+HN4/EAnA==",
+      "version": "0.4.2",
+      "tarball": "https://registry.npmjs.org/pi-live-compact/-/pi-live-compact-0.4.2.tgz",
+      "hash": "sha512-X0nkQLFPt3NV8ZnhFdOwll4d21H8Z3kskZGr4UYWlMta2hBP6vINLGUvxKE/EV7zF/LEJw1UhFXNXTdNBBT1PQ==",
       "piManifest": {
         "extensions": [
           "./src/extension.js"
@@ -400371,9 +400382,9 @@
     },
     "celljs-ta-org": {
       "name": "@celljs/ta-org",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-org/-/ta-org-4.82.0.tgz",
-      "hash": "sha512-gmPlyFEXS0C98oGHv5P8Rl8kHfOZjOxeIJ8m/cREmjZ5O5FPjwaIU1UxZnkXPl8ieHkps5BoNNmH6e0BCWvnMQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-org/-/ta-org-4.83.0.tgz",
+      "hash": "sha512-sl9ra2GkBXUXBUc2k4FTkgW/D8y+tx+wW9c/bdnsMNG04y1buXC1D0HO5ND0rEnWTqaFcb9ZQ2l+ScdVj7kAHQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -400784,18 +400795,18 @@
     },
     "pi-open-artifacts": {
       "name": "pi-open-artifacts",
-      "version": "0.43.2",
-      "tarball": "https://registry.npmjs.org/pi-open-artifacts/-/pi-open-artifacts-0.43.2.tgz",
-      "hash": "sha512-Xsh4Nxk0QIE5mjTbpt3i2hVleDu22CA10ECwJAO9kDzNlekEAfCBxmu2jfQIJ+0ts50K2jZjb0909Jqq0FzbAw==",
+      "version": "0.43.3",
+      "tarball": "https://registry.npmjs.org/pi-open-artifacts/-/pi-open-artifacts-0.43.3.tgz",
+      "hash": "sha512-kSDMzWoy2+Gzx5JDdzYbdHRk1eksKXkG9GYjdbyIdKgbtReOpHol8gPJMLwMvXoGVVpUxeQ7Xrxd0nhCsKqVvg==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
         ]
       },
       "dependencies": {
-        "@openartifactsai/cli": "0.43.2",
-        "@openartifactsai/protocol": "0.43.2",
-        "@openartifactsai/harness-kit": "0.43.2"
+        "@openartifactsai/cli": "0.43.3",
+        "@openartifactsai/protocol": "0.43.3",
+        "@openartifactsai/harness-kit": "0.43.3"
       },
       "peerDependencies": {},
       "keywords": [
@@ -403624,9 +403635,9 @@
     },
     "celljs-ta-plaza": {
       "name": "@celljs/ta-plaza",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-plaza/-/ta-plaza-4.82.0.tgz",
-      "hash": "sha512-bKaNpWlcRaXTm19RGHumEgkq+bRgZfDkkjOQiaepJ6sygvkj7r8jUIztLCEFH4jFqgwEWlPLb/DCodYX+odl3w==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-plaza/-/ta-plaza-4.83.0.tgz",
+      "hash": "sha512-iYK8438utWy1UPHAImwrFRjkijQDCNI/zuX/2bcoR3Io4COLMaYoUdu/UG+qQhUwrm1uRtwX9EwAZPYwc5MvMw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -403800,9 +403811,9 @@
     },
     "celljs-ta-world": {
       "name": "@celljs/ta-world",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-world/-/ta-world-4.82.0.tgz",
-      "hash": "sha512-wRvPawqf6uTxTlq+YfteZhOu27RaiRO4zaSgEc8YIsN3qXMlmambzP08RRoGYH/NOGX+FxlvuOItO7t38TNtQQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-world/-/ta-world-4.83.0.tgz",
+      "hash": "sha512-XG1YBCWS2akBUSfYB/eyrxbdlk0LSPuag1ncBhJtMyBcL5rN1x8/GxfFOox2w9ho4KG7pMhnH23JaS/ZonE2/A==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -404163,9 +404174,9 @@
     },
     "celljs-ta-mail": {
       "name": "@celljs/ta-mail",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-mail/-/ta-mail-4.82.0.tgz",
-      "hash": "sha512-LqSFm5sr7s9reJuOk9Qb0eOFCq8tlggMTe5UuK3KwqcwUBAAbkeSch+UpkF0QMR6s3+7y1i3i6djcm25mIA0qg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-mail/-/ta-mail-4.83.0.tgz",
+      "hash": "sha512-vqjij72wjRsNx6D4FtnSOQC+wHDISrlFgpmfEXBMub0zNT0xa0iH9AsFkqnbIOUXN0Vi+mFT2y2CbW1YT19qQw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -404999,9 +405010,9 @@
     },
     "celljs-ta-model-fallback": {
       "name": "@celljs/ta-model-fallback",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-model-fallback/-/ta-model-fallback-4.82.0.tgz",
-      "hash": "sha512-OvbnHnWbURWlNu7clRJacZ/vdcyECLEvtczx8zywbgUTnPk+zIMzOIu9zWlC7D0WZFMkNUQBVMyJdtn3YJmEQg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-model-fallback/-/ta-model-fallback-4.83.0.tgz",
+      "hash": "sha512-TgYxIMUBDuHpGlWrIjgXUqxBwHrkx0EBFz+dpoUxTc9X8h8lFADHMNatF8JJBs/hZagPWiFLTfivAmPpfBBFNA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -407154,9 +407165,9 @@
     },
     "pi-cloudflare-agent-tracing": {
       "name": "pi-cloudflare-agent-tracing",
-      "version": "0.5.2",
-      "tarball": "https://registry.npmjs.org/pi-cloudflare-agent-tracing/-/pi-cloudflare-agent-tracing-0.5.2.tgz",
-      "hash": "sha512-XD1/0LTTm95HZyJsWKNxA8MV1WIChMRNAU49eBS7Af9/p0DEzxlSUpTzezJkf2WEgqxtXd9mk0tuw6cX8tQhfQ==",
+      "version": "0.7.0",
+      "tarball": "https://registry.npmjs.org/pi-cloudflare-agent-tracing/-/pi-cloudflare-agent-tracing-0.7.0.tgz",
+      "hash": "sha512-AKqF7EJ96IMiHbLfxxsckU02bMFESiwkTbYwj1XXmWGIhlGGGPBoa9S/DcsyCBiSoupabI1hoMBmhTUd4goggQ==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -407212,9 +407223,9 @@
     },
     "celljs-ta-game-studio": {
       "name": "@celljs/ta-game-studio",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-game-studio/-/ta-game-studio-4.82.0.tgz",
-      "hash": "sha512-9U58/yKmw809/mQ4xmdfrNginsosQsXRhTzJRfCyJve91U4LlEnmQCJIhZSTmU8UAQLMnWhtGUW1Foc74RagrQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-game-studio/-/ta-game-studio-4.83.0.tgz",
+      "hash": "sha512-OGT+XSnVosWUptI8eoBWwy7GnvKCwIjyhJbGTvldQLMryGBe894iFP0sg67ySZb/LlTPdtpnj1dmX5Os4meAJg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -407689,9 +407700,9 @@
     },
     "celljs-ta-calendar": {
       "name": "@celljs/ta-calendar",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-calendar/-/ta-calendar-4.82.0.tgz",
-      "hash": "sha512-H0gPsNf0FyDkdAB/2gvEzd7OdekuChpDMMkoNBKOC4AAIaWKjtKDdC2e8ZnNKWe7z+BMXx+8wi/Wpf8Ib8uujQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-calendar/-/ta-calendar-4.83.0.tgz",
+      "hash": "sha512-mi7b4UoPdCtUSlAJHZ0kWv3hPnXvrWAFQmplTeUvB3V0/XM2iBganE3OhqPxBsAUdUWO6LJJL8YtgOg+ZaGqag==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -408433,9 +408444,9 @@
     },
     "celljs-ta-connect": {
       "name": "@celljs/ta-connect",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-connect/-/ta-connect-4.82.0.tgz",
-      "hash": "sha512-gUCKZcLpsSJ8hwR14rWuCWL58Kx6v+lZB33UBPrGDd0hE5uF5RXuXv3br7YMT8gL73XHAJol6iVHTazd8C7N4g==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-connect/-/ta-connect-4.83.0.tgz",
+      "hash": "sha512-OQwLDbtbsZOT6XUk5+YJG5znjip797MoQzK6mhjFuNtyQ9oh+AhfA71VvN4lfcDuFz1/k8p/IBj/GM7JYq4YAA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -408759,9 +408770,9 @@
     },
     "celljs-ta-critic": {
       "name": "@celljs/ta-critic",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-critic/-/ta-critic-4.82.0.tgz",
-      "hash": "sha512-mM2eZ4G78br9o24c/slxeyW4bfJyxhf+h98mqmmh4WJaxWcGqtWALig0E3SqRHdtIwQb7FnfMKNo5K7jRIl10g==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-critic/-/ta-critic-4.83.0.tgz",
+      "hash": "sha512-4aBKizCDlJHKsJFf3f9hbqPYUutdapExm/72qJG5YP2SQmJC8zzI+2Xgm0xdEdcdsKCLcHmgyTodYDgVowUFKg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -409038,16 +409049,16 @@
     },
     "ocsi-pi": {
       "name": "ocsi-pi",
-      "version": "0.0.170",
-      "tarball": "https://registry.npmjs.org/ocsi-pi/-/ocsi-pi-0.0.170.tgz",
-      "hash": "sha512-/x1kbtpVxXAqo7Xr5vLjoHzz+SMC+YzSF32g8B7PZoFSL1IRBkd7mBiZu0CDmmh4/TsoTOuSzvAwYgmvwE2OdA==",
+      "version": "0.0.172",
+      "tarball": "https://registry.npmjs.org/ocsi-pi/-/ocsi-pi-0.0.172.tgz",
+      "hash": "sha512-YXE0NQ6A/BvIL+cS6/dsMITRj/1OuwBO2mZ6MsOBSlTL4SMMkryJAAP9/P/NpeTBfHus9GjKyOpMISKNRILTUg==",
       "piManifest": {
         "extensions": [
           "./src/extension.ts"
         ]
       },
       "dependencies": {
-        "opencode-self-improvement": "0.59.29"
+        "opencode-self-improvement": "0.59.31"
       },
       "peerDependencies": {
         "@earendil-works/pi-coding-agent": "1.7.0"
@@ -410784,9 +410795,9 @@
     },
     "celljs-ta-finance": {
       "name": "@celljs/ta-finance",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-finance/-/ta-finance-4.82.0.tgz",
-      "hash": "sha512-X6B5RxWsgL1vlSTMCrZtRrcSVf0EEfANaN8F45odxAOxb77asoJmeLzCCEliWQxwrB5biWid3An9A6T78ZegCg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-finance/-/ta-finance-4.83.0.tgz",
+      "hash": "sha512-f9VXMO7yTtwTSj4JDWVvRMWO/a6agBQjWeGgra1MTRnAhSKcvtvpbciHd9RSQvnG0VnEdgX9cHaDxD38W43X8g==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -410952,9 +410963,9 @@
     },
     "celljs-ta-accounting": {
       "name": "@celljs/ta-accounting",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-accounting/-/ta-accounting-4.82.0.tgz",
-      "hash": "sha512-qSTRdpaO4SiN92WEeLy1Awt5mofEH2oHKUGrYJpbIh1bdoaJYc+o/Fgv6K4zcob4IU4Hn2zwtuukqDoBxpxsjA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-accounting/-/ta-accounting-4.83.0.tgz",
+      "hash": "sha512-5+xzX5ZRv868M4ArsM+TH+YgEQN9K1t8JH8VsvYr4FXN26tWTYuzrkD3KaYM0vlXGPgBoyYNOz3dUaiVMIDk7A==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -410994,9 +411005,9 @@
     },
     "celljs-ta-product-ops": {
       "name": "@celljs/ta-product-ops",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-product-ops/-/ta-product-ops-4.82.0.tgz",
-      "hash": "sha512-5LtMgg1dXMe8JeNS7ClKR4jB8mhPEcCL7v9YVE5lXjXw7ffnLoJK4LU7rJzHPlACbO6nPpE/fC7fvhkEpJNiVg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-product-ops/-/ta-product-ops-4.83.0.tgz",
+      "hash": "sha512-FhFywglv3Bpk/8QQ4bRvb8tYGQ6O/P6UD/KPy8Wp/5wNzhH7D7B0yRbWSwMD0gjnHhtUeEneMpyTaoqOYiogdg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -411060,9 +411071,9 @@
     },
     "celljs-ta-edu-college": {
       "name": "@celljs/ta-edu-college",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-edu-college/-/ta-edu-college-4.82.0.tgz",
-      "hash": "sha512-MiwNwc5v2uWj8KXi+u1/2/gCZUaQo5AUmQFqItjppxkCUK37m6iIeQjK0nacZFv2pEg2a3Z7o1AaoZFNowbWhg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-edu-college/-/ta-edu-college-4.83.0.tgz",
+      "hash": "sha512-P1hnY2cZeDkGk8VlQ5XYKeeZHP5RU2P+4DLGL22Xqwbs9+TeqV5+RPmQMdn++WhXeIWIdz8t1gVHllAMb18/zw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -411130,9 +411141,9 @@
     },
     "celljs-ta-gov": {
       "name": "@celljs/ta-gov",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-gov/-/ta-gov-4.82.0.tgz",
-      "hash": "sha512-LWeMefhabLEIElZSVvWdpW+lbYsIud/9iKiJ5PLSBIIjz3muN4E0iPSbavBNxShJhQ6+qTY+2p92Xo4dgPKCsA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-gov/-/ta-gov-4.83.0.tgz",
+      "hash": "sha512-Gf5Sx6WRnwWX5BIELrX6u2RKMloiBP6/QwGgadAwE48kP4sMmTwraK6WPDUjHR/Klw367XkecepE5LfOuHe2Tg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -411175,9 +411186,9 @@
     },
     "pi-slice-of-pi": {
       "name": "pi-slice-of-pi",
-      "version": "0.9.0",
-      "tarball": "https://registry.npmjs.org/pi-slice-of-pi/-/pi-slice-of-pi-0.9.0.tgz",
-      "hash": "sha512-vWBalV5dGPtLfS8i28QCJGJxPtAUMhSBUX+GfefKywT5pIRdgKEYTjhdN3jaUo0oI01y+h8vlmusFLwGLKxMPQ==",
+      "version": "0.9.1",
+      "tarball": "https://registry.npmjs.org/pi-slice-of-pi/-/pi-slice-of-pi-0.9.1.tgz",
+      "hash": "sha512-PsYKRnIm2clXK3JEjpZoNzhPOEdUnk83pF4JN9fjWB/BRarRtmNAeM5kwhGfKelmgI1+mxb1c2+XE9eO5tAz2Q==",
       "piManifest": {
         "extensions": [
           "./extension/index.ts"
@@ -411201,9 +411212,9 @@
     },
     "celljs-ta-software": {
       "name": "@celljs/ta-software",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-software/-/ta-software-4.82.0.tgz",
-      "hash": "sha512-S4jYRhFZdu4elCcXbfzbwqwZmKSj0R97F7lXCOVAqwwCHKtb7VJhXO30Yj3c2wi/tACuOJiNIOPxyeEnxghoHQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-software/-/ta-software-4.83.0.tgz",
+      "hash": "sha512-7Ry4zegIDle+6O91/7oLFzv/EtpxqZ5MCu2KH1U6HU0WfFRnsA+TEeI/fDNy9iAjBwChVjrqkZB5Z5pAIhr9KQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -411243,9 +411254,9 @@
     },
     "celljs-ta-analytics": {
       "name": "@celljs/ta-analytics",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-analytics/-/ta-analytics-4.82.0.tgz",
-      "hash": "sha512-RBoul6fWdPgjLvX4i5stpToivJ70zrSJzQUkCNINP91kGLGsZCH5+ABa/1QcaljQl0bg5+YQo/Pq+iQMTY7sGw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-analytics/-/ta-analytics-4.83.0.tgz",
+      "hash": "sha512-u+4y96im1gsE5Pub+NBO2X95SNwzFSgEjsZfLVbZzRqv3DymhEA1WDkigRyAC6PYisYaPE3KxGohnzYbkSSelw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -411285,9 +411296,9 @@
     },
     "celljs-ta-game-industry": {
       "name": "@celljs/ta-game-industry",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-game-industry/-/ta-game-industry-4.82.0.tgz",
-      "hash": "sha512-x1XegAh1oDZod5a+HemIhCzmcBwxsLvd6KmFAmAMSdj8EcgH1RcAw/bxLYsbuYJ9OZ8HS1GSCoNzy4wboptEAQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-game-industry/-/ta-game-industry-4.83.0.tgz",
+      "hash": "sha512-uY/xK2y9ZCfhZBZCONUAfntwkxlZw6VqFQjQ5x0w0U92/OxSXcRpS/sEX600CmQx+pTTlP37lqzoMgqAUiTL+A==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -411327,9 +411338,9 @@
     },
     "celljs-ta-aivideo": {
       "name": "@celljs/ta-aivideo",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-aivideo/-/ta-aivideo-4.82.0.tgz",
-      "hash": "sha512-2rKSoxVxzKokH0A/dBOFSa3wVz/vdHDpPm9/qU1hiVPzmSzP81fz/kPBueYLsTq3HxAWL09vDLZTN2A9IORzKA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-aivideo/-/ta-aivideo-4.83.0.tgz",
+      "hash": "sha512-kT56WnD4r2xP44LjRuza678NgAxdVKrdVp1d0xyIWnabEixbbaq7TCj74Syk4N9fahfta9EiXFtN/Fa6cNudkg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -411398,9 +411409,9 @@
     },
     "celljs-ta-science": {
       "name": "@celljs/ta-science",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-science/-/ta-science-4.82.0.tgz",
-      "hash": "sha512-IE7BsVyDQ+wuffTJvSZAPvsDpxg4j5x8Rok1bgxocxHkVG21w46Q+ZqAq/iVLFbTxm8C6ndXxMSv7UCiS9hmKw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-science/-/ta-science-4.83.0.tgz",
+      "hash": "sha512-6ISlrnSejW6vNN1rYrHgynSOqSRwsiGH/q0Akviz5e0dva9ntA0Q8Cn8qkt0sXNb8J/2iRsvL+8cBOLxNj4S2g==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -411546,9 +411557,9 @@
     },
     "ethanthoma-pi-tools": {
       "name": "@ethanthoma/pi-tools",
-      "version": "0.7.0",
-      "tarball": "https://registry.npmjs.org/@ethanthoma/pi-tools/-/pi-tools-0.7.0.tgz",
-      "hash": "sha512-dYiSoIAeUgUZeX85Mo5xVjQZn16IgboYrHht2aEhbZ5hs+kiRHZ8GrWxr88FyisLCdkRMEwkAYFfAi48RtHArA==",
+      "version": "0.7.1",
+      "tarball": "https://registry.npmjs.org/@ethanthoma/pi-tools/-/pi-tools-0.7.1.tgz",
+      "hash": "sha512-jwVZ/UVK2Mla+mJC3MeeP6MSe6PFGvvDWLbEvYqS2orHKv6rvsVULheoXD6AkIy9CvrmHunkxCyX96GPXKUnxA==",
       "piManifest": {
         "extensions": [
           "./index.js",
@@ -412992,9 +413003,9 @@
     },
     "celljs-ta-hr": {
       "name": "@celljs/ta-hr",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-hr/-/ta-hr-4.82.0.tgz",
-      "hash": "sha512-V0P5Ex9twmcU7J0iumxviPv5lLHwHCef88l1pkY/eqc575CH/G1IVycuuWhhp8S10hvt1oU2ysidTIZ6G7U3mg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-hr/-/ta-hr-4.83.0.tgz",
+      "hash": "sha512-cMZGO0ybJwe9l2lMGpzJR1o6m7Xtgm5ak0BpuXP+ri7V0+KJ8UkQkErkbN35UQulR6mCONm4XVzOZsIzZKEaJA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -413034,9 +413045,9 @@
     },
     "celljs-ta-solo": {
       "name": "@celljs/ta-solo",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-solo/-/ta-solo-4.82.0.tgz",
-      "hash": "sha512-ekxxx7ULH4Zcm8oMpIyP3qiYe6341d94aAR9u5iCM/qINbCDpZDGKtfL7M5lCIrKP2em2yBjS7XSs9ykWF0XoQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-solo/-/ta-solo-4.83.0.tgz",
+      "hash": "sha512-jP/CMdIHZi9RC84l9hg/hpkzf3ygflBu6IL6ygvTUTDyGAixyNIMmgYr1Z+apKMhf90RdQIGadPwAfxUg038lA==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -413076,9 +413087,9 @@
     },
     "celljs-ta-model-training": {
       "name": "@celljs/ta-model-training",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-model-training/-/ta-model-training-4.82.0.tgz",
-      "hash": "sha512-xSTqtm7faPkh3Hfjcdv9bdgwEDQPyePcaopcIRpuLNhReLPeJsyqDH2uFrfjLlGZI6IK+ZROODobXZPxp8riQw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-model-training/-/ta-model-training-4.83.0.tgz",
+      "hash": "sha512-JiQbWYOtkBYO7ZFwDr9tnMRKJ8cQzkkxGbZUtI4oiN1UYPHn+d5FQuAXWqBx30NCwtCty/Ka3m4/hRa+JfzTZQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -413443,9 +413454,9 @@
     },
     "sonht1109-agent-guards": {
       "name": "@sonht1109/agent-guards",
-      "version": "0.4.4",
-      "tarball": "https://registry.npmjs.org/@sonht1109/agent-guards/-/agent-guards-0.4.4.tgz",
-      "hash": "sha512-ZWGeB8cynFdv5obPuw+QKar0ZZ0J6Gs3Ke+XtUeYRqQfJg0wtuqtJVQcgviipLn7ktGbzyhVGRk+Sf8Wjcs+GQ==",
+      "version": "0.5.0",
+      "tarball": "https://registry.npmjs.org/@sonht1109/agent-guards/-/agent-guards-0.5.0.tgz",
+      "hash": "sha512-RmHvol5HFUfu5aN7yqlmqMhRTbHWz7WfZ5dcriU77DogzSDbvla2xN5POJLzxYNpeSTrimmVwQ1LNbGm3eDiaA==",
       "piManifest": {
         "extensions": [
           "./adapters/pi/index.ts"
@@ -413461,12 +413472,11 @@
         "copilot",
         "agy",
         "antigravity",
-        "agentignore",
         "secretmask",
         "secrets",
         "security"
       ],
-      "description": "Guards for coding agents: agentignore blocks access to protected files, secretmask hides secrets from the model. For Claude Code, Codex CLI, GitHub Copilot, agy, OpenCode, and Pi.",
+      "description": "SecretMask masks detected secrets in supported tool output and restores placeholders in tool inputs.",
       "downloads": 0
     },
     "pi-genui-a2ui": {
@@ -413922,9 +413932,9 @@
     },
     "pi-tacklebox": {
       "name": "pi-tacklebox",
-      "version": "1.1.0",
-      "tarball": "https://registry.npmjs.org/pi-tacklebox/-/pi-tacklebox-1.1.0.tgz",
-      "hash": "sha512-bbXXg4Re2kZO5Pjdqzlrf3XiVTg/tma1o8tDIzoHmJ1avjcPK3SXNZzs2V4xaOe5thafoxRwshkyLJB1TZ1Zvw==",
+      "version": "1.2.0",
+      "tarball": "https://registry.npmjs.org/pi-tacklebox/-/pi-tacklebox-1.2.0.tgz",
+      "hash": "sha512-iI1chRoGR7rr81c3Wq+SrwELF1ibaOqnEQ4wzb3/s9rhs/hiCMaW1tutCVvarZbfnYE8h3sXc0b8j7fIKVAQxA==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -413943,7 +413953,8 @@
           "./src/loop/index.ts",
           "./src/sandbox/index.ts",
           "./src/edit-assist/index.ts",
-          "./src/repeat-guard/index.ts"
+          "./src/repeat-guard/index.ts",
+          "./src/ask-user/index.ts"
         ]
       },
       "dependencies": {},
@@ -414785,9 +414796,9 @@
     },
     "hermes-labs-supersearch-pi": {
       "name": "@hermes-labs/supersearch-pi",
-      "version": "0.13.2",
-      "tarball": "https://registry.npmjs.org/@hermes-labs/supersearch-pi/-/supersearch-pi-0.13.2.tgz",
-      "hash": "sha512-lkcFNqnj8kdnGJqjaDZSAtgob4y9PAyjCaUVE1XhqScbWBHr4CH5n2J3rycqO1ZodRSX+n1ZRc+Wzs2o25HdbQ==",
+      "version": "0.14.0",
+      "tarball": "https://registry.npmjs.org/@hermes-labs/supersearch-pi/-/supersearch-pi-0.14.0.tgz",
+      "hash": "sha512-nWO58iDF/1zJbPtN3J/IBTpNP1T7XXaH4r67XmkZzABLF2ZANLGpnkDMa64l1QxIW5UyNC8U4KVPkONNNpeBpg==",
       "piManifest": {
         "skills": [
           "./skills/supersearch"
@@ -414804,7 +414815,7 @@
         "evidence",
         "provenance"
       ],
-      "description": "Public web search and metasearch across code, community, and research sources. Compare results by provider with hermes-supersearch 0.13.2.",
+      "description": "Search the web, GitHub, Hacker News and arXiv in one call and see which sources answered.",
       "downloads": 0
     },
     "pi-steer-inbox": {
@@ -422378,9 +422389,9 @@
     },
     "celljs-ta-kestrel": {
       "name": "@celljs/ta-kestrel",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-kestrel/-/ta-kestrel-4.82.0.tgz",
-      "hash": "sha512-UVC+d5HBFZlAM4/U2BMsq41uSaS7jyAvLOmlJt54ZntJc7OK7KfYwU9ZLN2vsb0oKwcBimnJ9X80jD+TZodLoA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-kestrel/-/ta-kestrel-4.83.0.tgz",
+      "hash": "sha512-+bI9hYoOCO8MuWSHA5g+Fgfukwm1HjuemwfTlhDGsAZm0Jg4gL4UZXiRxN1LkQLsXwQsfc90dF1Av6HCsJLeLw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -424284,9 +424295,9 @@
     },
     "esaadster-pi-cua-driver": {
       "name": "@esaadster/pi-cua-driver",
-      "version": "0.3.0",
-      "tarball": "https://registry.npmjs.org/@esaadster/pi-cua-driver/-/pi-cua-driver-0.3.0.tgz",
-      "hash": "sha512-Jlgukw4L1moNyGDp6K3cUXTQLQqgbg/BUIMkGzm+3IE6gGHPqWMATM6v5SUTMn9wx5yz2PcVFXZ37TIjrAi7yg==",
+      "version": "0.4.0",
+      "tarball": "https://registry.npmjs.org/@esaadster/pi-cua-driver/-/pi-cua-driver-0.4.0.tgz",
+      "hash": "sha512-k6Zea2qyQWGAufgOF/ZxrZqwj5vep7Q8bZkHNAw1ZXPYXEPOaeg/vvUaLz31PmFgrH+1iKGbz44GrrTx/gdofQ==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -424616,9 +424627,9 @@
     },
     "celljs-cloud-console": {
       "name": "@celljs/cloud-console",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/cloud-console/-/cloud-console-4.82.0.tgz",
-      "hash": "sha512-MeGmqJ5jAuVcB+GnAhonLiaXz//JTNNEk1jD/Ytw/opks6qYRNKUWX4qBBKD9/bGFN56JlAcI4HLaP1g/3YrFA==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/cloud-console/-/cloud-console-4.83.0.tgz",
+      "hash": "sha512-xV2gxT6hR2iN5+E6DOyMFCPu7msXZ/uA7Dh8KIciG/CaCPGBgS4g9z/EpKzhLQ+mtDL9Uw/MAL6roq8lePvWag==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -424647,7 +424658,7 @@
         }
       },
       "dependencies": {
-        "@celljs/cloud-open": "4.82.0"
+        "@celljs/cloud-open": "4.83.0"
       },
       "peerDependencies": {},
       "keywords": [
@@ -428950,9 +428961,9 @@
     },
     "adix7-pi-nvim": {
       "name": "@adix7/pi-nvim",
-      "version": "0.3.1",
-      "tarball": "https://registry.npmjs.org/@adix7/pi-nvim/-/pi-nvim-0.3.1.tgz",
-      "hash": "sha512-RQUel3CWUTYYVX/kbi1dXuwwX6MyAMf9ywudv/sYJb1bphmv1gpw4ChINt1uCIJWtks56F+bkisNQj35888trQ==",
+      "version": "0.3.2",
+      "tarball": "https://registry.npmjs.org/@adix7/pi-nvim/-/pi-nvim-0.3.2.tgz",
+      "hash": "sha512-9//30Z8OQeq6l+FvAbKJe4dQMl62/I4luc512FSrBW9AAadAa5vGIvkfcHV8O0GHxieZn/gUEyy75O99mWkhxg==",
       "piManifest": {
         "extensions": [
           "./index.ts"
@@ -429291,9 +429302,9 @@
     },
     "celljs-ta-canvas": {
       "name": "@celljs/ta-canvas",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-canvas/-/ta-canvas-4.82.0.tgz",
-      "hash": "sha512-ubX/Nq6TW79HxpZItUO/Znwuzs+AiWws35eew3cEJvScoRGKqMYTkl0WIxEdIdJNUmWqPJJsmabDoeCS9iYYXg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-canvas/-/ta-canvas-4.83.0.tgz",
+      "hash": "sha512-FvsS+WkgOXV6vXFkO2ReeNrkj2HznbTlYPErrFCsr247FXFjij529G6DNPEMDfBCWqFlEZQjDR7CLfazYS6/dg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -430349,9 +430360,9 @@
     },
     "celljs-ta-support": {
       "name": "@celljs/ta-support",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-support/-/ta-support-4.82.0.tgz",
-      "hash": "sha512-GdvOhvbXl+GDbUWJyjjINtVkPwlkMd3Il5Iu2sltL5yiwDmj5kJJKpRRSwgs6kGfS9cm8CB9DsjAYcs1lbZLvg==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-support/-/ta-support-4.83.0.tgz",
+      "hash": "sha512-uuWamNK//cM/E4BuBVq4bDtnSPRauqr9qnx31Mm62Dsd9u2szYHcPbA/tzfa3z142ICKkiD8TxdEsm3Mz76byg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -431409,9 +431420,9 @@
     },
     "desert-ant-labs-pi-desertant": {
       "name": "@desert-ant-labs/pi-desertant",
-      "version": "1.5.3",
-      "tarball": "https://registry.npmjs.org/@desert-ant-labs/pi-desertant/-/pi-desertant-1.5.3.tgz",
-      "hash": "sha512-q9LsWjx5sTyIT1amfu24fEtsF2VyViYHAF3Gc5VUzWPZ5HI1E4UA5I0KMZrRxK4mzZD8wP+QQcTlwp+qtmTU0A==",
+      "version": "1.5.4",
+      "tarball": "https://registry.npmjs.org/@desert-ant-labs/pi-desertant/-/pi-desertant-1.5.4.tgz",
+      "hash": "sha512-iYmGIt60Meb8sgExcxJD9C+/dQxRub2Smz84rSyC1pH1eahkMbSXdtmBFHsrdufbk7hNHnNaEAjFeo3rVXhFLQ==",
       "piManifest": {
         "skills": [
           "./skills"
@@ -431634,9 +431645,9 @@
     },
     "celljs-ta-widgets": {
       "name": "@celljs/ta-widgets",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-widgets/-/ta-widgets-4.82.0.tgz",
-      "hash": "sha512-dEQ5lySa6KkDexp0+IDRI+b3ht5Pl1ajoZX7PYKeoM4gb7AlRFsgiOhqFKCk5QWY/02UBTLb4RI6TJEx6btdHQ==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-widgets/-/ta-widgets-4.83.0.tgz",
+      "hash": "sha512-DqX0Vn4bZ42Ll+fcHF7gpGIJkfvOb/OONwtCLsMhOrg21AUzbNcvj339cc9khXIGa8phb6fcYLyFLAxRZ+b8jg==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -433455,9 +433466,9 @@
     },
     "celljs-ta-docs": {
       "name": "@celljs/ta-docs",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-docs/-/ta-docs-4.82.0.tgz",
-      "hash": "sha512-+V63VxY2C3Rd4/mNa5qU/lBXEBVeX6CNJ/VF4UbBSDSxwoamj89C511sQQlE06WR19eat0Rp/3l1siyBv/DSrw==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-docs/-/ta-docs-4.83.0.tgz",
+      "hash": "sha512-54brBnrPgH+slBNXZgYTC9KaHaNxYLszQ6DYUmTNYCB6Y2p24PXHmthwHHL/wkzrtSJ5xBJNJmQPVO7UcGPSVA==",
       "piManifest": {
         "host": "./host/index.mjs",
         "icon": "FileText",
@@ -433521,9 +433532,9 @@
     },
     "celljs-ta-documents": {
       "name": "@celljs/ta-documents",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-documents/-/ta-documents-4.82.0.tgz",
-      "hash": "sha512-Ka2DXFk9DvZDCwvl6fGD9hQcSXmBP7WJUZqIwwpvM+73CB77MflggdhKqOgALnr3rSko+9U+Q4u9iZTlfYVK7Q==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-documents/-/ta-documents-4.83.0.tgz",
+      "hash": "sha512-ch1ESZ7M+JKrL3k0g3O5SlrwzEmUYYy2JwIzLgqwggTbFrDS/hLBymF9lt2TaAFGBlXBKL7kAnrpOzMI4HCffQ==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -433589,9 +433600,9 @@
     },
     "celljs-ta-toolsets": {
       "name": "@celljs/ta-toolsets",
-      "version": "4.82.0",
-      "tarball": "https://registry.npmjs.org/@celljs/ta-toolsets/-/ta-toolsets-4.82.0.tgz",
-      "hash": "sha512-VyJ42Zw8i3VjNiw3EUHnW9EMGqL1RamVSp2tW/HY+wuXUlxKBfKDu1OiMOJV6kD9eACcBpHnJ/CGPxLUmZmpug==",
+      "version": "4.83.0",
+      "tarball": "https://registry.npmjs.org/@celljs/ta-toolsets/-/ta-toolsets-4.83.0.tgz",
+      "hash": "sha512-RCZO7GC6Yxr9wiz4riKScqTv6J6rsxSMVMGWhXhu4mwmbwL9XUWo48z2Z6nU4xJoswzxQBEeehwJBy0kuOHsmw==",
       "piManifest": {
         "web": [
           "./web/index.js"
@@ -436781,9 +436792,9 @@
     },
     "joaomj-pi-agent-config": {
       "name": "@joaomj/pi-agent-config",
-      "version": "0.21.0",
-      "tarball": "https://registry.npmjs.org/@joaomj/pi-agent-config/-/pi-agent-config-0.21.0.tgz",
-      "hash": "sha512-Ubw3gUgXPaj3TU/jqew9bkyhFyf0PzR5ocejYMEu6S+BV36quYSvo90f/Fx6cqYAusAdnBfa+2oV4W2TXwZbrA==",
+      "version": "0.22.0",
+      "tarball": "https://registry.npmjs.org/@joaomj/pi-agent-config/-/pi-agent-config-0.22.0.tgz",
+      "hash": "sha512-X/tYs/Ysjg0vxDJuCCf+Fnw/nPFeQq2Ndu+k6poZYMyC/OFcuDVhmzVWZ6XpUv2rvRFdrG26xuEmc/X2dZyXRA==",
       "piManifest": {
         "skills": [
           "skills"
@@ -436792,9 +436803,11 @@
           "prompts/*.md"
         ],
         "extensions": [
+          "extensions/plan-mode-default.ts",
           "extensions/duplicate-guard.ts",
           "extensions/permission-policy.ts",
           "extensions/permission-gate.ts",
+          "extensions/subagent-trust-guard.ts",
           "extensions/proton-pass-placeholders.ts",
           "extensions/foreground-limit.ts",
           "extensions/git-no-editor.ts",
@@ -436802,16 +436815,19 @@
           "extensions/shared-rules.ts",
           "extensions/ticket-harness.ts",
           "node_modules/@ff-labs/pi-fff/src/index.ts",
-          "node_modules/@pi-plugins/subagent/dist/index.mjs",
+          "node_modules/pi-lean-sub/index.ts",
+          "node_modules/pi-plan-mode-lean/index.ts",
           "extensions/detached-promotion.ts",
-          "extensions/fast-compaction.ts"
+          "extensions/fast-compaction.ts",
+          "extensions/worktree-cleanup.ts"
         ]
       },
       "dependencies": {
         "unbash": "4.0.12",
+        "pi-lean-sub": "1.0.3",
         "@ff-labs/pi-fff": "0.12.1",
         "@opencode/browse": "0.5.2",
-        "@pi-plugins/subagent": "0.5.2"
+        "pi-plan-mode-lean": "0.69.0"
       },
       "peerDependencies": {
         "@earendil-works/pi-coding-agent": "*"
@@ -438235,21 +438251,21 @@
     },
     "pi-edges": {
       "name": "pi-edges",
-      "version": "0.4.1",
-      "tarball": "https://registry.npmjs.org/pi-edges/-/pi-edges-0.4.1.tgz",
-      "hash": "sha512-KPAggyFGROIeCvcuXBJBpUQ+Fs2+M9By/u7qc86CSt/BvIJfHN9BTEy6esvJBZ3b6j5AGM/Z2FVn7wL49hKnpg==",
+      "version": "0.4.2",
+      "tarball": "https://registry.npmjs.org/pi-edges/-/pi-edges-0.4.2.tgz",
+      "hash": "sha512-FsVCGTALPloOfzmAGDJ93xwh3oN4FYC+uFQIjWe1hD5l59KhW+khBghuwY2U2K6s4rk4MntJ162dxnqzMEcHiw==",
       "piManifest": {
         "skills": [
           "./skills"
         ],
         "extensions": [
-          "./dist/src/index.js"
+          "./src/index.ts"
         ]
       },
       "dependencies": {
         "effect": "4.2.1",
         "typescript": "6.0.3",
-        "@effect/platform-node": "^4.2.1"
+        "@effect/platform-node": "4.2.1"
       },
       "peerDependencies": {
         "@earendil-works/pi-coding-agent": "*"
@@ -438525,9 +438541,9 @@
     },
     "pi-outpost-native-linux-x64": {
       "name": "@pi-outpost/native-linux-x64",
-      "version": "0.93.0",
-      "tarball": "https://registry.npmjs.org/@pi-outpost/native-linux-x64/-/native-linux-x64-0.93.0.tgz",
-      "hash": "sha512-2o7JVE+pCbT28fy7pF4De8nJeFWD7rxNiu8gIfKK7DS9thxiO43gVDP1xv/cpTq9KmaF9IPkJoYlZSlvpE2tzg==",
+      "version": "0.93.1",
+      "tarball": "https://registry.npmjs.org/@pi-outpost/native-linux-x64/-/native-linux-x64-0.93.1.tgz",
+      "hash": "sha512-jb+A0GZ30MZsX+tRuutvB7yW5yPnWCILwHp1suaMVfSLEdsDcGCMCLSPcfMT1qVKeqkMagsBmkPJ/dDhtlDZcw==",
       "piManifest": {},
       "dependencies": {
         "jsdom": "30.0.1",
@@ -438783,9 +438799,9 @@
     },
     "pi-outpost-native-macos-arm64": {
       "name": "@pi-outpost/native-macos-arm64",
-      "version": "0.93.0",
-      "tarball": "https://registry.npmjs.org/@pi-outpost/native-macos-arm64/-/native-macos-arm64-0.93.0.tgz",
-      "hash": "sha512-/wZ34DmjIZuCjReTnH/OjGcDcc8DmBrMMtj+DVgnP5B8ShxM6wG1vAsgFFlecxMk5v1BHLwQRVe3OTcNlEJDQg==",
+      "version": "0.93.1",
+      "tarball": "https://registry.npmjs.org/@pi-outpost/native-macos-arm64/-/native-macos-arm64-0.93.1.tgz",
+      "hash": "sha512-+P1rSLF4gSJwuh9FwWDZwz4p/EDTyQY8XGKrNupIXV7pOpKHfVh1ZZO2e2Rj0cziPTCoRVW4HM5hKHJNvKgOxQ==",
       "piManifest": {},
       "dependencies": {
         "jsdom": "30.0.1",
@@ -438922,9 +438938,9 @@
     },
     "pi-outpost-native-macos-x64": {
       "name": "@pi-outpost/native-macos-x64",
-      "version": "0.92.0",
-      "tarball": "https://registry.npmjs.org/@pi-outpost/native-macos-x64/-/native-macos-x64-0.92.0.tgz",
-      "hash": "sha512-EkmyC7nEDTe/HJTVVbEZ1Y7tjC4vQw0ncS1pCbu9YCckIO7+1KF5KpEbMOcuxXPT/KsgQ8Ttp0mjFH3DqI/byQ==",
+      "version": "0.93.1",
+      "tarball": "https://registry.npmjs.org/@pi-outpost/native-macos-x64/-/native-macos-x64-0.93.1.tgz",
+      "hash": "sha512-UHQ7uIh/IRPkfpY44hcXtIEE50Tau8U8s+96pk/dcea3ObEy/oypeXZhEeLz+WY8zDR3ykdejuDIIrrgnS/ZrQ==",
       "piManifest": {},
       "dependencies": {
         "jsdom": "30.0.1",
@@ -439195,9 +439211,9 @@
     },
     "termux-keyup": {
       "name": "termux-keyup",
-      "version": "1.1.2",
-      "tarball": "https://registry.npmjs.org/termux-keyup/-/termux-keyup-1.1.2.tgz",
-      "hash": "sha512-lYI0r9QVWczpBT0RzCq4g3VGDjilX83YtFPBPvzxsw/hhq477ITa5OYY9bIfoRCeb9oihDai+lzh6/jYsaODTg==",
+      "version": "1.1.3",
+      "tarball": "https://registry.npmjs.org/termux-keyup/-/termux-keyup-1.1.3.tgz",
+      "hash": "sha512-TKJedU7wK8yG7bds3zrRCTj7sepaP+Q9jQr7Ao7Ddt1RRalyf4yawC388aplQFY27sKLNhA8BU8xmKeXXHvFDg==",
       "piManifest": {},
       "dependencies": {
         "@opencode/plugin": "^2.6.7"
@@ -439497,9 +439513,9 @@
     },
     "misakanet": {
       "name": "misakanet",
-      "version": "3.72.0",
-      "tarball": "https://registry.npmjs.org/misakanet/-/misakanet-3.72.0.tgz",
-      "hash": "sha512-y4uP2t4HJmtjqOz2IKpplwhJm9/GM/u9DDzfSYlP6+z06K797M7TFTCQPWgkBykjZcWDOZSkXzKu0PWTx0AsAQ==",
+      "version": "3.72.2",
+      "tarball": "https://registry.npmjs.org/misakanet/-/misakanet-3.72.2.tgz",
+      "hash": "sha512-PaTwQwts/8eCEGG6pix0g0Y6F/zmdUOFPwlsxaUjOWjB/8AB25KPu6rGK9fZle9tvqBVSrBnFwhIZyhhkKbQag==",
       "piManifest": {
         "extensions": [
           "./packages/pi-misakanet/index.js"
@@ -439820,15 +439836,15 @@
     },
     "pi-kanso": {
       "name": "pi-kanso",
-      "version": "0.2.0",
-      "tarball": "https://registry.npmjs.org/pi-kanso/-/pi-kanso-0.2.0.tgz",
-      "hash": "sha512-mOR5cfB3D039cs6VuSppL0UT8RWzD/2+bo+TDSnniGDX5KR2kfgyoHsBwTGewRvaf8pQMHGEajFqY5vWAKwuXw==",
+      "version": "0.3.0",
+      "tarball": "https://registry.npmjs.org/pi-kanso/-/pi-kanso-0.3.0.tgz",
+      "hash": "sha512-0xT8XxsQQU/hI8EojT13jQg++JSuspkf9pFYKuLEJ3gQfiNVu2MYuS4wPqSQXZTnsuSqshhDAPIQnmowmA2nVQ==",
       "piManifest": {
         "themes": [
           "./themes/kanso.json"
         ],
         "extensions": [
-          "./extensions/kanso/index.ts"
+          "./scripts/kanso.js"
         ]
       },
       "dependencies": {},
@@ -440066,9 +440082,9 @@
     },
     "arcanemachine-pi-handoff": {
       "name": "@arcanemachine/pi-handoff",
-      "version": "0.6.2",
-      "tarball": "https://registry.npmjs.org/@arcanemachine/pi-handoff/-/pi-handoff-0.6.2.tgz",
-      "hash": "sha512-WJOelyk6kSWbtPa36zcGzJuKeClZFqUprC2OhRHN7fcuATninLPypDBLGYelp4yxba1YGSG+gnbD8fbZ4wVP/Q==",
+      "version": "0.6.4",
+      "tarball": "https://registry.npmjs.org/@arcanemachine/pi-handoff/-/pi-handoff-0.6.4.tgz",
+      "hash": "sha512-15dMzANhw4hqEYbn98X4l6kQNd9L0AkEqCdyuyycIZYxqKAt+K+BTo2koYzjM0sdUjWRnQeORbqOmOYuvTdcfg==",
       "piManifest": {
         "extensions": [
           "./src/index.ts"
@@ -440246,10 +440262,11 @@
     },
     "primitivesystemsdev-first-worker": {
       "name": "@primitivesystemsdev/first-worker",
-      "version": "0.85.0",
-      "tarball": "https://registry.npmjs.org/@primitivesystemsdev/first-worker/-/first-worker-0.85.0.tgz",
-      "hash": "sha512-iEKIf8oXPUmQCqb89NJUvit4a7kGzWMpaZ4EiDsSU33VD5UlIEfNyL7j+pkHVIkXAfURlU25+gBYhZOFQf4s0Q==",
+      "version": "0.87.0",
+      "tarball": "https://registry.npmjs.org/@primitivesystemsdev/first-worker/-/first-worker-0.87.0.tgz",
+      "hash": "sha512-eLaAgELWPfQaGBvKauMATZdShtr8wjnieJ0LgnIJ5R1z8G8ICxInw77fU3i/o93uIJ53/g6rWim9noCHPBU31w==",
       "piManifest": {
+        "video": "https://primitivesystemsdev.github.io/examples/skills/pi-first-worker-0851.mp4",
         "skills": [
           "./skills"
         ],
@@ -440278,12 +440295,14 @@
         "tanstack-start",
         "sv-add",
         "pi-package",
+        "pi-extension",
+        "pi-skill",
         "mcp",
         "sveltekit",
         "nuxt",
         "fastify"
       ],
-      "description": "Node.js background jobs for CSV exports, imports and reports. SQLite and PostgreSQL workers, Next.js, Fastify, Nuxt, Pi, OpenCode and MCP. Try npx --ignore-scripts @primitivesystemsdev/first-worker@0.85.0 --where --demo lambda",
+      "description": "Node.js background jobs for CSV exports, imports and reports. SQLite and PostgreSQL workers, Next.js, Fastify, Nuxt, Pi, OpenCode and MCP. Try npx --ignore-scripts @primitivesystemsdev/first-worker@0.87.0 --where --demo lambda",
       "downloads": 0
     },
     "pi-agy-progress": {
@@ -440546,6 +440565,60 @@
         "openai-compatible"
       ],
       "description": "A router for 550+ AI models with uncensored open models by default, paid with SOL or USDC. This package adds deRouter to the pi coding agent as a provider.",
+      "downloads": 0
+    },
+    "arcanemachine-pi-speed": {
+      "name": "@arcanemachine/pi-speed",
+      "version": "0.2.1",
+      "tarball": "https://registry.npmjs.org/@arcanemachine/pi-speed/-/pi-speed-0.2.1.tgz",
+      "hash": "sha512-36MvUW6RI6EFdeSckVl5wR7kawrgxkUtsm0Y+H+xejPAGbUfLV+iQRUNbUK4r76dZxpbgBkjypEOo7biPzanCg==",
+      "piManifest": {
+        "extensions": [
+          "./src/index.ts"
+        ]
+      },
+      "dependencies": {},
+      "peerDependencies": {
+        "@earendil-works/pi-coding-agent": "*"
+      },
+      "keywords": [
+        "pi",
+        "pi-coding-agent",
+        "pi-extension",
+        "pi-package",
+        "speed",
+        "tokens-per-second",
+        "ttft"
+      ],
+      "description": "Show estimated generation speed and time to first token in Pi's status bar.",
+      "downloads": 0
+    },
+    "pi-smart-auto-router": {
+      "name": "pi-smart-auto-router",
+      "version": "0.1.1",
+      "tarball": "https://registry.npmjs.org/pi-smart-auto-router/-/pi-smart-auto-router-0.1.1.tgz",
+      "hash": "sha512-tWzdtu1WrsfbhZR6fVIn0EDcf4Ex8C9FIuMTj2IHC7zBM59YfCQj0A1p66I28i147qGMr+VWP1dYHVAUoxOdLg==",
+      "piManifest": {
+        "extensions": [
+          "./extensions/smart-router.ts"
+        ]
+      },
+      "dependencies": {},
+      "peerDependencies": {
+        "@earendil-works/pi-ai": "*",
+        "@earendil-works/pi-coding-agent": "*"
+      },
+      "keywords": [
+        "pi-package",
+        "pi-extension",
+        "pi",
+        "smart-router",
+        "virtual-model",
+        "model-router",
+        "llm-router",
+        "gemini-decision"
+      ],
+      "description": "Cost-aware virtual model router for Pi with Gemini Decision classifiers, cache-preserving routing, and inspectable diagnostics.",
       "downloads": 0
     }
   }
